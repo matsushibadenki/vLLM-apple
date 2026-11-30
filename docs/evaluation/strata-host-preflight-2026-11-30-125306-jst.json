@@ -1,0 +1,113 @@
+{
+  "passed": false,
+  "observations": [
+    {
+      "total_percent": 429.3253883908537,
+      "maximum_process_percent": 105.97916694164225,
+      "top_processes": [
+        {
+          "pid": 70803,
+          "name": "Adobe Media Encoder 2027",
+          "cpu_percent": 105.97916694164225
+        },
+        {
+          "pid": 166,
+          "name": "PProHeadless",
+          "cpu_percent": 46.40966603798869
+        },
+        {
+          "pid": 200,
+          "name": "VTDecoderXPCService",
+          "cpu_percent": 42.43906646576453
+        },
+        {
+          "pid": 7037,
+          "name": "rustc",
+          "cpu_percent": 22.810274934987635
+        },
+        {
+          "pid": 7824,
+          "name": "node",
+          "cpu_percent": 10.6110868721748
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 4.650901813225298,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 1.8005856660001882,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 662.3058239287366,
+      "maximum_process_percent": 90.33717679343869,
+      "top_processes": [
+        {
+          "pid": 70803,
+          "name": "Adobe Media Encoder 2027",
+          "cpu_percent": 90.33717679343869
+        },
+        {
+          "pid": 1379,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 86.59423603865436
+        },
+        {
+          "pid": 166,
+          "name": "PProHeadless",
+          "cpu_percent": 79.54745883684922
+        },
+        {
+          "pid": 200,
+          "name": "VTDecoderXPCService",
+          "cpu_percent": 73.05966011578273
+        },
+        {
+          "pid": 41555,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 31.728087640054415
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 4.05741297603451,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 2.134807374999582,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 438.64020240764,
+      "maximum_process_percent": 88.89051451212327,
+      "top_processes": [
+        {
+          "pid": 70803,
+          "name": "Adobe Media Encoder 2027",
+          "cpu_percent": 88.89051451212327
+        },
+        {
+          "pid": 41555,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 55.20562101391034
+        },
+        {
+          "pid": 200,
+          "name": "VTDecoderXPCService",
+          "cpu_percent": 44.1616637670965
+        },
+        {
+          "pid": 166,
+          "name": "PProHeadless",
+          "cpu_percent": 42.82174957609071
+        },
+        {
+          "pid": 1379,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 26.477976393210145
+        }
+      ],
+      "new_or_exited_processes": 7,
+      "observer_cpu_percent": 2.577912818843357,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 4.664995957999054,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    }
+  ]
+}

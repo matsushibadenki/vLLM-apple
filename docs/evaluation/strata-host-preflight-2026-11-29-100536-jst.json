@@ -1,0 +1,437 @@
+{
+  "passed": false,
+  "observations": [
+    {
+      "total_percent": 342.278285081016,
+      "maximum_process_percent": 199.53798098121737,
+      "top_processes": [
+        {
+          "pid": 731,
+          "name": "mediaanalysisd",
+          "cpu_percent": 199.53798098121737
+        },
+        {
+          "pid": 22289,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 83.96175781765919
+        },
+        {
+          "pid": 614,
+          "name": "cfprefsd",
+          "cpu_percent": 27.024175828351275
+        },
+        {
+          "pid": 2341,
+          "name": "codex",
+          "cpu_percent": 5.255447275714504
+        },
+        {
+          "pid": 1093,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 4.143605706826643
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 3.9605043185292703,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.041728125001100125,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 303.4592103817116,
+      "maximum_process_percent": 200.24732776474477,
+      "top_processes": [
+        {
+          "pid": 731,
+          "name": "mediaanalysisd",
+          "cpu_percent": 200.24732776474477
+        },
+        {
+          "pid": 22289,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 53.51465247408419
+        },
+        {
+          "pid": 614,
+          "name": "cfprefsd",
+          "cpu_percent": 16.122391176291895
+        },
+        {
+          "pid": 1093,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 4.14013201054435
+        },
+        {
+          "pid": 636,
+          "name": "identityservicesd",
+          "cpu_percent": 1.0071533257986625
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.51366458484415,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04739970800073934,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 229.15749819686272,
+      "maximum_process_percent": 192.3522556034728,
+      "top_processes": [
+        {
+          "pid": 731,
+          "name": "mediaanalysisd",
+          "cpu_percent": 192.3522556034728
+        },
+        {
+          "pid": 22289,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 11.839526306847288
+        },
+        {
+          "pid": 1093,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 3.942242272975042
+        },
+        {
+          "pid": 636,
+          "name": "identityservicesd",
+          "cpu_percent": 0.9130301368149155
+        },
+        {
+          "pid": 685,
+          "name": "corespotlightd",
+          "cpu_percent": 0.7578848289455844
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.356185559817186,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04565133400137711,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 246.46993995095391,
+      "maximum_process_percent": 195.01080589381405,
+      "top_processes": [
+        {
+          "pid": 731,
+          "name": "mediaanalysisd",
+          "cpu_percent": 195.01080589381405
+        },
+        {
+          "pid": 22289,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 22.71312247679765
+        },
+        {
+          "pid": 1093,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 3.945332151422414
+        },
+        {
+          "pid": 2341,
+          "name": "codex",
+          "cpu_percent": 3.565690631160534
+        },
+        {
+          "pid": 685,
+          "name": "corespotlightd",
+          "cpu_percent": 1.6875964879049534
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.6115375661157865,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.048576416998912464,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 234.7734229389846,
+      "maximum_process_percent": 203.06874745667128,
+      "top_processes": [
+        {
+          "pid": 731,
+          "name": "mediaanalysisd",
+          "cpu_percent": 203.06874745667128
+        },
+        {
+          "pid": 22289,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 11.562848573161617
+        },
+        {
+          "pid": 1093,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 3.920976685839244
+        },
+        {
+          "pid": 636,
+          "name": "identityservicesd",
+          "cpu_percent": 0.9709380559088331
+        },
+        {
+          "pid": 685,
+          "name": "corespotlightd",
+          "cpu_percent": 0.8057545048631675
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.385825791259803,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.045953709000968956,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 239.40024089043496,
+      "maximum_process_percent": 202.38310903564846,
+      "top_processes": [
+        {
+          "pid": 731,
+          "name": "mediaanalysisd",
+          "cpu_percent": 202.38310903564846
+        },
+        {
+          "pid": 22289,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 12.065051479920319
+        },
+        {
+          "pid": 1093,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 3.9889977137542747
+        },
+        {
+          "pid": 636,
+          "name": "identityservicesd",
+          "cpu_percent": 0.8914394424447682
+        },
+        {
+          "pid": 685,
+          "name": "corespotlightd",
+          "cpu_percent": 0.8674093357346275
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.424587303672555,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04648966700005985,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 237.7970331268031,
+      "maximum_process_percent": 202.51164295930997,
+      "top_processes": [
+        {
+          "pid": 731,
+          "name": "mediaanalysisd",
+          "cpu_percent": 202.51164295930997
+        },
+        {
+          "pid": 22289,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 11.83061575219937
+        },
+        {
+          "pid": 1093,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 3.9969607454832814
+        },
+        {
+          "pid": 2019,
+          "name": "ChatGPT",
+          "cpu_percent": 1.4212493912961577
+        },
+        {
+          "pid": 636,
+          "name": "identityservicesd",
+          "cpu_percent": 0.9119279370763872
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.309028518588503,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04519620899918664,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 226.86383099717963,
+      "maximum_process_percent": 185.62508352343355,
+      "top_processes": [
+        {
+          "pid": 731,
+          "name": "mediaanalysisd",
+          "cpu_percent": 185.62508352343355
+        },
+        {
+          "pid": 22289,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 13.339587162108332
+        },
+        {
+          "pid": 1093,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 3.937142098654203
+        },
+        {
+          "pid": 2341,
+          "name": "codex",
+          "cpu_percent": 3.8110317359173167
+        },
+        {
+          "pid": 2019,
+          "name": "ChatGPT",
+          "cpu_percent": 1.4291857052884058
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 3.721276016132044,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.038770709001255454,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 248.83716335663888,
+      "maximum_process_percent": 199.6433421667285,
+      "top_processes": [
+        {
+          "pid": 731,
+          "name": "mediaanalysisd",
+          "cpu_percent": 199.6433421667285
+        },
+        {
+          "pid": 22289,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 20.865680780827226
+        },
+        {
+          "pid": 1093,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 4.002539906473787
+        },
+        {
+          "pid": 863,
+          "name": "Creative Cloud Content Manager.node",
+          "cpu_percent": 3.2101121882536994
+        },
+        {
+          "pid": 685,
+          "name": "corespotlightd",
+          "cpu_percent": 1.554820885433532
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.434674119723708,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.046547500000087894,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 241.33696887523516,
+      "maximum_process_percent": 202.78305533609233,
+      "top_processes": [
+        {
+          "pid": 731,
+          "name": "mediaanalysisd",
+          "cpu_percent": 202.78305533609233
+        },
+        {
+          "pid": 22289,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 12.099438588024555
+        },
+        {
+          "pid": 1093,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 3.9928302401815206
+        },
+        {
+          "pid": 685,
+          "name": "corespotlightd",
+          "cpu_percent": 0.8865633746896814
+        },
+        {
+          "pid": 636,
+          "name": "identityservicesd",
+          "cpu_percent": 0.8598152886166297
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.4086506197303645,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04625833400132251,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 279.546949780117,
+      "maximum_process_percent": 199.54060066460875,
+      "top_processes": [
+        {
+          "pid": 731,
+          "name": "mediaanalysisd",
+          "cpu_percent": 199.54060066460875
+        },
+        {
+          "pid": 22289,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 11.644046163489348
+        },
+        {
+          "pid": 679,
+          "name": "fontd",
+          "cpu_percent": 6.611632907158517
+        },
+        {
+          "pid": 909,
+          "name": "Brave Browser",
+          "cpu_percent": 4.894978909431527
+        },
+        {
+          "pid": 2341,
+          "name": "codex",
+          "cpu_percent": 3.902366622281573
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 4.593898533662665,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.0484910420000233,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 236.44342742273284,
+      "maximum_process_percent": 198.89476449244452,
+      "top_processes": [
+        {
+          "pid": 731,
+          "name": "mediaanalysisd",
+          "cpu_percent": 198.89476449244452
+        },
+        {
+          "pid": 22289,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 11.910659472653894
+        },
+        {
+          "pid": 1093,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 3.9219253399188356
+        },
+        {
+          "pid": 909,
+          "name": "Brave Browser",
+          "cpu_percent": 1.2884555196129652
+        },
+        {
+          "pid": 685,
+          "name": "corespotlightd",
+          "cpu_percent": 0.9611118894046816
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.4720932561304725,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04689375000089058,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    }
+  ]
+}

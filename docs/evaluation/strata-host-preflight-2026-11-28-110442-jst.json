@@ -1,0 +1,437 @@
+{
+  "passed": false,
+  "observations": [
+    {
+      "total_percent": 523.5899605414446,
+      "maximum_process_percent": 296.4900758556559,
+      "top_processes": [
+        {
+          "pid": 735,
+          "name": "mediaanalysisd",
+          "cpu_percent": 296.4900758556559
+        },
+        {
+          "pid": 818,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 61.683116314842216
+        },
+        {
+          "pid": 683,
+          "name": "Siri AI",
+          "cpu_percent": 41.62584492972647
+        },
+        {
+          "pid": 687,
+          "name": "corespotlightd",
+          "cpu_percent": 23.328791505467798
+        },
+        {
+          "pid": 22594,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 21.54224963404894
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.54013096128602,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04804412500016042,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 366.224024366514,
+      "maximum_process_percent": 289.6669063990029,
+      "top_processes": [
+        {
+          "pid": 735,
+          "name": "mediaanalysisd",
+          "cpu_percent": 289.6669063990029
+        },
+        {
+          "pid": 818,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 10.38854603766145
+        },
+        {
+          "pid": 22594,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 7.237276615953201
+        },
+        {
+          "pid": 22626,
+          "name": "Docker Desktop Helper (Renderer)",
+          "cpu_percent": 6.565915864267314
+        },
+        {
+          "pid": 69793,
+          "name": "VTEncoderXPCService",
+          "cpu_percent": 6.388820846901772
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 4.907366151414527,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.05174633400019957,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 378.95867401315934,
+      "maximum_process_percent": 321.62044014291865,
+      "top_processes": [
+        {
+          "pid": 735,
+          "name": "mediaanalysisd",
+          "cpu_percent": 321.62044014291865
+        },
+        {
+          "pid": 818,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 9.98372126787843
+        },
+        {
+          "pid": 69793,
+          "name": "VTEncoderXPCService",
+          "cpu_percent": 7.9603261454529175
+        },
+        {
+          "pid": 69777,
+          "name": "VTDecoderXPCService",
+          "cpu_percent": 7.88832815554032
+        },
+        {
+          "pid": 1270,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 3.650994843309059
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.546635034805692,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04781241700038663,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 350.5089959377555,
+      "maximum_process_percent": 286.6609877029351,
+      "top_processes": [
+        {
+          "pid": 735,
+          "name": "mediaanalysisd",
+          "cpu_percent": 286.6609877029351
+        },
+        {
+          "pid": 818,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 18.107430020913135
+        },
+        {
+          "pid": 69793,
+          "name": "VTEncoderXPCService",
+          "cpu_percent": 5.017060680536721
+        },
+        {
+          "pid": 69777,
+          "name": "VTDecoderXPCService",
+          "cpu_percent": 4.86217311715285
+        },
+        {
+          "pid": 1270,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 3.9208514483642385
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.564925994399853,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.048108167000464164,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 461.60433240331906,
+      "maximum_process_percent": 329.03201429220667,
+      "top_processes": [
+        {
+          "pid": 735,
+          "name": "mediaanalysisd",
+          "cpu_percent": 329.03201429220667
+        },
+        {
+          "pid": 1290,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 51.78510577038649
+        },
+        {
+          "pid": 818,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 12.452588159759708
+        },
+        {
+          "pid": 69777,
+          "name": "VTDecoderXPCService",
+          "cpu_percent": 9.77373053398096
+        },
+        {
+          "pid": 69793,
+          "name": "VTEncoderXPCService",
+          "cpu_percent": 8.379605564310465
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.850251941803817,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.0511800830008724,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 410.22937352568175,
+      "maximum_process_percent": 308.20315750129794,
+      "top_processes": [
+        {
+          "pid": 735,
+          "name": "mediaanalysisd",
+          "cpu_percent": 308.20315750129794
+        },
+        {
+          "pid": 22594,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 44.6158059936377
+        },
+        {
+          "pid": 818,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 10.120336063443878
+        },
+        {
+          "pid": 69793,
+          "name": "VTEncoderXPCService",
+          "cpu_percent": 8.62608347387844
+        },
+        {
+          "pid": 69777,
+          "name": "VTDecoderXPCService",
+          "cpu_percent": 8.08697132190773
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.963478097453589,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.052465916000073776,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 392.2794482740182,
+      "maximum_process_percent": 330.151366396592,
+      "top_processes": [
+        {
+          "pid": 735,
+          "name": "mediaanalysisd",
+          "cpu_percent": 330.151366396592
+        },
+        {
+          "pid": 818,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 9.845648968245953
+        },
+        {
+          "pid": 69793,
+          "name": "VTEncoderXPCService",
+          "cpu_percent": 8.562250592347066
+        },
+        {
+          "pid": 69777,
+          "name": "VTDecoderXPCService",
+          "cpu_percent": 6.188835379211624
+        },
+        {
+          "pid": 1270,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 3.8223558924927015
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.983161390571169,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.05267291699965426,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 395.1639574010218,
+      "maximum_process_percent": 320.92192196294013,
+      "top_processes": [
+        {
+          "pid": 735,
+          "name": "mediaanalysisd",
+          "cpu_percent": 320.92192196294013
+        },
+        {
+          "pid": 818,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 10.456415828685502
+        },
+        {
+          "pid": 69793,
+          "name": "VTEncoderXPCService",
+          "cpu_percent": 5.803849005901942
+        },
+        {
+          "pid": 69777,
+          "name": "VTDecoderXPCService",
+          "cpu_percent": 5.552466413537365
+        },
+        {
+          "pid": 685,
+          "name": "fontd",
+          "cpu_percent": 3.7511694455305853
+        }
+      ],
+      "new_or_exited_processes": 1,
+      "observer_cpu_percent": 3.1238033102166067,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.03221645799931139,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 481.03282326757835,
+      "maximum_process_percent": 314.0006555472052,
+      "top_processes": [
+        {
+          "pid": 735,
+          "name": "mediaanalysisd",
+          "cpu_percent": 314.0006555472052
+        },
+        {
+          "pid": 22594,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 74.19121400910316
+        },
+        {
+          "pid": 22501,
+          "name": "com.docker.backend",
+          "cpu_percent": 18.80820710483687
+        },
+        {
+          "pid": 818,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 9.961397987970438
+        },
+        {
+          "pid": 69777,
+          "name": "VTDecoderXPCService",
+          "cpu_percent": 9.149989196165668
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 5.284372671101522,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.05612670800110209,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 365.4317854817408,
+      "maximum_process_percent": 303.9933382465574,
+      "top_processes": [
+        {
+          "pid": 735,
+          "name": "mediaanalysisd",
+          "cpu_percent": 303.9933382465574
+        },
+        {
+          "pid": 818,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 10.14743640180326
+        },
+        {
+          "pid": 69793,
+          "name": "VTEncoderXPCService",
+          "cpu_percent": 8.983262656305332
+        },
+        {
+          "pid": 69777,
+          "name": "VTDecoderXPCService",
+          "cpu_percent": 7.835339699982622
+        },
+        {
+          "pid": 22594,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 4.280563956616195
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.876054264464876,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.05137116699916078,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 417.26267721862376,
+      "maximum_process_percent": 294.4808353676144,
+      "top_processes": [
+        {
+          "pid": 735,
+          "name": "mediaanalysisd",
+          "cpu_percent": 294.4808353676144
+        },
+        {
+          "pid": 22594,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 23.91211359377064
+        },
+        {
+          "pid": 22626,
+          "name": "Docker Desktop Helper (Renderer)",
+          "cpu_percent": 16.966841740180598
+        },
+        {
+          "pid": 818,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 10.665757299667034
+        },
+        {
+          "pid": 69793,
+          "name": "VTEncoderXPCService",
+          "cpu_percent": 9.091087649259245
+        }
+      ],
+      "new_or_exited_processes": 3,
+      "observer_cpu_percent": 5.076106475644972,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.05372749999878579,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 397.4294227267133,
+      "maximum_process_percent": 325.0248731015221,
+      "top_processes": [
+        {
+          "pid": 735,
+          "name": "mediaanalysisd",
+          "cpu_percent": 325.0248731015221
+        },
+        {
+          "pid": 818,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 10.307277455416266
+        },
+        {
+          "pid": 22626,
+          "name": "Docker Desktop Helper (Renderer)",
+          "cpu_percent": 9.923069059247718
+        },
+        {
+          "pid": 69793,
+          "name": "VTEncoderXPCService",
+          "cpu_percent": 8.555098150703087
+        },
+        {
+          "pid": 69777,
+          "name": "VTDecoderXPCService",
+          "cpu_percent": 7.885481936148005
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.88383877267647,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.05147766699883505,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    }
+  ]
+}

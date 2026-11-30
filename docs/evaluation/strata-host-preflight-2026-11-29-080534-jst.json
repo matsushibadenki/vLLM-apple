@@ -1,0 +1,113 @@
+{
+  "passed": true,
+  "observations": [
+    {
+      "total_percent": 141.96454479711548,
+      "maximum_process_percent": 27.762286063584245,
+      "top_processes": [
+        {
+          "pid": 1430,
+          "name": "Brave Browser Helper (Aperitif)",
+          "cpu_percent": 27.762286063584245
+        },
+        {
+          "pid": 924,
+          "name": "Brave Browser Helper (Aperitif)",
+          "cpu_percent": 11.00219810375423
+        },
+        {
+          "pid": 1421,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 10.252899708486764
+        },
+        {
+          "pid": 2040,
+          "name": "Codex (Aperitif)",
+          "cpu_percent": 8.176718738288384
+        },
+        {
+          "pid": 2330,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 7.450055398715431
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.2298444739475265,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04450354199980211,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 145.79378956704952,
+      "maximum_process_percent": 28.166192269389683,
+      "top_processes": [
+        {
+          "pid": 1430,
+          "name": "Brave Browser Helper (Aperitif)",
+          "cpu_percent": 28.166192269389683
+        },
+        {
+          "pid": 1421,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 15.086187899731874
+        },
+        {
+          "pid": 924,
+          "name": "Brave Browser Helper (Aperitif)",
+          "cpu_percent": 10.04496874126758
+        },
+        {
+          "pid": 2040,
+          "name": "Codex (Aperitif)",
+          "cpu_percent": 9.376761308680521
+        },
+        {
+          "pid": 2330,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 5.577502460084078
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.224653490254506,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.044012917000145535,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 159.91225578146,
+      "maximum_process_percent": 27.668480421479128,
+      "top_processes": [
+        {
+          "pid": 1430,
+          "name": "Brave Browser Helper (Aperitif)",
+          "cpu_percent": 27.668480421479128
+        },
+        {
+          "pid": 2040,
+          "name": "Codex (Aperitif)",
+          "cpu_percent": 14.926953786022745
+        },
+        {
+          "pid": 2330,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 14.359025122341508
+        },
+        {
+          "pid": 924,
+          "name": "Brave Browser Helper (Aperitif)",
+          "cpu_percent": 11.921795346053258
+        },
+        {
+          "pid": 1421,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 11.768046702289679
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 3.759150279821148,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.03890416699960042,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    }
+  ]
+}

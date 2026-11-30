@@ -1,0 +1,401 @@
+{
+  "passed": false,
+  "observations": [
+    {
+      "total_percent": 1059.8012445040506,
+      "maximum_process_percent": 133.43761232898248,
+      "top_processes": [
+        {
+          "pid": 66155,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 133.43761232898248
+        },
+        {
+          "pid": 48200,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 125.54962651004156
+        },
+        {
+          "pid": 66154,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 29.469288155759067
+        },
+        {
+          "pid": 985,
+          "name": "Brave Browser",
+          "cpu_percent": 26.64804082291865
+        },
+        {
+          "pid": 66005,
+          "name": "Python",
+          "cpu_percent": 21.83750323718934
+        }
+      ],
+      "new_or_exited_processes": 6,
+      "observer_cpu_percent": 7.246712803492502,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.29374087500036694,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 1113.60773078613,
+      "maximum_process_percent": 120.66675139726415,
+      "top_processes": [
+        {
+          "pid": 66155,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 120.66675139726415
+        },
+        {
+          "pid": 66154,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 69.2248587288544
+        },
+        {
+          "pid": 48200,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 67.02453633506197
+        },
+        {
+          "pid": 48129,
+          "name": "com.docker.backend",
+          "cpu_percent": 36.972544406448
+        },
+        {
+          "pid": 985,
+          "name": "Brave Browser",
+          "cpu_percent": 34.053288556670104
+        }
+      ],
+      "new_or_exited_processes": 7,
+      "observer_cpu_percent": 8.199907003527988,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.1575856669987843,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 1050.7061537007473,
+      "maximum_process_percent": 76.65870076880309,
+      "top_processes": [
+        {
+          "pid": 66154,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 76.65870076880309
+        },
+        {
+          "pid": 66155,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 61.282874875377075
+        },
+        {
+          "pid": 48200,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 52.61524570007298
+        },
+        {
+          "pid": 66074,
+          "name": "swift-frontend",
+          "cpu_percent": 38.79335676452154
+        },
+        {
+          "pid": 66005,
+          "name": "Python",
+          "cpu_percent": 38.13185252985552
+        }
+      ],
+      "new_or_exited_processes": 7,
+      "observer_cpu_percent": 7.913569726178194,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.09566562500185682,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 1009.7083938932162,
+      "maximum_process_percent": 70.90452675865791,
+      "top_processes": [
+        {
+          "pid": 23744,
+          "name": "python3.10",
+          "cpu_percent": 70.90452675865791
+        },
+        {
+          "pid": 66073,
+          "name": "swift-frontend",
+          "cpu_percent": 65.74159885952035
+        },
+        {
+          "pid": 66213,
+          "name": "swift-frontend",
+          "cpu_percent": 63.25997443574214
+        },
+        {
+          "pid": 23743,
+          "name": "python3.10",
+          "cpu_percent": 62.00624492624336
+        },
+        {
+          "pid": 23746,
+          "name": "python3.10",
+          "cpu_percent": 61.90012741700084
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 7.008049025727585,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.08416999999826658,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 1011.2198512965311,
+      "maximum_process_percent": 65.7378991424915,
+      "top_processes": [
+        {
+          "pid": 65595,
+          "name": "swift-frontend",
+          "cpu_percent": 65.7378991424915
+        },
+        {
+          "pid": 65659,
+          "name": "swift-frontend",
+          "cpu_percent": 64.56128191074723
+        },
+        {
+          "pid": 66075,
+          "name": "swift-frontend",
+          "cpu_percent": 64.49349699861074
+        },
+        {
+          "pid": 66074,
+          "name": "swift-frontend",
+          "cpu_percent": 64.33736984406698
+        },
+        {
+          "pid": 23745,
+          "name": "python3.10",
+          "cpu_percent": 64.29295996004045
+        }
+      ],
+      "new_or_exited_processes": 10,
+      "observer_cpu_percent": 6.588278813163355,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.07198208400222939,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 994.525247886522,
+      "maximum_process_percent": 58.59283624467101,
+      "top_processes": [
+        {
+          "pid": 65659,
+          "name": "swift-frontend",
+          "cpu_percent": 58.59283624467101
+        },
+        {
+          "pid": 66073,
+          "name": "swift-frontend",
+          "cpu_percent": 56.75282408925848
+        },
+        {
+          "pid": 66075,
+          "name": "swift-frontend",
+          "cpu_percent": 56.48185437987
+        },
+        {
+          "pid": 66074,
+          "name": "swift-frontend",
+          "cpu_percent": 56.296955775336215
+        },
+        {
+          "pid": 23743,
+          "name": "python3.10",
+          "cpu_percent": 56.227764760369055
+        }
+      ],
+      "new_or_exited_processes": 8,
+      "observer_cpu_percent": 7.360707471648135,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.08311787500133505,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 999.4901031573518,
+      "maximum_process_percent": 63.99446561194372,
+      "top_processes": [
+        {
+          "pid": 66075,
+          "name": "swift-frontend",
+          "cpu_percent": 63.99446561194372
+        },
+        {
+          "pid": 65595,
+          "name": "swift-frontend",
+          "cpu_percent": 58.072729470872005
+        },
+        {
+          "pid": 23746,
+          "name": "python3.10",
+          "cpu_percent": 57.15296969918263
+        },
+        {
+          "pid": 23745,
+          "name": "python3.10",
+          "cpu_percent": 57.10855283889844
+        },
+        {
+          "pid": 23743,
+          "name": "python3.10",
+          "cpu_percent": 56.94808511816412
+        }
+      ],
+      "new_or_exited_processes": 7,
+      "observer_cpu_percent": 7.160594433586181,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.07866037500207312,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 1002.0705059973853,
+      "maximum_process_percent": 100.0705737736019,
+      "top_processes": [
+        {
+          "pid": 66154,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 100.0705737736019
+        },
+        {
+          "pid": 66213,
+          "name": "swift-frontend",
+          "cpu_percent": 53.040741120515015
+        },
+        {
+          "pid": 23746,
+          "name": "python3.10",
+          "cpu_percent": 52.284231874592905
+        },
+        {
+          "pid": 66225,
+          "name": "Python",
+          "cpu_percent": 51.62195127482459
+        },
+        {
+          "pid": 23743,
+          "name": "python3.10",
+          "cpu_percent": 50.98757186772613
+        }
+      ],
+      "new_or_exited_processes": 6,
+      "observer_cpu_percent": 6.87608800741681,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.07795220800107927,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 989.0938832298395,
+      "maximum_process_percent": 57.00352856094864,
+      "top_processes": [
+        {
+          "pid": 66225,
+          "name": "Python",
+          "cpu_percent": 57.00352856094864
+        },
+        {
+          "pid": 66226,
+          "name": "swift-frontend",
+          "cpu_percent": 54.38821510517187
+        },
+        {
+          "pid": 65659,
+          "name": "swift-frontend",
+          "cpu_percent": 53.77109622821003
+        },
+        {
+          "pid": 66073,
+          "name": "swift-frontend",
+          "cpu_percent": 52.92262219542998
+        },
+        {
+          "pid": 23743,
+          "name": "python3.10",
+          "cpu_percent": 52.41010304487791
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 7.712295676099419,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.09323145899907104,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 955.7582354962018,
+      "maximum_process_percent": 148.7263656741089,
+      "top_processes": [
+        {
+          "pid": 48200,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 148.7263656741089
+        },
+        {
+          "pid": 66155,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 74.57936893777823
+        },
+        {
+          "pid": 66154,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 70.05705162683184
+        },
+        {
+          "pid": 66226,
+          "name": "swift-frontend",
+          "cpu_percent": 37.63288815292265
+        },
+        {
+          "pid": 48129,
+          "name": "com.docker.backend",
+          "cpu_percent": 36.819571341708
+        }
+      ],
+      "new_or_exited_processes": 3,
+      "observer_cpu_percent": 7.645411497189414,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.14801808400079608,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 1059.1668826834352,
+      "maximum_process_percent": 66.35430400806229,
+      "top_processes": [
+        {
+          "pid": 23745,
+          "name": "python3.10",
+          "cpu_percent": 66.35430400806229
+        },
+        {
+          "pid": 66213,
+          "name": "swift-frontend",
+          "cpu_percent": 65.24594726361913
+        },
+        {
+          "pid": 23743,
+          "name": "python3.10",
+          "cpu_percent": 65.13181693094
+        },
+        {
+          "pid": 23746,
+          "name": "python3.10",
+          "cpu_percent": 64.7752898576251
+        },
+        {
+          "pid": 66226,
+          "name": "swift-frontend",
+          "cpu_percent": 64.74353488444535
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 7.005228111718591,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.07550316600099904,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    }
+  ]
+}

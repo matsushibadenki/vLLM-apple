@@ -1,0 +1,437 @@
+{
+  "passed": false,
+  "observations": [
+    {
+      "total_percent": 433.86851564304334,
+      "maximum_process_percent": 202.61441550721776,
+      "top_processes": [
+        {
+          "pid": 731,
+          "name": "mediaanalysisd",
+          "cpu_percent": 202.61441550721776
+        },
+        {
+          "pid": 63337,
+          "name": "python3.10",
+          "cpu_percent": 100.28644047609114
+        },
+        {
+          "pid": 63336,
+          "name": "python3.10",
+          "cpu_percent": 99.30585597937177
+        },
+        {
+          "pid": 22289,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 7.184325779105074
+        },
+        {
+          "pid": 58665,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 1.8892818011783408
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 2.6185008131799723,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.027154417002748232,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 532.8517359044359,
+      "maximum_process_percent": 172.85250482906437,
+      "top_processes": [
+        {
+          "pid": 731,
+          "name": "mediaanalysisd",
+          "cpu_percent": 172.85250482906437
+        },
+        {
+          "pid": 63336,
+          "name": "python3.10",
+          "cpu_percent": 99.90634717119596
+        },
+        {
+          "pid": 63337,
+          "name": "python3.10",
+          "cpu_percent": 99.45967814408091
+        },
+        {
+          "pid": 28399,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 99.10874237559408
+        },
+        {
+          "pid": 28360,
+          "name": "com.docker.backend",
+          "cpu_percent": 24.069626201173488
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 2.8467536662890716,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.02936320899607381,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 521.095907572733,
+      "maximum_process_percent": 203.97244173897687,
+      "top_processes": [
+        {
+          "pid": 731,
+          "name": "mediaanalysisd",
+          "cpu_percent": 203.97244173897687
+        },
+        {
+          "pid": 63337,
+          "name": "python3.10",
+          "cpu_percent": 100.3250523341364
+        },
+        {
+          "pid": 63336,
+          "name": "python3.10",
+          "cpu_percent": 100.20262723240346
+        },
+        {
+          "pid": 28399,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 11.201126009369913
+        },
+        {
+          "pid": 22289,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 7.726324145195987
+        }
+      ],
+      "new_or_exited_processes": 1,
+      "observer_cpu_percent": 3.0733695379891355,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.031682458000432234,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 555.9423793905559,
+      "maximum_process_percent": 203.41091834819946,
+      "top_processes": [
+        {
+          "pid": 731,
+          "name": "mediaanalysisd",
+          "cpu_percent": 203.41091834819946
+        },
+        {
+          "pid": 63336,
+          "name": "python3.10",
+          "cpu_percent": 100.10070135454109
+        },
+        {
+          "pid": 65878,
+          "name": "python3.10",
+          "cpu_percent": 100.05689232955652
+        },
+        {
+          "pid": 63337,
+          "name": "python3.10",
+          "cpu_percent": 99.49314149543702
+        },
+        {
+          "pid": 28429,
+          "name": "Docker Desktop Helper (Renderer)",
+          "cpu_percent": 16.751186525953397
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 3.3614901913457227,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.034710416999587324,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 528.6678609151865,
+      "maximum_process_percent": 189.2391892260012,
+      "top_processes": [
+        {
+          "pid": 731,
+          "name": "mediaanalysisd",
+          "cpu_percent": 189.2391892260012
+        },
+        {
+          "pid": 63337,
+          "name": "python3.10",
+          "cpu_percent": 100.37096154528034
+        },
+        {
+          "pid": 65878,
+          "name": "python3.10",
+          "cpu_percent": 100.0324601110459
+        },
+        {
+          "pid": 63336,
+          "name": "python3.10",
+          "cpu_percent": 99.81483360300929
+        },
+        {
+          "pid": 22289,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 14.034455293834073
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 3.26850667236776,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.03374466599780135,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 649.865736691002,
+      "maximum_process_percent": 202.40052132155338,
+      "top_processes": [
+        {
+          "pid": 731,
+          "name": "mediaanalysisd",
+          "cpu_percent": 202.40052132155338
+        },
+        {
+          "pid": 65878,
+          "name": "python3.10",
+          "cpu_percent": 100.73188698761838
+        },
+        {
+          "pid": 63337,
+          "name": "python3.10",
+          "cpu_percent": 100.11107196454357
+        },
+        {
+          "pid": 63336,
+          "name": "python3.10",
+          "cpu_percent": 100.09807007597132
+        },
+        {
+          "pid": 22289,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 92.62301478634491
+        }
+      ],
+      "new_or_exited_processes": 1,
+      "observer_cpu_percent": 3.749687947724616,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.03905174999817973,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 542.0942425875648,
+      "maximum_process_percent": 204.86014459609723,
+      "top_processes": [
+        {
+          "pid": 731,
+          "name": "mediaanalysisd",
+          "cpu_percent": 204.86014459609723
+        },
+        {
+          "pid": 63337,
+          "name": "python3.10",
+          "cpu_percent": 99.61058975051066
+        },
+        {
+          "pid": 65878,
+          "name": "python3.10",
+          "cpu_percent": 99.55774434225378
+        },
+        {
+          "pid": 63336,
+          "name": "python3.10",
+          "cpu_percent": 99.46940703138067
+        },
+        {
+          "pid": 28399,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 10.351526251164357
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 3.6081624813716355,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.03738549999980023,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 544.241262730048,
+      "maximum_process_percent": 188.47303643551717,
+      "top_processes": [
+        {
+          "pid": 731,
+          "name": "mediaanalysisd",
+          "cpu_percent": 188.47303643551717
+        },
+        {
+          "pid": 63336,
+          "name": "python3.10",
+          "cpu_percent": 100.39163170852767
+        },
+        {
+          "pid": 63337,
+          "name": "python3.10",
+          "cpu_percent": 100.22434284832059
+        },
+        {
+          "pid": 65878,
+          "name": "python3.10",
+          "cpu_percent": 99.59611970677524
+        },
+        {
+          "pid": 28399,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 25.28686696317251
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 3.394286413091969,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.03509045800456079,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 630.9426884505432,
+      "maximum_process_percent": 204.35668645355824,
+      "top_processes": [
+        {
+          "pid": 731,
+          "name": "mediaanalysisd",
+          "cpu_percent": 204.35668645355824
+        },
+        {
+          "pid": 65878,
+          "name": "python3.10",
+          "cpu_percent": 100.57394118070263
+        },
+        {
+          "pid": 63336,
+          "name": "python3.10",
+          "cpu_percent": 100.16180826769822
+        },
+        {
+          "pid": 63337,
+          "name": "python3.10",
+          "cpu_percent": 99.9349369786854
+        },
+        {
+          "pid": 22289,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 80.34281653385513
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 3.300218208970414,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.03407287500158418,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 547.7918022599969,
+      "maximum_process_percent": 204.69951487385447,
+      "top_processes": [
+        {
+          "pid": 731,
+          "name": "mediaanalysisd",
+          "cpu_percent": 204.69951487385447
+        },
+        {
+          "pid": 65878,
+          "name": "python3.10",
+          "cpu_percent": 100.22181880931747
+        },
+        {
+          "pid": 63337,
+          "name": "python3.10",
+          "cpu_percent": 100.19899964157847
+        },
+        {
+          "pid": 63336,
+          "name": "python3.10",
+          "cpu_percent": 99.9619306724013
+        },
+        {
+          "pid": 22289,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 16.945843635120195
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 3.2731142453237525,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.03379383399442304,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 538.2832486547381,
+      "maximum_process_percent": 190.42037001303223,
+      "top_processes": [
+        {
+          "pid": 731,
+          "name": "mediaanalysisd",
+          "cpu_percent": 190.42037001303223
+        },
+        {
+          "pid": 65878,
+          "name": "python3.10",
+          "cpu_percent": 99.59387941446998
+        },
+        {
+          "pid": 63336,
+          "name": "python3.10",
+          "cpu_percent": 99.58632856030444
+        },
+        {
+          "pid": 63337,
+          "name": "python3.10",
+          "cpu_percent": 99.25274870469731
+        },
+        {
+          "pid": 22289,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 13.550970031334485
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 3.6035994351994067,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.0373868750029942,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 698.5783929681113,
+      "maximum_process_percent": 162.75357209909632,
+      "top_processes": [
+        {
+          "pid": 731,
+          "name": "mediaanalysisd",
+          "cpu_percent": 162.75357209909632
+        },
+        {
+          "pid": 28399,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 113.05359308045892
+        },
+        {
+          "pid": 63337,
+          "name": "python3.10",
+          "cpu_percent": 100.42993213532634
+        },
+        {
+          "pid": 65878,
+          "name": "python3.10",
+          "cpu_percent": 100.22416382621863
+        },
+        {
+          "pid": 63336,
+          "name": "python3.10",
+          "cpu_percent": 100.1206187309677
+        }
+      ],
+      "new_or_exited_processes": 4,
+      "observer_cpu_percent": 3.9749905133373096,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04172304099483881,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    }
+  ]
+}

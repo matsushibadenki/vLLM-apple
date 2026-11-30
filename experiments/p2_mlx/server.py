@@ -30,6 +30,9 @@ def main() -> None:
     parser = argparse.ArgumentParser(add_help=False)
     parser.add_argument('--cache-salt', default='')
     parser.add_argument('--disable-prefix-cache', action='store_true')
+    parser.add_argument('--semantic-prefix-cache', action='store_true',
+                        help='Experimental RuntimeService snapshots; omit to use the normal LRU path')
+    parser.add_argument('--minimum-cache-tokens', type=int, choices=range(4097), default=0)
     parser.add_argument('--compute-dtype', choices=('float16', 'float32'), default='float32')
     parser.add_argument('--scheduler-budget-ms', type=int, choices=(50, 500), default=50)
     parser.add_argument('--disable-spm-reuse', action='store_true')
@@ -123,7 +126,14 @@ def main() -> None:
         namespace = hashlib.sha256(json.dumps(identity, sort_keys=True).encode()).hexdigest()
         cli.prompt_cache_bytes = 256*1024**2
         cache.max_bytes = 256*1024**2
-        original_init(self, provider, IdentityPromptCache(cache, namespace, enabled=not options.disable_prefix_cache))
+        if options.semantic_prefix_cache:
+            if options.disable_prefix_cache:
+                raise ValueError('semantic and disabled cache options conflict')
+            from .semantic_cache import SemanticPromptCache
+            wrapped_cache = SemanticPromptCache(cache, namespace, minimum_tokens=max(512,options.minimum_cache_tokens))
+        else:
+            wrapped_cache = IdentityPromptCache(cache, namespace, enabled=not options.disable_prefix_cache, minimum_tokens=options.minimum_cache_tokens)
+        original_init(self, provider, wrapped_cache)
         self._time_budget._budget = options.scheduler_budget_ms / 1000
 
     def generate_request(self, request, args, *rest, **kwargs):

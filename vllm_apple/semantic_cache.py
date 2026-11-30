@@ -127,11 +127,21 @@ class SemanticAnchorCache:
         self,
         session_fingerprint: str,
         prefix_fingerprint: str,
+        *,
+        expected_handle: str | None = None,
     ) -> SemanticAnchor | None:
         _validate_sha256("session fingerprint", session_fingerprint)
         _validate_sha256("prefix fingerprint", prefix_fingerprint)
         with self._lock:
-            anchor = self._entries.pop((session_fingerprint, prefix_fingerprint), None)
+            key = (session_fingerprint, prefix_fingerprint)
+            anchor = self._entries.get(key)
+            if (
+                anchor is not None
+                and expected_handle is not None
+                and anchor.state_handle != expected_handle
+            ):
+                return None
+            anchor = self._entries.pop(key, None)
             if anchor is not None:
                 self._resident_bytes -= anchor.state_bytes
             return anchor
@@ -172,7 +182,8 @@ def semantic_prefix_fingerprint(token_ids: tuple[int, ...]) -> str:
 
 
 def semantic_prefix_boundaries(
-    token_ids: tuple[int, ...], positions: tuple[int, ...],
+    token_ids: tuple[int, ...],
+    positions: tuple[int, ...],
 ) -> tuple[tuple[int, str], ...]:
     """Build exact anchor lookup keys in one pass through the requested prefixes."""
     if not 1 <= len(token_ids) <= MAX_PREFIX_TOKENS:
@@ -190,8 +201,11 @@ def semantic_prefix_boundaries(
     for position in positions:
         for _ in range(position - previous):
             token_id = next(tokens)
-            if (not isinstance(token_id, int) or isinstance(token_id, bool)
-                    or not 0 <= token_id < 1 << 64):
+            if (
+                not isinstance(token_id, int)
+                or isinstance(token_id, bool)
+                or not 0 <= token_id < 1 << 64
+            ):
                 raise ValueError("semantic prefix tokens are invalid or unbounded")
             digest.update(token_id.to_bytes(8, "big", signed=False))
         boundaries.append((position, digest.hexdigest()))

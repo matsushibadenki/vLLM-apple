@@ -1,0 +1,437 @@
+{
+  "passed": false,
+  "observations": [
+    {
+      "total_percent": 450.2200616082672,
+      "maximum_process_percent": 268.35859063170864,
+      "top_processes": [
+        {
+          "pid": 735,
+          "name": "mediaanalysisd",
+          "cpu_percent": 268.35859063170864
+        },
+        {
+          "pid": 22594,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 22.817267736496266
+        },
+        {
+          "pid": 818,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 9.648214406877042
+        },
+        {
+          "pid": 69793,
+          "name": "VTEncoderXPCService",
+          "cpu_percent": 5.319225176948469
+        },
+        {
+          "pid": 69777,
+          "name": "VTDecoderXPCService",
+          "cpu_percent": 4.618389172207465
+        }
+      ],
+      "new_or_exited_processes": 1,
+      "observer_cpu_percent": 5.219045159863192,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.055113540998718236,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 437.3894964066483,
+      "maximum_process_percent": 282.93475286932875,
+      "top_processes": [
+        {
+          "pid": 735,
+          "name": "mediaanalysisd",
+          "cpu_percent": 282.93475286932875
+        },
+        {
+          "pid": 22594,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 21.480035278662452
+        },
+        {
+          "pid": 818,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 9.507556598758557
+        },
+        {
+          "pid": 69793,
+          "name": "VTEncoderXPCService",
+          "cpu_percent": 6.044155742236431
+        },
+        {
+          "pid": 69777,
+          "name": "VTDecoderXPCService",
+          "cpu_percent": 5.941450655520702
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.802230874958028,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.05041133300255751,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 415.95291805184905,
+      "maximum_process_percent": 271.46618746555384,
+      "top_processes": [
+        {
+          "pid": 735,
+          "name": "mediaanalysisd",
+          "cpu_percent": 271.46618746555384
+        },
+        {
+          "pid": 818,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 10.477631404440098
+        },
+        {
+          "pid": 69777,
+          "name": "VTDecoderXPCService",
+          "cpu_percent": 6.51001036473333
+        },
+        {
+          "pid": 69793,
+          "name": "VTEncoderXPCService",
+          "cpu_percent": 5.913700261415609
+        },
+        {
+          "pid": 1270,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 3.9396143029410475
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.109747783335402,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.042614291996869724,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 430.29124565625125,
+      "maximum_process_percent": 284.8279956922281,
+      "top_processes": [
+        {
+          "pid": 735,
+          "name": "mediaanalysisd",
+          "cpu_percent": 284.8279956922281
+        },
+        {
+          "pid": 818,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 19.158390087590067
+        },
+        {
+          "pid": 69793,
+          "name": "VTEncoderXPCService",
+          "cpu_percent": 6.682709905875302
+        },
+        {
+          "pid": 69777,
+          "name": "VTDecoderXPCService",
+          "cpu_percent": 6.260257509860102
+        },
+        {
+          "pid": 1270,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 3.883624588440389
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.66975990018836,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04939912499685306,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 496.1316788513443,
+      "maximum_process_percent": 251.1448717082175,
+      "top_processes": [
+        {
+          "pid": 735,
+          "name": "mediaanalysisd",
+          "cpu_percent": 251.1448717082175
+        },
+        {
+          "pid": 22594,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 26.098625428469287
+        },
+        {
+          "pid": 881,
+          "name": "appstoreagent",
+          "cpu_percent": 14.502857488490681
+        },
+        {
+          "pid": 818,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 9.65487500961028
+        },
+        {
+          "pid": 1145,
+          "name": "trustd",
+          "cpu_percent": 8.786352015187804
+        }
+      ],
+      "new_or_exited_processes": 4,
+      "observer_cpu_percent": 4.660456467251786,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.050306999997701496,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 682.8268227686991,
+      "maximum_process_percent": 256.51565268316966,
+      "top_processes": [
+        {
+          "pid": 735,
+          "name": "mediaanalysisd",
+          "cpu_percent": 256.51565268316966
+        },
+        {
+          "pid": 22594,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 71.66766582423753
+        },
+        {
+          "pid": 881,
+          "name": "appstoreagent",
+          "cpu_percent": 25.453855793438095
+        },
+        {
+          "pid": 693,
+          "name": "suggestd",
+          "cpu_percent": 21.6419028060187
+        },
+        {
+          "pid": 1145,
+          "name": "trustd",
+          "cpu_percent": 21.569370164263734
+        }
+      ],
+      "new_or_exited_processes": 3,
+      "observer_cpu_percent": 5.345882361828661,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.05625933300325414,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 661.1428591011049,
+      "maximum_process_percent": 265.66782462765246,
+      "top_processes": [
+        {
+          "pid": 735,
+          "name": "mediaanalysisd",
+          "cpu_percent": 265.66782462765246
+        },
+        {
+          "pid": 881,
+          "name": "appstoreagent",
+          "cpu_percent": 51.105459958199255
+        },
+        {
+          "pid": 759,
+          "name": "duetexpertd",
+          "cpu_percent": 43.891368263534844
+        },
+        {
+          "pid": 29832,
+          "name": "AMPLibraryAgent",
+          "cpu_percent": 26.751564965621775
+        },
+        {
+          "pid": 693,
+          "name": "suggestd",
+          "cpu_percent": 16.575419697973896
+        }
+      ],
+      "new_or_exited_processes": 5,
+      "observer_cpu_percent": 3.5752422999280586,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.037816875003045425,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 611.2453122655983,
+      "maximum_process_percent": 169.8323004884088,
+      "top_processes": [
+        {
+          "pid": 735,
+          "name": "mediaanalysisd",
+          "cpu_percent": 169.8323004884088
+        },
+        {
+          "pid": 713,
+          "name": "deleted",
+          "cpu_percent": 58.556331964030534
+        },
+        {
+          "pid": 708,
+          "name": "cloudd",
+          "cpu_percent": 44.284320148652135
+        },
+        {
+          "pid": 805,
+          "name": "triald",
+          "cpu_percent": 20.915362666184375
+        },
+        {
+          "pid": 640,
+          "name": "tccd",
+          "cpu_percent": 12.038933964310022
+        }
+      ],
+      "new_or_exited_processes": 4,
+      "observer_cpu_percent": 4.70791650288841,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.051375875002122484,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 607.7205756870578,
+      "maximum_process_percent": 257.7701969145205,
+      "top_processes": [
+        {
+          "pid": 735,
+          "name": "mediaanalysisd",
+          "cpu_percent": 257.7701969145205
+        },
+        {
+          "pid": 708,
+          "name": "cloudd",
+          "cpu_percent": 51.66895534218755
+        },
+        {
+          "pid": 640,
+          "name": "tccd",
+          "cpu_percent": 20.857921567515213
+        },
+        {
+          "pid": 423,
+          "name": "loginwindow",
+          "cpu_percent": 10.609166202661797
+        },
+        {
+          "pid": 818,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 10.137649832284993
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 5.353816321580898,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.05909149999934016,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 604.0632206045568,
+      "maximum_process_percent": 282.74768376968484,
+      "top_processes": [
+        {
+          "pid": 735,
+          "name": "mediaanalysisd",
+          "cpu_percent": 282.74768376968484
+        },
+        {
+          "pid": 708,
+          "name": "cloudd",
+          "cpu_percent": 57.45034839700224
+        },
+        {
+          "pid": 759,
+          "name": "duetexpertd",
+          "cpu_percent": 32.74299638929917
+        },
+        {
+          "pid": 640,
+          "name": "tccd",
+          "cpu_percent": 17.769242813701055
+        },
+        {
+          "pid": 29831,
+          "name": "media-indexer",
+          "cpu_percent": 11.546992073904038
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.78632103229251,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.05070675000024494,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 642.2463431087143,
+      "maximum_process_percent": 272.27211716072844,
+      "top_processes": [
+        {
+          "pid": 735,
+          "name": "mediaanalysisd",
+          "cpu_percent": 272.27211716072844
+        },
+        {
+          "pid": 759,
+          "name": "duetexpertd",
+          "cpu_percent": 82.56895576490261
+        },
+        {
+          "pid": 22594,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 37.356645401372774
+        },
+        {
+          "pid": 29831,
+          "name": "media-indexer",
+          "cpu_percent": 29.003677607031783
+        },
+        {
+          "pid": 713,
+          "name": "deleted",
+          "cpu_percent": 26.205953091858046
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.865211548076996,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.051447582998662256,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 465.2164913150201,
+      "maximum_process_percent": 270.4847100030758,
+      "top_processes": [
+        {
+          "pid": 735,
+          "name": "mediaanalysisd",
+          "cpu_percent": 270.4847100030758
+        },
+        {
+          "pid": 1251,
+          "name": "CategoriesService",
+          "cpu_percent": 30.94149282343496
+        },
+        {
+          "pid": 759,
+          "name": "duetexpertd",
+          "cpu_percent": 15.95137613627708
+        },
+        {
+          "pid": 818,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 9.55612040463082
+        },
+        {
+          "pid": 872,
+          "name": "ContextService",
+          "cpu_percent": 7.44487661544822
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 5.100730601370594,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.05356066599779297,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    }
+  ]
+}

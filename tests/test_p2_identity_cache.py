@@ -45,6 +45,19 @@ class P2IdentityCacheTests(unittest.TestCase):
         self.assertEqual(first.snapshot()['removed_entries'], 1)
         self.assertFalse(first.snapshot()['qualification'])
 
+    def test_short_requests_do_not_admit_states_or_replace_long_prefix(self):
+        cache = Cache()
+        wrapper = IdentityPromptCache(cache, 'a', minimum_tokens=3)
+        wrapper.insert_cache('model', [1, 2, 3], ['long-state'])
+        wrapper.insert_cache('model', [9], ['short-state'])
+        self.assertEqual(len(cache), 1)
+        self.assertEqual(wrapper.fetch_nearest_cache('model', [1, 2, 3, 4]),
+                         (['long-state'], [4]))
+        self.assertEqual(wrapper.snapshot()['skipped_short_inserts'], 1)
+        for invalid in (-1, True, 4097):
+            with self.assertRaises(ValueError):
+                IdentityPromptCache(Cache(), 'a', minimum_tokens=invalid)
+
     def test_disabled_cache_is_real_miss_baseline(self):
         wrapper = IdentityPromptCache(Cache(), 'a', enabled=False)
         wrapper.insert_cache('model', [1], ['state'])

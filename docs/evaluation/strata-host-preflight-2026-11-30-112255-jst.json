@@ -1,0 +1,365 @@
+{
+  "passed": false,
+  "observations": [
+    {
+      "total_percent": 1316.227201941206,
+      "maximum_process_percent": 132.47743398390602,
+      "top_processes": [
+        {
+          "pid": 70803,
+          "name": "Adobe Media Encoder 2027",
+          "cpu_percent": 132.47743398390602
+        },
+        {
+          "pid": 70820,
+          "name": "PProHeadless",
+          "cpu_percent": 75.40041872938374
+        },
+        {
+          "pid": 75303,
+          "name": "python3.10",
+          "cpu_percent": 54.42012520218362
+        },
+        {
+          "pid": 72006,
+          "name": "python3.10",
+          "cpu_percent": 54.18533588606779
+        },
+        {
+          "pid": 72009,
+          "name": "python3.10",
+          "cpu_percent": 46.54230080190501
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 9.081199191979119,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.18234904099881533,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 815.2061837071172,
+      "maximum_process_percent": 124.58180411673587,
+      "top_processes": [
+        {
+          "pid": 70803,
+          "name": "Adobe Media Encoder 2027",
+          "cpu_percent": 124.58180411673587
+        },
+        {
+          "pid": 70820,
+          "name": "PProHeadless",
+          "cpu_percent": 87.88285889844748
+        },
+        {
+          "pid": 70855,
+          "name": "VTDecoderXPCService",
+          "cpu_percent": 83.10332033352596
+        },
+        {
+          "pid": 75305,
+          "name": "python3.10",
+          "cpu_percent": 59.348601636629525
+        },
+        {
+          "pid": 72009,
+          "name": "python3.10",
+          "cpu_percent": 59.079546577760965
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 9.420274797614294,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.23914279099881242,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 887.0071519170959,
+      "maximum_process_percent": 127.101247563118,
+      "top_processes": [
+        {
+          "pid": 70803,
+          "name": "Adobe Media Encoder 2027",
+          "cpu_percent": 127.101247563118
+        },
+        {
+          "pid": 70820,
+          "name": "PProHeadless",
+          "cpu_percent": 105.96627012944145
+        },
+        {
+          "pid": 4679,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 45.14007703268475
+        },
+        {
+          "pid": 72006,
+          "name": "python3.10",
+          "cpu_percent": 45.04932338129666
+        },
+        {
+          "pid": 72004,
+          "name": "python3.10",
+          "cpu_percent": 43.81807860935928
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 7.801461027634744,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.3449090829999477,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 1138.7145777554456,
+      "maximum_process_percent": 182.23827448280986,
+      "top_processes": [
+        {
+          "pid": 41555,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 182.23827448280986
+        },
+        {
+          "pid": 72006,
+          "name": "python3.10",
+          "cpu_percent": 68.33322593610062
+        },
+        {
+          "pid": 75305,
+          "name": "python3.10",
+          "cpu_percent": 67.30389078344133
+        },
+        {
+          "pid": 75606,
+          "name": "python3.10",
+          "cpu_percent": 67.29450882241412
+        },
+        {
+          "pid": 72004,
+          "name": "python3.10",
+          "cpu_percent": 66.86581064406238
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 5.640165118288842,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.06386595899857639,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 924.8617506794745,
+      "maximum_process_percent": 80.58823070212203,
+      "top_processes": [
+        {
+          "pid": 72006,
+          "name": "python3.10",
+          "cpu_percent": 80.58823070212203
+        },
+        {
+          "pid": 75303,
+          "name": "python3.10",
+          "cpu_percent": 80.19902333810853
+        },
+        {
+          "pid": 72009,
+          "name": "python3.10",
+          "cpu_percent": 80.11191319191117
+        },
+        {
+          "pid": 72004,
+          "name": "python3.10",
+          "cpu_percent": 80.1072980848304
+        },
+        {
+          "pid": 75305,
+          "name": "python3.10",
+          "cpu_percent": 79.66905520805182
+        }
+      ],
+      "new_or_exited_processes": 1,
+      "observer_cpu_percent": 5.4265081088188,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.05888016700009757,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 898.5294516485005,
+      "maximum_process_percent": 87.91977836208198,
+      "top_processes": [
+        {
+          "pid": 75303,
+          "name": "python3.10",
+          "cpu_percent": 87.91977836208198
+        },
+        {
+          "pid": 72007,
+          "name": "python3.10",
+          "cpu_percent": 87.86277151916882
+        },
+        {
+          "pid": 75305,
+          "name": "python3.10",
+          "cpu_percent": 87.82897593151327
+        },
+        {
+          "pid": 72009,
+          "name": "python3.10",
+          "cpu_percent": 87.43679856264338
+        },
+        {
+          "pid": 72004,
+          "name": "python3.10",
+          "cpu_percent": 87.20580015030873
+        }
+      ],
+      "new_or_exited_processes": 6,
+      "observer_cpu_percent": 5.336248725020889,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.08917437499985681,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 954.1681098499928,
+      "maximum_process_percent": 76.52835640235361,
+      "top_processes": [
+        {
+          "pid": 75303,
+          "name": "python3.10",
+          "cpu_percent": 76.52835640235361
+        },
+        {
+          "pid": 72009,
+          "name": "python3.10",
+          "cpu_percent": 75.6684996341432
+        },
+        {
+          "pid": 72004,
+          "name": "python3.10",
+          "cpu_percent": 75.66021939562985
+        },
+        {
+          "pid": 72006,
+          "name": "python3.10",
+          "cpu_percent": 75.49295857767655
+        },
+        {
+          "pid": 75305,
+          "name": "python3.10",
+          "cpu_percent": 75.2566957721188
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 5.54627913579142,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.10739587500029302,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 1022.1610316642605,
+      "maximum_process_percent": 77.38046966529126,
+      "top_processes": [
+        {
+          "pid": 72007,
+          "name": "python3.10",
+          "cpu_percent": 77.38046966529126
+        },
+        {
+          "pid": 72004,
+          "name": "python3.10",
+          "cpu_percent": 77.13811780049672
+        },
+        {
+          "pid": 72006,
+          "name": "python3.10",
+          "cpu_percent": 76.7734450338549
+        },
+        {
+          "pid": 75305,
+          "name": "python3.10",
+          "cpu_percent": 76.56382021219594
+        },
+        {
+          "pid": 75303,
+          "name": "python3.10",
+          "cpu_percent": 75.38507417370015
+        }
+      ],
+      "new_or_exited_processes": 3,
+      "observer_cpu_percent": 4.939723168619942,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.06014345800031151,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 835.0191486910463,
+      "maximum_process_percent": 96.81837032651248,
+      "top_processes": [
+        {
+          "pid": 75606,
+          "name": "python3.10",
+          "cpu_percent": 96.81837032651248
+        },
+        {
+          "pid": 75303,
+          "name": "python3.10",
+          "cpu_percent": 96.8109941028756
+        },
+        {
+          "pid": 72009,
+          "name": "python3.10",
+          "cpu_percent": 96.62600617855198
+        },
+        {
+          "pid": 75305,
+          "name": "python3.10",
+          "cpu_percent": 96.21846982269895
+        },
+        {
+          "pid": 72007,
+          "name": "python3.10",
+          "cpu_percent": 96.13956364091095
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.679543606589478,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04947924999942188,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 849.9940876603646,
+      "maximum_process_percent": 93.46750130234635,
+      "top_processes": [
+        {
+          "pid": 72006,
+          "name": "python3.10",
+          "cpu_percent": 93.46750130234635
+        },
+        {
+          "pid": 72007,
+          "name": "python3.10",
+          "cpu_percent": 92.39799382518395
+        },
+        {
+          "pid": 72004,
+          "name": "python3.10",
+          "cpu_percent": 92.03042946993746
+        },
+        {
+          "pid": 72009,
+          "name": "python3.10",
+          "cpu_percent": 91.9170938926129
+        },
+        {
+          "pid": 75303,
+          "name": "python3.10",
+          "cpu_percent": 91.84082525923523
+        }
+      ],
+      "new_or_exited_processes": 4,
+      "observer_cpu_percent": 4.627867386116938,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.049349625000104425,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    }
+  ]
+}

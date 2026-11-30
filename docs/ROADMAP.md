@@ -45,6 +45,65 @@
 
 ## 直近の更新 / Recent updates / 最近更新
 
+### P2 · snapshotと実行中KVの予算・所有権を修正 · 2026-11-28
+
+- 🟢 [Done] RuntimeServiceの復元APIにconsumeオプションを追加。復元先が独立した作業状態を所有できるP2では保存handleを解放して実行中KVへ所有権を移す。既存呼び出しの既定値はconsume=false。保存前の余分なsnapshotコピーを削減した。
+- 🟢 [Done] 一時的なtrimは現在の保存状態を縮小し、将来の保存上限は256 MiBで管理。新prefixの受付前に旧状態を回収して空きを確保する。snapshot側の256 MiB制限も維持。handle照合付きの条件付きdiscardで、同じキーに置き換えられた別の状態の回収を防ぐ。
+- 🟢 [Done] 言語切替で保存できなかった[初期失敗](evaluation/p2-budget-reuse-admission-failure-2026-11-28.json)を修正後、独立workerの3campaignを完了。多言語の長文編集＋異なる短文の144要求が品質合格。RuntimeService側は全言語・全反復で初回後の3要求すべてが1,024 token再利用。[集計と制約](evaluation/p2-budget-reuse-summary-2026-11-28.json)
+- 🟢 [Done] 負荷全体の総時間中央値は通常LRU17.44秒／修正後RuntimeService16.51秒。process J/tokenは0.02760／0.03117、RSS中央値は約2.016／2.022 GB。RuntimeServiceの保存KVは約252〜253 MB、LRUは約266〜267 MB。KV論理計上とRSSは別系列で扱う。
+- 🟢 [Done] 全Python回帰1,641件成功（46 skip、OpenSSL 3明示）。独立作業コピー、復元後handle解放、短文混在、予算縮小、言語切替の保存受付、置換handleの保護を回帰で確認。
+- 🟠 [Next] 通常LRUを優先し、RuntimeService方式はopt-inで低変動条件の再測定と実用途品質を進める。今回の時間差は中央値約5.3%だが試行間変動が大きく、J/tokenはLRUが良好。device全体のエネルギーと長期安定性は追加検証が必要。
+
+English · P2 can consume a saved snapshot after restoring an independent working state. Temporary trim no longer reduces future admission capacity, and old snapshots are reclaimed before admitting a new prefix. All 144 mixed-language requests pass across three campaigns with consistent 1,024-token reuse after the first request. Full Python regression passes 1,641 tests with 46 skips. Normal LRU remains preferred pending lower-variance and broader qualification.
+
+简体中文 · P2在恢复独立工作状态后可释放保存的snapshot。临时trim仅整理现有状态，保存上限保持256 MiB，并在接收新前缀前回收旧状态。三个campaign的144项混合语言请求全部通过，首次请求后均复用1,024个token。完整Python回归1,641项通过，46项skip。普通LRU继续优先，后续验证低波动性能、广泛质量及长期稳定性。
+
+### P2 · 通常LRUとRuntimeServiceの直接比較 · 2026-11-28
+
+- 🟢 [Done] 実HTTP比較に `--compare-reuse`、`--reverse`、`--diverse-shorts` を追加。3言語の長文編集と各言語の異なる短文を交互に処理し、方式順を入れ替えた3campaign・144要求が算術品質合格。各workerのmodel／template／dtype namespace一致と両方式の実再利用を確認。[全体集計](evaluation/p2-direct-reuse-summary-2026-11-28.json)
+- 🟢 [Done] 各言語8要求の総時間中央値（LRU／RuntimeService）は英語7.82／7.22秒、日本語5.16／7.82秒、简体中文5.81／8.67秒。負荷全体は19.10／23.71秒でLRUが19.5%短い。初回保存を含み、model loadとwarmupは窓外。
+- 🟢 [Done] 全体process J/token中央値はLRU0.03541／RuntimeService0.03813。英語単独ではRuntimeServiceが良好であり、LRUが全条件で勝つ結果ではない。RSS中央値はLRU約2.019 GB／RuntimeService約2.017 GB。通常LRUは多くの後続要求で1,158 token、RuntimeServiceは1,024 tokenを再利用したが共有予算調整によるmissも生じた。
+- 🟠 [Next] この混在負荷の優先経路は通常P2 LRUとする。RuntimeService方式はopt-inで検証を継続し、重複するsnapshot・KV予算の扱いと境界設定を見直す。英語の実行時間範囲は重なり、J/tokenも変動があるため、用途別の切替は追加実測後に判断する。
+- ⭕️ [Pending] 広い回答品質、低変動条件での性能認定、device全体のエネルギーと長期安定性。
+
+English · Direct HTTP comparison of normal LRU and RuntimeService snapshots passes 144 mixed multilingual requests over three campaigns. Normal LRU has lower aggregate median time (19.10 vs 23.71 s) and process J/token (0.03541 vs 0.03813), so it remains the preferred path for this mix. English favors snapshots by median; broader qualification remains open.
+
+简体中文 · 普通LRU与RuntimeService状态快照直接比较，三个campaign共144项多语言长短混合请求通过。LRU的总时间中位数为19.10秒，对照为23.71秒；进程J/token为0.03541，对照为0.03813，因此此负载优先普通LRU。英语单独的中位数更有利于快照，仍需扩展验证。
+
+### P2 · RuntimeServiceと要求処理の状態復元を接続 · 2026-11-28
+
+- 🟢 [Done] opt-inの `--semantic-prefix-cache` を追加。モデル所有threadのKV挿入をRuntimeService.capture_semantic_stateへ、次要求の照合をrestore_semantic_state_from_tokensへ接続。256 token境界で保存し、512 token以上を優先する。
+- 🟢 [Done] メタデータ4件・256 MiB、backend snapshot5件・256 MiBに制限。要求前の容量調整を指定予算までの縮小へ修正。短文では保存をskipし、縮小後の予算を超える状態も見送る。model／template／dtype namespaceを維持。
+- 🟢 [Done] 独立workerの2campaignで3言語の長文編集と短文を交互に計96要求。全算術品質合格、RuntimeService経由のhitと再利用tokenを確認。総時間中央値は英語13.41→7.90秒、日本語13.56→8.75秒、简体中文13.72→8.69秒。各値は4長文＋4短文で初回保存を含む。
+- 🟢 [Done] process J/token中央値は英語0.04537→0.03454、日本語0.04621→0.03189、简体中文0.05058→0.03578。RSSは両方式約2.02 GB。[集計と制約](evaluation/runtime-semantic-summary-2026-11-28.json)／[r2](evaluation/runtime-semantic-r2-2026-11-28.json)／[r3](evaluation/runtime-semantic-r3-2026-11-28.json)。容量調整で全消去していた初期試験も診断用に保存。
+- 🟠 [Next] 通常P2 LRUとの直接比較、cache境界と共有予算の調整、実用途品質、長期保持を検証。今回の比較は保存無効baseline、固定順序、算術課題、OS process energy、model load窓外の限定条件。
+
+English · The opt-in P2 owner-thread bridge captures and restores through RuntimeService. Two fresh-worker campaigns pass all 96 mixed long/short arithmetic requests. Median total time improves 35–41%, with lower process J/token and similar RSS. Direct comparison with ordinary P2 LRU reuse and broader qualification remain next.
+
+简体中文 · P2可选路径已通过RuntimeService保存与恢复状态。两个独立worker campaign中的96项长短混合算术请求全部通过。总时间中位数缩短35–41%，进程J/token下降，RSS接近。下一步直接比较普通P2 LRU复用并扩展质量与长期验证。
+
+### 状態再利用 · Gemma 2実モデル比較 · 2026-11-28
+
+- 🟢 [Done] Gemma 2 2B 4bitの実KV状態で最長handleを意図的に失効させ、524 tokenの短い一致状態へ復元。先頭からの計算と交互に3組比較し、全6件の算術回答と各組の生成token列一致が合格。関連CPU回帰17件も合格。[実測](evaluation/semantic-restore-real-2026-11-28.json)
+- 🟢 [Done] prefill中央値は先頭2,227.43 ms／復元1,196.34 ms（46.3%短縮）。復元側はsnapshot copy時間を含む。保存状態の作成時間は比較窓外。
+- 🟢 [Done] RSS中央値は先頭2,160,410,624 bytes／復元2,160,377,856 bytes。allocator activeは約1.830／1.693 GB、cacheは約2.967／3.103 GB。共有worker・保存状態・allocator cacheを含む観測であり、独立workerのpeak比較は次に行う。
+- 🟢 [Done] OSのprocess energy中央値は先頭0.18189 J／復元0.07341 J。prefill＋decodeの生成token当たりは0.04547／0.01835 J（特殊tokenを含む4 token）。device全体の電力範囲は未検証。
+- 🟠 [Next] 保存費用を含む複数要求の損益、多言語・編集位置・長さ、独立workerのpeakと長期保持を検証する。初回試験の特殊tokenを含めた品質判定失敗も[保存](evaluation/semantic-restore-real-2026-11-28-initial.json)し、特殊token除外後に再実行した。
+
+English · Real Gemma 2 fallback restores reuse 524 prefix tokens. All six arithmetic outputs and three paired token comparisons pass. Median prefill improves 46.3%. Energy values use OS process accounting; snapshot creation and broad quality qualification remain future work.
+
+简体中文 · Gemma 2真实KV恢复复用524个前缀token。6项算术回答与3组输出token比较通过，prefill中位数缩短46.3%。能耗采用OS进程计量；下一步评估状态保存成本及更广泛的质量与长期内存。
+
+### 状態再利用 · 復元失敗時に短い一致状態へ回復 · 2026-11-28
+
+- 🟢 [Done] 最長一致状態の復元失敗時に無効な状態を回収し、次に長い完全一致境界から復元を試みる。復元失敗ごとに境界を短くし、全候補が失敗した要求だけをmissとして数える。
+- 🟢 [Done] 回収の一時失敗は既存の再試行キューへ保持し、短い状態への復元を継続する。CPU回帰で最長状態の失効、短い状態の再利用、解放再試行、全候補失敗を確認した。
+- 🟠 [Next] 実モデルで短い状態からの再計算量、応答品質、prefill時間、保持メモリとJ/tokenを比較する。
+
+English · Failed deepest restores now fall back to shorter exact prefixes. Deferred state release preserves retry ownership. Real-model performance and energy evaluation remain next.
+
+简体中文 · 最深状态恢复失败后，尝试较短的精确匹配前缀。释放失败的状态保留在重试队列中。下一步评估真实模型的性能与能耗。
+
 ### 状態再利用 · 境界の計算を共有 · 2026-11-12
 
 - 🟢 [Done] 複数の完全一致prefixの照合キーをSHA-256の途中状態から一度の走査で生成する。既存のキー形式を維持し、編集より前の境界だけ一致することを確認した。
@@ -235,6 +294,16 @@ English: Upstream Metal research completed; process-wide budgets and launch vali
 
 简体中文：上游Metal调查完成，下一步优先全process预算与launch验证。
 
+
+### 依存更新 · 2026-11-30
+
+- 🟢 [Done] 前回保留したRuff0.17.6へ更新。[記録](dependency-update-2026-11-30.md)：新旧lint0、Python回帰1641 tests OK（46 skip）、Python3.10/3.12 compile・候補pip check・wheel作成／install／CLI・Swift38 tests・Mac sample成功。既存P2／semantic cache／state等の差分と評価資料を保持。
+- 🟠 [Next] Metal0.34.0は新core／V2-only runner契約と固定依存を含むため今回未採用。既存Homebrew Torch nightlyとcore metadataの不一致は継続。stack単位の検証までHomebrew／既存backend venvを変更しない。
+- ⭕️ [Pending] 対応modelを必要とする生成／変換qualification、remote CIのPython3.13／macOS15とActions最新版の実runner検証。
+
+English: Ruff0.17.6 and project checks pass; user edits are preserved. Inference-stack migration and model-dependent validation remain unqualified.
+
+简体中文：Ruff0.17.6及项目验证通过，保留用户修改。推理stack迁移及需要模型的验证仍未认证。
 
 ### 依存更新 · 2026-11-09
 

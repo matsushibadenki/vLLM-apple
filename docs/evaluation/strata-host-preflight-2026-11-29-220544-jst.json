@@ -1,0 +1,437 @@
+{
+  "passed": false,
+  "observations": [
+    {
+      "total_percent": 191.16308226467032,
+      "maximum_process_percent": 100.0659219575771,
+      "top_processes": [
+        {
+          "pid": 70664,
+          "name": "python3.10",
+          "cpu_percent": 100.0659219575771
+        },
+        {
+          "pid": 28399,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 7.4659628697029445
+        },
+        {
+          "pid": 924,
+          "name": "Brave Browser Helper (Aperitif)",
+          "cpu_percent": 5.825231676842977
+        },
+        {
+          "pid": 1409,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 5.8109229746535505
+        },
+        {
+          "pid": 770,
+          "name": "WiFiAgent",
+          "cpu_percent": 3.6404717001038818
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 2.4640591377769607,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.02550929199787788,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 202.24651638223136,
+      "maximum_process_percent": 99.83604934802933,
+      "top_processes": [
+        {
+          "pid": 70664,
+          "name": "python3.10",
+          "cpu_percent": 99.83604934802933
+        },
+        {
+          "pid": 28429,
+          "name": "Docker Desktop Helper (Renderer)",
+          "cpu_percent": 29.06057168925333
+        },
+        {
+          "pid": 1409,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 5.826292752113675
+        },
+        {
+          "pid": 924,
+          "name": "Brave Browser Helper (Aperitif)",
+          "cpu_percent": 5.671365697598364
+        },
+        {
+          "pid": 28399,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 2.453343588312767
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 2.278685052471256,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.02311875000305008,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 173.95774770455083,
+      "maximum_process_percent": 99.51987234018192,
+      "top_processes": [
+        {
+          "pid": 70664,
+          "name": "python3.10",
+          "cpu_percent": 99.51987234018192
+        },
+        {
+          "pid": 28399,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 13.871663691986843
+        },
+        {
+          "pid": 1409,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 6.866967124384867
+        },
+        {
+          "pid": 924,
+          "name": "Brave Browser Helper (Aperitif)",
+          "cpu_percent": 5.935900165709178
+        },
+        {
+          "pid": 1093,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 2.235516049538174
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 2.326943576948048,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.023723374994006008,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 171.92892072384595,
+      "maximum_process_percent": 100.46565967110635,
+      "top_processes": [
+        {
+          "pid": 70664,
+          "name": "python3.10",
+          "cpu_percent": 100.46565967110635
+        },
+        {
+          "pid": 924,
+          "name": "Brave Browser Helper (Aperitif)",
+          "cpu_percent": 5.945692949792291
+        },
+        {
+          "pid": 1409,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 5.591593195657848
+        },
+        {
+          "pid": 2040,
+          "name": "Codex (Aperitif)",
+          "cpu_percent": 3.3166017417823936
+        },
+        {
+          "pid": 2330,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 2.983190962044955
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 2.3746705968147546,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.024237541998445522,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 188.7432412102363,
+      "maximum_process_percent": 100.144445883386,
+      "top_processes": [
+        {
+          "pid": 70664,
+          "name": "python3.10",
+          "cpu_percent": 100.144445883386
+        },
+        {
+          "pid": 28399,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 13.880593582825746
+        },
+        {
+          "pid": 1409,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 6.968191875009306
+        },
+        {
+          "pid": 924,
+          "name": "Brave Browser Helper (Aperitif)",
+          "cpu_percent": 6.643811903195479
+        },
+        {
+          "pid": 2040,
+          "name": "Codex (Aperitif)",
+          "cpu_percent": 3.315529932522217
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 2.2203521399152297,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.022581333993002772,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 167.42937333079345,
+      "maximum_process_percent": 99.22514445291321,
+      "top_processes": [
+        {
+          "pid": 70664,
+          "name": "python3.10",
+          "cpu_percent": 99.22514445291321
+        },
+        {
+          "pid": 1409,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 7.396970529392693
+        },
+        {
+          "pid": 924,
+          "name": "Brave Browser Helper (Aperitif)",
+          "cpu_percent": 5.460807911368837
+        },
+        {
+          "pid": 909,
+          "name": "Brave Browser",
+          "cpu_percent": 3.2981748716868764
+        },
+        {
+          "pid": 28399,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 2.239186421553948
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 2.168555367015497,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.02203429100336507,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 172.91289552431,
+      "maximum_process_percent": 100.06575110004833,
+      "top_processes": [
+        {
+          "pid": 70664,
+          "name": "python3.10",
+          "cpu_percent": 100.06575110004833
+        },
+        {
+          "pid": 28399,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 15.215464413178161
+        },
+        {
+          "pid": 1409,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 5.929017657461433
+        },
+        {
+          "pid": 924,
+          "name": "Brave Browser Helper (Aperitif)",
+          "cpu_percent": 5.806068428730318
+        },
+        {
+          "pid": 909,
+          "name": "Brave Browser",
+          "cpu_percent": 3.2372651272291186
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 2.370894584130672,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.02415958300116472,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 168.19587030293246,
+      "maximum_process_percent": 100.4390665695339,
+      "top_processes": [
+        {
+          "pid": 70664,
+          "name": "python3.10",
+          "cpu_percent": 100.4390665695339
+        },
+        {
+          "pid": 924,
+          "name": "Brave Browser Helper (Aperitif)",
+          "cpu_percent": 5.900110461901032
+        },
+        {
+          "pid": 1409,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 4.765167507134135
+        },
+        {
+          "pid": 2040,
+          "name": "Codex (Aperitif)",
+          "cpu_percent": 3.1475751275829795
+        },
+        {
+          "pid": 2330,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 2.6362534595940565
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 2.2831735775137245,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.02329533400188666,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 322.54051509842253,
+      "maximum_process_percent": 98.96859826034313,
+      "top_processes": [
+        {
+          "pid": 70664,
+          "name": "python3.10",
+          "cpu_percent": 98.96859826034313
+        },
+        {
+          "pid": 28399,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 81.09717673502337
+        },
+        {
+          "pid": 28360,
+          "name": "com.docker.backend",
+          "cpu_percent": 33.26682950682207
+        },
+        {
+          "pid": 1409,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 12.781394650126751
+        },
+        {
+          "pid": 909,
+          "name": "Brave Browser",
+          "cpu_percent": 9.231118117234136
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 2.4790350955135523,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.02544891700381413,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 245.87842834131695,
+      "maximum_process_percent": 98.19022747505439,
+      "top_processes": [
+        {
+          "pid": 70664,
+          "name": "python3.10",
+          "cpu_percent": 98.19022747505439
+        },
+        {
+          "pid": 1409,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 53.13284104367412
+        },
+        {
+          "pid": 28399,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 14.343271662924273
+        },
+        {
+          "pid": 909,
+          "name": "Brave Browser",
+          "cpu_percent": 6.630260124842639
+        },
+        {
+          "pid": 924,
+          "name": "Brave Browser Helper (Aperitif)",
+          "cpu_percent": 6.101622670093167
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 2.3984634048241165,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.024443041998893023,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 258.16120571951495,
+      "maximum_process_percent": 99.74301337906307,
+      "top_processes": [
+        {
+          "pid": 70664,
+          "name": "python3.10",
+          "cpu_percent": 99.74301337906307
+        },
+        {
+          "pid": 909,
+          "name": "Brave Browser",
+          "cpu_percent": 10.300222917800347
+        },
+        {
+          "pid": 2330,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 8.997249471187953
+        },
+        {
+          "pid": 1409,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 8.101405721578667
+        },
+        {
+          "pid": 643,
+          "name": "MenuBarAgent",
+          "cpu_percent": 7.085264651469195
+        }
+      ],
+      "new_or_exited_processes": 9,
+      "observer_cpu_percent": 2.7306841997026976,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.02895449999778066,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 270.22663809951894,
+      "maximum_process_percent": 99.12792119142172,
+      "top_processes": [
+        {
+          "pid": 70664,
+          "name": "python3.10",
+          "cpu_percent": 99.12792119142172
+        },
+        {
+          "pid": 2330,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 77.14095683304309
+        },
+        {
+          "pid": 28399,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 13.581586165027593
+        },
+        {
+          "pid": 1409,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 6.725496995193834
+        },
+        {
+          "pid": 924,
+          "name": "Brave Browser Helper (Aperitif)",
+          "cpu_percent": 6.395831383559678
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 2.3008137992824444,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.02347770800406579,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    }
+  ]
+}

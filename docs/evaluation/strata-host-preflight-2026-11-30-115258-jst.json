@@ -1,0 +1,329 @@
+{
+  "passed": false,
+  "observations": [
+    {
+      "total_percent": 1036.281609715601,
+      "maximum_process_percent": 171.2062721332086,
+      "top_processes": [
+        {
+          "pid": 41555,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 171.2062721332086
+        },
+        {
+          "pid": 70803,
+          "name": "Adobe Media Encoder 2027",
+          "cpu_percent": 107.03076749305981
+        },
+        {
+          "pid": 78701,
+          "name": "PProHeadless",
+          "cpu_percent": 49.10833045181626
+        },
+        {
+          "pid": 89450,
+          "name": "python3.10",
+          "cpu_percent": 47.34842326734087
+        },
+        {
+          "pid": 72007,
+          "name": "python3.10",
+          "cpu_percent": 46.83649583775213
+        }
+      ],
+      "new_or_exited_processes": 1,
+      "observer_cpu_percent": 7.462047986470967,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.2037524580009631,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 881.2528477987763,
+      "maximum_process_percent": 153.7141224009142,
+      "top_processes": [
+        {
+          "pid": 41555,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 153.7141224009142
+        },
+        {
+          "pid": 70803,
+          "name": "Adobe Media Encoder 2027",
+          "cpu_percent": 110.49400925770342
+        },
+        {
+          "pid": 78701,
+          "name": "PProHeadless",
+          "cpu_percent": 56.271336495161464
+        },
+        {
+          "pid": 87244,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 52.989067064857146
+        },
+        {
+          "pid": 72004,
+          "name": "python3.10",
+          "cpu_percent": 40.57563828733844
+        }
+      ],
+      "new_or_exited_processes": 1,
+      "observer_cpu_percent": 7.4238763167131525,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.26788604199828114,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 945.2963266282222,
+      "maximum_process_percent": 170.3064901279772,
+      "top_processes": [
+        {
+          "pid": 41555,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 170.3064901279772
+        },
+        {
+          "pid": 70803,
+          "name": "Adobe Media Encoder 2027",
+          "cpu_percent": 120.72709420141162
+        },
+        {
+          "pid": 78701,
+          "name": "PProHeadless",
+          "cpu_percent": 56.57617664636127
+        },
+        {
+          "pid": 72007,
+          "name": "python3.10",
+          "cpu_percent": 50.516250748874434
+        },
+        {
+          "pid": 72004,
+          "name": "python3.10",
+          "cpu_percent": 48.62090088981338
+        }
+      ],
+      "new_or_exited_processes": 1,
+      "observer_cpu_percent": 8.05730078440172,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.2244751250000263,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 989.9248997474039,
+      "maximum_process_percent": 131.18669343516027,
+      "top_processes": [
+        {
+          "pid": 41555,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 131.18669343516027
+        },
+        {
+          "pid": 70803,
+          "name": "Adobe Media Encoder 2027",
+          "cpu_percent": 128.76305436672985
+        },
+        {
+          "pid": 78701,
+          "name": "PProHeadless",
+          "cpu_percent": 60.76446931123676
+        },
+        {
+          "pid": 72004,
+          "name": "python3.10",
+          "cpu_percent": 56.673921214388955
+        },
+        {
+          "pid": 72007,
+          "name": "python3.10",
+          "cpu_percent": 53.70713201312762
+        }
+      ],
+      "new_or_exited_processes": 1,
+      "observer_cpu_percent": 7.149837677699822,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.22879400000056194,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 961.0533280395133,
+      "maximum_process_percent": 130.2488652674561,
+      "top_processes": [
+        {
+          "pid": 41555,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 130.2488652674561
+        },
+        {
+          "pid": 70803,
+          "name": "Adobe Media Encoder 2027",
+          "cpu_percent": 122.5723990101255
+        },
+        {
+          "pid": 78701,
+          "name": "PProHeadless",
+          "cpu_percent": 61.20433175258994
+        },
+        {
+          "pid": 89869,
+          "name": "rustc",
+          "cpu_percent": 54.364664788127044
+        },
+        {
+          "pid": 75303,
+          "name": "python3.10",
+          "cpu_percent": 49.555062248401285
+        }
+      ],
+      "new_or_exited_processes": 3,
+      "observer_cpu_percent": 7.94072694106363,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.1953651659987372,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 821.2553388113912,
+      "maximum_process_percent": 124.68077173403711,
+      "top_processes": [
+        {
+          "pid": 70803,
+          "name": "Adobe Media Encoder 2027",
+          "cpu_percent": 124.68077173403711
+        },
+        {
+          "pid": 78701,
+          "name": "PProHeadless",
+          "cpu_percent": 72.83700092972725
+        },
+        {
+          "pid": 41555,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 65.31014655756186
+        },
+        {
+          "pid": 91316,
+          "name": "supabase",
+          "cpu_percent": 53.232834747260505
+        },
+        {
+          "pid": 72004,
+          "name": "python3.10",
+          "cpu_percent": 40.94417533507263
+        }
+      ],
+      "new_or_exited_processes": 1,
+      "observer_cpu_percent": 8.901300637085908,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.19827312500092376,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 869.9592930881776,
+      "maximum_process_percent": 120.46170235848682,
+      "top_processes": [
+        {
+          "pid": 41555,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 120.46170235848682
+        },
+        {
+          "pid": 70803,
+          "name": "Adobe Media Encoder 2027",
+          "cpu_percent": 89.30912749611159
+        },
+        {
+          "pid": 87244,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 49.476010608677946
+        },
+        {
+          "pid": 91118,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 45.64873109836238
+        },
+        {
+          "pid": 91316,
+          "name": "supabase",
+          "cpu_percent": 43.785869383801625
+        }
+      ],
+      "new_or_exited_processes": 5,
+      "observer_cpu_percent": 6.713785522166861,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.22865779099993233,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 697.9621534613931,
+      "maximum_process_percent": 102.67015026287241,
+      "top_processes": [
+        {
+          "pid": 70803,
+          "name": "Adobe Media Encoder 2027",
+          "cpu_percent": 102.67015026287241
+        },
+        {
+          "pid": 41555,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 79.6401783868317
+        },
+        {
+          "pid": 78701,
+          "name": "PProHeadless",
+          "cpu_percent": 65.87834411722275
+        },
+        {
+          "pid": 91118,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 59.38974741606176
+        },
+        {
+          "pid": 85730,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 46.89591796221876
+        }
+      ],
+      "new_or_exited_processes": 3,
+      "observer_cpu_percent": 7.011152179533057,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.8260750000008557,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 1072.9932297937803,
+      "maximum_process_percent": 141.21260005477447,
+      "top_processes": [
+        {
+          "pid": 70803,
+          "name": "Adobe Media Encoder 2027",
+          "cpu_percent": 141.21260005477447
+        },
+        {
+          "pid": 78701,
+          "name": "PProHeadless",
+          "cpu_percent": 87.06693730280165
+        },
+        {
+          "pid": 41555,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 74.33230438212897
+        },
+        {
+          "pid": 72004,
+          "name": "python3.10",
+          "cpu_percent": 39.62277011526725
+        },
+        {
+          "pid": 72007,
+          "name": "python3.10",
+          "cpu_percent": 38.993327403487555
+        }
+      ],
+      "new_or_exited_processes": 5,
+      "observer_cpu_percent": 7.399800463227167,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.3125114159993245,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    }
+  ]
+}

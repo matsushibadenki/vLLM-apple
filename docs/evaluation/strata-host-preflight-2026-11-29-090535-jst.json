@@ -1,0 +1,437 @@
+{
+  "passed": false,
+  "observations": [
+    {
+      "total_percent": 365.09952013029573,
+      "maximum_process_percent": 309.80493907480553,
+      "top_processes": [
+        {
+          "pid": 731,
+          "name": "mediaanalysisd",
+          "cpu_percent": 309.80493907480553
+        },
+        {
+          "pid": 20183,
+          "name": "VTEncoderXPCService",
+          "cpu_percent": 8.948742944338555
+        },
+        {
+          "pid": 20182,
+          "name": "VTDecoderXPCService",
+          "cpu_percent": 8.840852873860612
+        },
+        {
+          "pid": 1093,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 3.936049574357926
+        },
+        {
+          "pid": 2341,
+          "name": "codex",
+          "cpu_percent": 3.9132842297938755
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 3.212743919684077,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.033466832999693,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 388.4690235028778,
+      "maximum_process_percent": 335.72042425404857,
+      "top_processes": [
+        {
+          "pid": 731,
+          "name": "mediaanalysisd",
+          "cpu_percent": 335.72042425404857
+        },
+        {
+          "pid": 20182,
+          "name": "VTDecoderXPCService",
+          "cpu_percent": 15.402304154015773
+        },
+        {
+          "pid": 20183,
+          "name": "VTEncoderXPCService",
+          "cpu_percent": 11.375794559041697
+        },
+        {
+          "pid": 1093,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 3.7320852358607235
+        },
+        {
+          "pid": 774,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 1.5207085898811206
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.529562802708481,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04764833300032478,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 355.17216073562145,
+      "maximum_process_percent": 310.3453527996179,
+      "top_processes": [
+        {
+          "pid": 731,
+          "name": "mediaanalysisd",
+          "cpu_percent": 310.3453527996179
+        },
+        {
+          "pid": 20183,
+          "name": "VTEncoderXPCService",
+          "cpu_percent": 8.789489145997297
+        },
+        {
+          "pid": 20182,
+          "name": "VTDecoderXPCService",
+          "cpu_percent": 8.221578357563118
+        },
+        {
+          "pid": 1093,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 3.864905201295232
+        },
+        {
+          "pid": 774,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 1.2898576537325712
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.077005658688238,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.0426619159989059,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 355.17796529119914,
+      "maximum_process_percent": 313.2678223722485,
+      "top_processes": [
+        {
+          "pid": 731,
+          "name": "mediaanalysisd",
+          "cpu_percent": 313.2678223722485
+        },
+        {
+          "pid": 20182,
+          "name": "VTDecoderXPCService",
+          "cpu_percent": 7.765772097783594
+        },
+        {
+          "pid": 20183,
+          "name": "VTEncoderXPCService",
+          "cpu_percent": 6.626382457820725
+        },
+        {
+          "pid": 1093,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 3.563114958233592
+        },
+        {
+          "pid": 774,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 1.207413627772303
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.079928907428779,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.042658207999920705,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 356.7631598839836,
+      "maximum_process_percent": 297.2947012970268,
+      "top_processes": [
+        {
+          "pid": 731,
+          "name": "mediaanalysisd",
+          "cpu_percent": 297.2947012970268
+        },
+        {
+          "pid": 20182,
+          "name": "VTDecoderXPCService",
+          "cpu_percent": 6.520575225076733
+        },
+        {
+          "pid": 20183,
+          "name": "VTEncoderXPCService",
+          "cpu_percent": 5.97156952674847
+        },
+        {
+          "pid": 1093,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 3.790857456295292
+        },
+        {
+          "pid": 774,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 1.4279671645152185
+        }
+      ],
+      "new_or_exited_processes": 1,
+      "observer_cpu_percent": 4.410740354733976,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.046399333001318155,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 366.7899423586948,
+      "maximum_process_percent": 322.3046364591555,
+      "top_processes": [
+        {
+          "pid": 731,
+          "name": "mediaanalysisd",
+          "cpu_percent": 322.3046364591555
+        },
+        {
+          "pid": 20182,
+          "name": "VTDecoderXPCService",
+          "cpu_percent": 9.679788028251918
+        },
+        {
+          "pid": 20183,
+          "name": "VTEncoderXPCService",
+          "cpu_percent": 9.228687331639547
+        },
+        {
+          "pid": 1093,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 3.6243741905477913
+        },
+        {
+          "pid": 774,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 1.5156049289098366
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.024375916937472,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04204658299931907,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 379.59328623488426,
+      "maximum_process_percent": 327.9678218998811,
+      "top_processes": [
+        {
+          "pid": 731,
+          "name": "mediaanalysisd",
+          "cpu_percent": 327.9678218998811
+        },
+        {
+          "pid": 20182,
+          "name": "VTDecoderXPCService",
+          "cpu_percent": 8.868368101141147
+        },
+        {
+          "pid": 20183,
+          "name": "VTEncoderXPCService",
+          "cpu_percent": 7.120076821102099
+        },
+        {
+          "pid": 1093,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 3.647593879581284
+        },
+        {
+          "pid": 2341,
+          "name": "codex",
+          "cpu_percent": 3.4106790810307097
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.149733543970644,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04342962500049907,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 344.87341043854536,
+      "maximum_process_percent": 296.45485268620104,
+      "top_processes": [
+        {
+          "pid": 731,
+          "name": "mediaanalysisd",
+          "cpu_percent": 296.45485268620104
+        },
+        {
+          "pid": 20183,
+          "name": "VTEncoderXPCService",
+          "cpu_percent": 6.536881491691678
+        },
+        {
+          "pid": 20182,
+          "name": "VTDecoderXPCService",
+          "cpu_percent": 6.403452914392653
+        },
+        {
+          "pid": 1093,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 3.9397183130067575
+        },
+        {
+          "pid": 863,
+          "name": "Creative Cloud Content Manager.node",
+          "cpu_percent": 2.546671431242201
+        }
+      ],
+      "new_or_exited_processes": 1,
+      "observer_cpu_percent": 4.040814295528403,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.0422130829992966,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 493.5368815975075,
+      "maximum_process_percent": 296.2283563182573,
+      "top_processes": [
+        {
+          "pid": 731,
+          "name": "mediaanalysisd",
+          "cpu_percent": 296.2283563182573
+        },
+        {
+          "pid": 685,
+          "name": "corespotlightd",
+          "cpu_percent": 78.14018499975263
+        },
+        {
+          "pid": 774,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 52.034884215587056
+        },
+        {
+          "pid": 20182,
+          "name": "VTDecoderXPCService",
+          "cpu_percent": 8.845784533447778
+        },
+        {
+          "pid": 20183,
+          "name": "VTEncoderXPCService",
+          "cpu_percent": 7.657602843164474
+        }
+      ],
+      "new_or_exited_processes": 1,
+      "observer_cpu_percent": 4.132208914200506,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04329241599953093,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 642.9902820843055,
+      "maximum_process_percent": 316.541018768231,
+      "top_processes": [
+        {
+          "pid": 731,
+          "name": "mediaanalysisd",
+          "cpu_percent": 316.541018768231
+        },
+        {
+          "pid": 685,
+          "name": "corespotlightd",
+          "cpu_percent": 136.93390066722347
+        },
+        {
+          "pid": 682,
+          "name": "Siri AI",
+          "cpu_percent": 99.49641605716069
+        },
+        {
+          "pid": 774,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 23.26686631145308
+        },
+        {
+          "pid": 20182,
+          "name": "VTDecoderXPCService",
+          "cpu_percent": 13.602016809852808
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 3.0754451678218215,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.03167849999954342,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 455.11642436582093,
+      "maximum_process_percent": 325.857715647173,
+      "top_processes": [
+        {
+          "pid": 731,
+          "name": "mediaanalysisd",
+          "cpu_percent": 325.857715647173
+        },
+        {
+          "pid": 682,
+          "name": "Siri AI",
+          "cpu_percent": 29.903860894905595
+        },
+        {
+          "pid": 20183,
+          "name": "VTEncoderXPCService",
+          "cpu_percent": 12.901647951732498
+        },
+        {
+          "pid": 20182,
+          "name": "VTDecoderXPCService",
+          "cpu_percent": 12.332635337381292
+        },
+        {
+          "pid": 909,
+          "name": "Brave Browser",
+          "cpu_percent": 7.010699514254548
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 4.618013859136703,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04877433299952827,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 354.8714669403415,
+      "maximum_process_percent": 305.41102888991156,
+      "top_processes": [
+        {
+          "pid": 731,
+          "name": "mediaanalysisd",
+          "cpu_percent": 305.41102888991156
+        },
+        {
+          "pid": 20182,
+          "name": "VTDecoderXPCService",
+          "cpu_percent": 8.452812135676366
+        },
+        {
+          "pid": 20183,
+          "name": "VTEncoderXPCService",
+          "cpu_percent": 7.530981313318914
+        },
+        {
+          "pid": 1093,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 3.72327347697239
+        },
+        {
+          "pid": 2341,
+          "name": "codex",
+          "cpu_percent": 2.7252185407615275
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.166046796041002,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04352679200019338,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    }
+  ]
+}

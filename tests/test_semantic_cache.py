@@ -25,10 +25,13 @@ class SemanticPrefixBoundaryTests(unittest.TestCase):
         original = (1, 2, 3, 4)
         edited = (1, 2, 9, 4)
         boundaries = semantic_prefix_boundaries(original, (2, 4))
-        self.assertEqual(boundaries, (
-            (2, semantic_prefix_fingerprint((1, 2))),
-            (4, semantic_prefix_fingerprint(original)),
-        ))
+        self.assertEqual(
+            boundaries,
+            (
+                (2, semantic_prefix_fingerprint((1, 2))),
+                (4, semantic_prefix_fingerprint(original)),
+            ),
+        )
         changed = semantic_prefix_boundaries(edited, (2, 4))
         self.assertEqual(changed[0], boundaries[0])
         self.assertNotEqual(changed[1], boundaries[1])
@@ -52,6 +55,23 @@ def anchor(
 
 
 class SemanticAnchorCacheTests(unittest.TestCase):
+    def test_conditional_discard_preserves_a_replacement_handle(self):
+        cache = SemanticAnchorCache(capacity_entries=2, capacity_bytes=32)
+        first = anchor((1, 2), "old-handle")
+        replacement = anchor((1, 2), "new-handle")
+        cache.put(first)
+        cache.put(replacement)
+        self.assertIsNone(
+            cache.discard(SESSION, first.prefix_fingerprint, expected_handle=first.state_handle)
+        )
+        self.assertEqual(cache.snapshot().entry_count, 1)
+        self.assertEqual(
+            cache.discard(
+                SESSION, replacement.prefix_fingerprint, expected_handle=replacement.state_handle
+            ),
+            replacement,
+        )
+
     def test_deepest_valid_prefix_is_reused_without_storing_prompt(self) -> None:
         cache = SemanticAnchorCache(capacity_entries=4, capacity_bytes=32)
         first = anchor((1, 2), "state-turn")
@@ -141,6 +161,22 @@ class RecordingSemanticBackend:
 
 
 class SemanticStateCoordinatorTests(unittest.TestCase):
+    def test_consuming_restore_releases_only_the_saved_handle(self):
+        backend = RecordingSemanticBackend()
+        coordinator = SemanticStateCoordinator(
+            backend, SemanticAnchorCache(capacity_entries=2, capacity_bytes=8)
+        )
+        prefix = semantic_prefix_fingerprint((1, 2))
+        coordinator.capture(SESSION, prefix, 2, SemanticAnchorKind.TURN)
+        service = RuntimeService(semantic_state=coordinator)
+        result = service.restore_semantic_state_from_tokens(SESSION, (1, 2, 3), (2,), consume=True)
+        self.assertTrue(result.reused)
+        self.assertEqual(backend.released, ["state-2"])
+        self.assertEqual(coordinator.snapshot()["resident_bytes"], 0)
+        self.assertFalse(
+            service.restore_semantic_state_from_tokens(SESSION, (1, 2, 3), (2,)).reused
+        )
+
     def test_failed_cache_admission_releases_new_backend_state(self) -> None:
         backend = RecordingSemanticBackend()
         coordinator = SemanticStateCoordinator(
@@ -195,6 +231,44 @@ class SemanticStateCoordinatorTests(unittest.TestCase):
         self.assertEqual(metrics["hits"], 2)
         self.assertEqual(events[-1][0], "semantic_cache.hit")
 
+    def test_stale_deepest_state_falls_back_to_shorter_exact_prefix(self):
+        backend = RecordingSemanticBackend()
+        coordinator = SemanticStateCoordinator(
+            backend,
+            SemanticAnchorCache(capacity_entries=2, capacity_bytes=8),
+        )
+        boundaries = semantic_prefix_boundaries((1, 2, 3, 4), (2, 4))
+        for position, fingerprint in boundaries:
+            coordinator.capture(SESSION, fingerprint, position, SemanticAnchorKind.TURN)
+        backend.restorable.remove("state-4")
+        result = coordinator.restore_deepest(SESSION, boundaries)
+        self.assertTrue(result.reused)
+        self.assertEqual(result.token_position, 2)
+        self.assertEqual(backend.released, ["state-4"])
+        metrics = coordinator.snapshot()
+        self.assertEqual(metrics["restore_failures"], 1)
+        self.assertEqual(metrics["hits"], 1)
+        self.assertEqual(metrics["misses"], 0)
+
+    def test_fallback_continues_when_stale_state_release_is_deferred(self):
+        backend = RecordingSemanticBackend()
+        coordinator = SemanticStateCoordinator(
+            backend,
+            SemanticAnchorCache(capacity_entries=2, capacity_bytes=8),
+        )
+        boundaries = semantic_prefix_boundaries((1, 2, 3, 4), (2, 4))
+        for position, fingerprint in boundaries:
+            coordinator.capture(SESSION, fingerprint, position, SemanticAnchorKind.TURN)
+        backend.restorable.remove("state-4")
+        backend.fail_release = True
+        result = coordinator.restore_deepest(SESSION, boundaries)
+        self.assertEqual(result.token_position, 2)
+        self.assertEqual(coordinator.snapshot()["pending_releases"], 1)
+        backend.fail_release = False
+        self.assertEqual(coordinator.retry_pending_releases(), 1)
+        backend.restorable.clear()
+        self.assertFalse(coordinator.restore_deepest(SESSION, boundaries).reused)
+        self.assertEqual(coordinator.snapshot()["misses"], 1)
 
     def test_failed_restore_discards_stale_state_and_release_retries(self) -> None:
         backend = RecordingSemanticBackend()
@@ -274,9 +348,7 @@ class ElasticMemoryControllerTests(unittest.TestCase):
         constrained = execution_plan("e" * 24, 1)
         self.assertEqual(service.request_execution_plan(initial).status, "applied")
         reservation = service.admit_schedule(ScheduleRequest("decode", 1))
-        self.assertEqual(
-            service.apply_memory_pressure(MemoryPressure.CRITICAL).status, "deferred"
-        )
+        self.assertEqual(service.apply_memory_pressure(MemoryPressure.CRITICAL).status, "deferred")
         self.assertEqual(service.request_execution_plan(constrained).status, "deferred")
         plan, elastic = service.complete_schedule(reservation)
         self.assertEqual(elastic.status, "applied")

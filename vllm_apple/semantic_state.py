@@ -96,26 +96,42 @@ class SemanticStateCoordinator:
         self,
         session_fingerprint: str,
         boundaries: tuple[tuple[int, str], ...],
+        *,
+        consume: bool = False,
     ) -> SemanticRestoreResult:
-        anchor = self._cache.deepest_reusable(session_fingerprint, boundaries)
-        if anchor is None:
+        """Consume only when the restored backend state survives handle release."""
+        remaining = boundaries
+        while remaining:
+            anchor = self._cache.deepest_reusable(session_fingerprint, remaining)
+            if anchor is None:
+                break
+            if self._backend.restore_semantic_state(anchor.state_handle):
+                with self._lock:
+                    self._hits += 1
+                if consume:
+                    removed = self._cache.discard(
+                        anchor.session_fingerprint,
+                        anchor.prefix_fingerprint,
+                        expected_handle=anchor.state_handle,
+                    )
+                    if removed is not None:
+                        self._release((removed,))
+                self._publish("semantic_cache.hit", anchor, 0)
+                return SemanticRestoreResult(True, anchor.token_position, anchor.kind)
+            removed = self._cache.discard(
+                anchor.session_fingerprint,
+                anchor.prefix_fingerprint,
+                expected_handle=anchor.state_handle,
+            )
+            if removed is not None:
+                self._release((removed,))
             with self._lock:
-                self._misses += 1
-            return SemanticRestoreResult(False)
-        if self._backend.restore_semantic_state(anchor.state_handle):
-            with self._lock:
-                self._hits += 1
-            self._publish("semantic_cache.hit", anchor, 0)
-            return SemanticRestoreResult(True, anchor.token_position, anchor.kind)
-        removed = self._cache.discard(
-            anchor.session_fingerprint,
-            anchor.prefix_fingerprint,
-        )
-        if removed is not None:
-            self._release((removed,))
+                self._restore_failures += 1
+            remaining = tuple(
+                boundary for boundary in remaining if boundary[0] < anchor.token_position
+            )
         with self._lock:
             self._misses += 1
-            self._restore_failures += 1
         return SemanticRestoreResult(False)
 
     def resize(self, capacity_entries: int, capacity_bytes: int) -> int:
