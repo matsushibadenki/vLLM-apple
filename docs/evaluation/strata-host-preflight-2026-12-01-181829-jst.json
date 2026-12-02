@@ -1,0 +1,401 @@
+{
+  "passed": false,
+  "observations": [
+    {
+      "total_percent": 928.724164619009,
+      "maximum_process_percent": 148.72294213637113,
+      "top_processes": [
+        {
+          "pid": 40112,
+          "name": "Antigravity IDE Helper (Renderer)",
+          "cpu_percent": 148.72294213637113
+        },
+        {
+          "pid": 39530,
+          "name": "Antigravity IDE Helper (Plugin)",
+          "cpu_percent": 108.90899622375018
+        },
+        {
+          "pid": 28443,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 91.74037785340722
+        },
+        {
+          "pid": 37817,
+          "name": "rustc",
+          "cpu_percent": 78.54706897410126
+        },
+        {
+          "pid": 46490,
+          "name": "SYNTH05",
+          "cpu_percent": 57.716684084430575
+        }
+      ],
+      "new_or_exited_processes": 1,
+      "observer_cpu_percent": 7.27956915874271,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.11972758299816633,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 938.9225769092469,
+      "maximum_process_percent": 108.05993880971326,
+      "top_processes": [
+        {
+          "pid": 39530,
+          "name": "Antigravity IDE Helper (Plugin)",
+          "cpu_percent": 108.05993880971326
+        },
+        {
+          "pid": 28443,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 87.03687420305748
+        },
+        {
+          "pid": 37817,
+          "name": "rustc",
+          "cpu_percent": 67.78497865398661
+        },
+        {
+          "pid": 39024,
+          "name": "Antigravity IDE Helper (Renderer)",
+          "cpu_percent": 61.65723299180765
+        },
+        {
+          "pid": 40236,
+          "name": "ruby",
+          "cpu_percent": 59.49570158945978
+        }
+      ],
+      "new_or_exited_processes": 3,
+      "observer_cpu_percent": 7.164875313973208,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.31377220900321845,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 875.2460541140903,
+      "maximum_process_percent": 118.42969693115616,
+      "top_processes": [
+        {
+          "pid": 28443,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 118.42969693115616
+        },
+        {
+          "pid": 39530,
+          "name": "Antigravity IDE Helper (Plugin)",
+          "cpu_percent": 109.68714330733124
+        },
+        {
+          "pid": 37817,
+          "name": "rustc",
+          "cpu_percent": 88.73736949105592
+        },
+        {
+          "pid": 686,
+          "name": "Siri AI",
+          "cpu_percent": 60.61329780390661
+        },
+        {
+          "pid": 46490,
+          "name": "SYNTH05",
+          "cpu_percent": 54.584521968665996
+        }
+      ],
+      "new_or_exited_processes": 5,
+      "observer_cpu_percent": 8.073619701575845,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.10111883399804356,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 861.2803292124479,
+      "maximum_process_percent": 147.05083110937687,
+      "top_processes": [
+        {
+          "pid": 28443,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 147.05083110937687
+        },
+        {
+          "pid": 39530,
+          "name": "Antigravity IDE Helper (Plugin)",
+          "cpu_percent": 110.48807652738701
+        },
+        {
+          "pid": 37817,
+          "name": "rustc",
+          "cpu_percent": 90.8243923751223
+        },
+        {
+          "pid": 686,
+          "name": "Siri AI",
+          "cpu_percent": 56.702270960392745
+        },
+        {
+          "pid": 46490,
+          "name": "SYNTH05",
+          "cpu_percent": 53.21889944523319
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 6.2813980515340155,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.06810054199740989,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 836.5319342360239,
+      "maximum_process_percent": 191.84482651280678,
+      "top_processes": [
+        {
+          "pid": 28443,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 191.84482651280678
+        },
+        {
+          "pid": 39530,
+          "name": "Antigravity IDE Helper (Plugin)",
+          "cpu_percent": 110.82164612826097
+        },
+        {
+          "pid": 37817,
+          "name": "rustc",
+          "cpu_percent": 86.41572179325836
+        },
+        {
+          "pid": 46490,
+          "name": "SYNTH05",
+          "cpu_percent": 53.78540574197029
+        },
+        {
+          "pid": 686,
+          "name": "Siri AI",
+          "cpu_percent": 50.68459325322954
+        }
+      ],
+      "new_or_exited_processes": 11,
+      "observer_cpu_percent": 7.205243596068144,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.1054448329959996,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 853.985442029609,
+      "maximum_process_percent": 108.76898703483653,
+      "top_processes": [
+        {
+          "pid": 39530,
+          "name": "Antigravity IDE Helper (Plugin)",
+          "cpu_percent": 108.76898703483653
+        },
+        {
+          "pid": 28443,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 89.35511471302837
+        },
+        {
+          "pid": 37817,
+          "name": "rustc",
+          "cpu_percent": 81.47439222386113
+        },
+        {
+          "pid": 686,
+          "name": "Siri AI",
+          "cpu_percent": 63.27123499558829
+        },
+        {
+          "pid": 46490,
+          "name": "SYNTH05",
+          "cpu_percent": 51.3267969965219
+        }
+      ],
+      "new_or_exited_processes": 7,
+      "observer_cpu_percent": 6.966865170098472,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.0876306670033955,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 967.7948360887966,
+      "maximum_process_percent": 112.09514152864985,
+      "top_processes": [
+        {
+          "pid": 39530,
+          "name": "Antigravity IDE Helper (Plugin)",
+          "cpu_percent": 112.09514152864985
+        },
+        {
+          "pid": 28443,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 105.53164662584584
+        },
+        {
+          "pid": 37817,
+          "name": "rustc",
+          "cpu_percent": 91.54378329337777
+        },
+        {
+          "pid": 686,
+          "name": "Siri AI",
+          "cpu_percent": 66.12204007678474
+        },
+        {
+          "pid": 46490,
+          "name": "SYNTH05",
+          "cpu_percent": 53.004462145180625
+        }
+      ],
+      "new_or_exited_processes": 12,
+      "observer_cpu_percent": 6.981912927542383,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.07751674999599345,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 959.7919019050381,
+      "maximum_process_percent": 112.31028459715259,
+      "top_processes": [
+        {
+          "pid": 39530,
+          "name": "Antigravity IDE Helper (Plugin)",
+          "cpu_percent": 112.31028459715259
+        },
+        {
+          "pid": 28443,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 98.50406535962529
+        },
+        {
+          "pid": 37817,
+          "name": "rustc",
+          "cpu_percent": 91.2983219857512
+        },
+        {
+          "pid": 686,
+          "name": "Siri AI",
+          "cpu_percent": 69.84445105505995
+        },
+        {
+          "pid": 46490,
+          "name": "SYNTH05",
+          "cpu_percent": 52.45146823416565
+        }
+      ],
+      "new_or_exited_processes": 10,
+      "observer_cpu_percent": 6.121388001611376,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.06744058299955213,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 887.5950734937571,
+      "maximum_process_percent": 282.7773735036832,
+      "top_processes": [
+        {
+          "pid": 39530,
+          "name": "Antigravity IDE Helper (Plugin)",
+          "cpu_percent": 282.7773735036832
+        },
+        {
+          "pid": 28443,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 117.08943477299663
+        },
+        {
+          "pid": 37817,
+          "name": "rustc",
+          "cpu_percent": 90.2972025466331
+        },
+        {
+          "pid": 686,
+          "name": "Siri AI",
+          "cpu_percent": 56.498799843407085
+        },
+        {
+          "pid": 46490,
+          "name": "SYNTH05",
+          "cpu_percent": 53.83169209947995
+        }
+      ],
+      "new_or_exited_processes": 7,
+      "observer_cpu_percent": 6.483306229603666,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.07952483400003985,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 787.3296326877543,
+      "maximum_process_percent": 112.89426610833746,
+      "top_processes": [
+        {
+          "pid": 39530,
+          "name": "Antigravity IDE Helper (Plugin)",
+          "cpu_percent": 112.89426610833746
+        },
+        {
+          "pid": 28443,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 101.69826100145237
+        },
+        {
+          "pid": 37817,
+          "name": "rustc",
+          "cpu_percent": 90.28707601011602
+        },
+        {
+          "pid": 39024,
+          "name": "Antigravity IDE Helper (Renderer)",
+          "cpu_percent": 70.49514317519377
+        },
+        {
+          "pid": 686,
+          "name": "Siri AI",
+          "cpu_percent": 67.58359335982679
+        }
+      ],
+      "new_or_exited_processes": 1,
+      "observer_cpu_percent": 6.846489092363142,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.07198616700043203,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 861.6790072067056,
+      "maximum_process_percent": 109.88505679458316,
+      "top_processes": [
+        {
+          "pid": 39530,
+          "name": "Antigravity IDE Helper (Plugin)",
+          "cpu_percent": 109.88505679458316
+        },
+        {
+          "pid": 28443,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 108.23706214833335
+        },
+        {
+          "pid": 37817,
+          "name": "rustc",
+          "cpu_percent": 88.89510736425319
+        },
+        {
+          "pid": 686,
+          "name": "Siri AI",
+          "cpu_percent": 66.97708931697137
+        },
+        {
+          "pid": 19870,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 51.096473607005414
+        }
+      ],
+      "new_or_exited_processes": 3,
+      "observer_cpu_percent": 7.814232552353454,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.10026233299868181,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    }
+  ]
+}

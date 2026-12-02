@@ -1,0 +1,437 @@
+{
+  "passed": false,
+  "observations": [
+    {
+      "total_percent": 1018.5848123999879,
+      "maximum_process_percent": 151.03085448736596,
+      "top_processes": [
+        {
+          "pid": 51239,
+          "name": "mathjson-d5b1d71973139240",
+          "cpu_percent": 151.03085448736596
+        },
+        {
+          "pid": 5264,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 95.84952129573476
+        },
+        {
+          "pid": 51548,
+          "name": "ipc-d01e8b45d5b009b4",
+          "cpu_percent": 56.81471851639288
+        },
+        {
+          "pid": 44372,
+          "name": "Python",
+          "cpu_percent": 53.33908364303643
+        },
+        {
+          "pid": 51756,
+          "name": "Python",
+          "cpu_percent": 51.03267968377407
+        }
+      ],
+      "new_or_exited_processes": 6,
+      "observer_cpu_percent": 3.397390663351221,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.03726287500012404,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 944.6696495911032,
+      "maximum_process_percent": 132.8529385271247,
+      "top_processes": [
+        {
+          "pid": 51239,
+          "name": "mathjson-d5b1d71973139240",
+          "cpu_percent": 132.8529385271247
+        },
+        {
+          "pid": 5264,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 90.71859640131612
+        },
+        {
+          "pid": 34020,
+          "name": "rustc",
+          "cpu_percent": 47.32161997788989
+        },
+        {
+          "pid": 51548,
+          "name": "ipc-d01e8b45d5b009b4",
+          "cpu_percent": 47.06360460571298
+        },
+        {
+          "pid": 50454,
+          "name": "Python",
+          "cpu_percent": 46.571884080085546
+        }
+      ],
+      "new_or_exited_processes": 19,
+      "observer_cpu_percent": 4.9523404895027925,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.10818870800085278,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 1050.1234589909582,
+      "maximum_process_percent": 235.32778484691337,
+      "top_processes": [
+        {
+          "pid": 1525,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 235.32778484691337
+        },
+        {
+          "pid": 5264,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 102.62977709398194
+        },
+        {
+          "pid": 51239,
+          "name": "mathjson-d5b1d71973139240",
+          "cpu_percent": 58.766114124271084
+        },
+        {
+          "pid": 51833,
+          "name": "com.apple.WebKit.WebContent",
+          "cpu_percent": 33.27868712165197
+        },
+        {
+          "pid": 44372,
+          "name": "Python",
+          "cpu_percent": 21.799662033174627
+        }
+      ],
+      "new_or_exited_processes": 5,
+      "observer_cpu_percent": 4.517678300041475,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.047587874999408086,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 1007.5460907425924,
+      "maximum_process_percent": 154.75077221985538,
+      "top_processes": [
+        {
+          "pid": 51239,
+          "name": "mathjson-d5b1d71973139240",
+          "cpu_percent": 154.75077221985538
+        },
+        {
+          "pid": 5264,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 110.4488015032426
+        },
+        {
+          "pid": 50454,
+          "name": "Python",
+          "cpu_percent": 74.42166820838808
+        },
+        {
+          "pid": 51548,
+          "name": "ipc-d01e8b45d5b009b4",
+          "cpu_percent": 73.67746993247415
+        },
+        {
+          "pid": 51600,
+          "name": "rustc",
+          "cpu_percent": 73.54801013395738
+        }
+      ],
+      "new_or_exited_processes": 3,
+      "observer_cpu_percent": 3.945790538484354,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04099687500001892,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 954.3469001745448,
+      "maximum_process_percent": 124.73622957324096,
+      "top_processes": [
+        {
+          "pid": 51239,
+          "name": "mathjson-d5b1d71973139240",
+          "cpu_percent": 124.73622957324096
+        },
+        {
+          "pid": 5264,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 90.8854640925384
+        },
+        {
+          "pid": 51600,
+          "name": "rustc",
+          "cpu_percent": 65.2406753212883
+        },
+        {
+          "pid": 51548,
+          "name": "ipc-d01e8b45d5b009b4",
+          "cpu_percent": 63.231170975138184
+        },
+        {
+          "pid": 34020,
+          "name": "rustc",
+          "cpu_percent": 63.1771832307941
+        }
+      ],
+      "new_or_exited_processes": 20,
+      "observer_cpu_percent": 5.236195978627179,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.10775570799978595,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 995.2605360908514,
+      "maximum_process_percent": 208.35922611850154,
+      "top_processes": [
+        {
+          "pid": 5264,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 208.35922611850154
+        },
+        {
+          "pid": 51239,
+          "name": "mathjson-d5b1d71973139240",
+          "cpu_percent": 92.69382644815786
+        },
+        {
+          "pid": 51600,
+          "name": "rustc",
+          "cpu_percent": 46.806233506781375
+        },
+        {
+          "pid": 50454,
+          "name": "Python",
+          "cpu_percent": 46.39822124016299
+        },
+        {
+          "pid": 44372,
+          "name": "Python",
+          "cpu_percent": 45.865652656403455
+        }
+      ],
+      "new_or_exited_processes": 14,
+      "observer_cpu_percent": 4.810804865998218,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.10998062499947991,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 1047.7035703560762,
+      "maximum_process_percent": 148.87551061593388,
+      "top_processes": [
+        {
+          "pid": 51239,
+          "name": "mathjson-d5b1d71973139240",
+          "cpu_percent": 148.87551061593388
+        },
+        {
+          "pid": 5264,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 123.19889441131062
+        },
+        {
+          "pid": 50454,
+          "name": "Python",
+          "cpu_percent": 78.35863238382879
+        },
+        {
+          "pid": 51600,
+          "name": "rustc",
+          "cpu_percent": 76.29366427019183
+        },
+        {
+          "pid": 34020,
+          "name": "rustc",
+          "cpu_percent": 75.50219775253323
+        }
+      ],
+      "new_or_exited_processes": 17,
+      "observer_cpu_percent": 4.224765972833698,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04755854100039869,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 956.8257443448989,
+      "maximum_process_percent": 145.32126653166983,
+      "top_processes": [
+        {
+          "pid": 51239,
+          "name": "mathjson-d5b1d71973139240",
+          "cpu_percent": 145.32126653166983
+        },
+        {
+          "pid": 5264,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 98.20689975887505
+        },
+        {
+          "pid": 44372,
+          "name": "Python",
+          "cpu_percent": 71.09370526803676
+        },
+        {
+          "pid": 50454,
+          "name": "Python",
+          "cpu_percent": 70.71258918738927
+        },
+        {
+          "pid": 34020,
+          "name": "rustc",
+          "cpu_percent": 69.81873801548845
+        }
+      ],
+      "new_or_exited_processes": 26,
+      "observer_cpu_percent": 4.543073260277171,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.10835083300025872,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 1044.1305329277761,
+      "maximum_process_percent": 85.56316658681443,
+      "top_processes": [
+        {
+          "pid": 5264,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 85.56316658681443
+        },
+        {
+          "pid": 34020,
+          "name": "rustc",
+          "cpu_percent": 79.35758976704285
+        },
+        {
+          "pid": 51239,
+          "name": "mathjson-d5b1d71973139240",
+          "cpu_percent": 79.19973849276352
+        },
+        {
+          "pid": 50454,
+          "name": "Python",
+          "cpu_percent": 76.2222639716227
+        },
+        {
+          "pid": 44372,
+          "name": "Python",
+          "cpu_percent": 71.62870927075122
+        }
+      ],
+      "new_or_exited_processes": 9,
+      "observer_cpu_percent": 4.2608392792414085,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.048829583000042476,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 1001.1382151628102,
+      "maximum_process_percent": 90.07112162963008,
+      "top_processes": [
+        {
+          "pid": 5264,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 90.07112162963008
+        },
+        {
+          "pid": 51600,
+          "name": "rustc",
+          "cpu_percent": 81.23473923832758
+        },
+        {
+          "pid": 34020,
+          "name": "rustc",
+          "cpu_percent": 81.10131301852608
+        },
+        {
+          "pid": 44372,
+          "name": "Python",
+          "cpu_percent": 77.79534907516255
+        },
+        {
+          "pid": 50454,
+          "name": "Python",
+          "cpu_percent": 77.03373489095259
+        }
+      ],
+      "new_or_exited_processes": 21,
+      "observer_cpu_percent": 4.069510362397057,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04690404200027842,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 991.5001778188418,
+      "maximum_process_percent": 83.19219284358441,
+      "top_processes": [
+        {
+          "pid": 5264,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 83.19219284358441
+        },
+        {
+          "pid": 51418,
+          "name": "python3.12",
+          "cpu_percent": 65.41373479020707
+        },
+        {
+          "pid": 44372,
+          "name": "Python",
+          "cpu_percent": 64.68593712577804
+        },
+        {
+          "pid": 51239,
+          "name": "mathjson-d5b1d71973139240",
+          "cpu_percent": 63.76327587312599
+        },
+        {
+          "pid": 34020,
+          "name": "rustc",
+          "cpu_percent": 62.91673772928021
+        }
+      ],
+      "new_or_exited_processes": 15,
+      "observer_cpu_percent": 4.495733362405174,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.0567832910001016,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 1014.3842661143507,
+      "maximum_process_percent": 102.2031273812505,
+      "top_processes": [
+        {
+          "pid": 5264,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 102.2031273812505
+        },
+        {
+          "pid": 51600,
+          "name": "rustc",
+          "cpu_percent": 93.94486591410806
+        },
+        {
+          "pid": 34020,
+          "name": "rustc",
+          "cpu_percent": 82.40384373020382
+        },
+        {
+          "pid": 51418,
+          "name": "python3.12",
+          "cpu_percent": 82.28039642485085
+        },
+        {
+          "pid": 50454,
+          "name": "Python",
+          "cpu_percent": 80.43563297988493
+        }
+      ],
+      "new_or_exited_processes": 7,
+      "observer_cpu_percent": 3.854336528693039,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04053791700061993,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    }
+  ]
+}

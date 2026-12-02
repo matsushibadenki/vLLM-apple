@@ -1,3 +1,4 @@
+import threading
 import unittest
 
 from vllm_apple.memory_pressure import (
@@ -42,6 +43,57 @@ class MemoryPressureMonitorTests(unittest.TestCase):
             MemoryPressure.CRITICAL,
         )
 
+    def test_failed_transition_can_be_delivered_again(self):
+        source = FakePressureSource()
+        attempts = []
+
+        def handler(pressure):
+            attempts.append(pressure)
+            if len(attempts) == 1:
+                raise RuntimeError("temporary apply failure")
+
+        monitor = MemoryPressureMonitor(handler, source=source)
+        monitor.start()
+        with self.assertRaises(RuntimeError):
+            source.emit(MemoryPressure.CRITICAL)
+        self.assertEqual(monitor.snapshot()["notifications"], 0)
+        source.emit(MemoryPressure.CRITICAL)
+        source.emit(MemoryPressure.CRITICAL)
+        self.assertEqual(len(attempts), 2)
+        self.assertEqual(monitor.snapshot()["last_pressure"], "critical")
+
+    def test_runtime_applications_do_not_overlap(self):
+        source = FakePressureSource()
+        entered = threading.Event()
+        release = threading.Event()
+        finished = []
+
+        def handler(pressure):
+            if pressure == MemoryPressure.WARNING:
+                entered.set()
+                if not release.wait(2):
+                    raise RuntimeError("test release timed out")
+            finished.append(pressure)
+
+        monitor = MemoryPressureMonitor(handler, source=source)
+        monitor.start()
+        first = threading.Thread(target=source.emit, args=(MemoryPressure.WARNING,))
+        second = threading.Thread(target=source.emit, args=(MemoryPressure.CRITICAL,))
+        first.start()
+        try:
+            self.assertTrue(entered.wait(1))
+            second.start()
+            self.assertIsNone(monitor.snapshot()["last_pressure"])
+        finally:
+            release.set()
+            first.join(2)
+            if second.ident is not None:
+                second.join(2)
+        self.assertFalse(first.is_alive())
+        self.assertFalse(second.is_alive())
+        self.assertEqual(finished, [MemoryPressure.WARNING, MemoryPressure.CRITICAL])
+        self.assertEqual(monitor.snapshot()["last_pressure"], "critical")
+
     def test_monitor_deduplicates_notifications_and_updates_runtime(self) -> None:
         source = FakePressureSource()
         service = RuntimeService(
@@ -53,7 +105,8 @@ class MemoryPressureMonitorTests(unittest.TestCase):
             )
         )
         monitor = MemoryPressureMonitor(
-            service.apply_memory_pressure, source=source  # type: ignore[arg-type]
+            service.apply_memory_pressure,
+            source=source,  # type: ignore[arg-type]
         )
         monitor.start()
         source.emit(MemoryPressure.WARNING)

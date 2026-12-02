@@ -1,0 +1,257 @@
+{
+  "passed": true,
+  "observations": [
+    {
+      "total_percent": 187.8777570526334,
+      "maximum_process_percent": 27.957582705944937,
+      "top_processes": [
+        {
+          "pid": 12386,
+          "name": "SYNTH05AudioUnit",
+          "cpu_percent": 27.957582705944937
+        },
+        {
+          "pid": 12307,
+          "name": "Logic Pro",
+          "cpu_percent": 20.76359080888339
+        },
+        {
+          "pid": 4976,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 20.508824015721757
+        },
+        {
+          "pid": 8224,
+          "name": "Antigravity IDE Helper (GPU)",
+          "cpu_percent": 5.13167559678947
+        },
+        {
+          "pid": 1887,
+          "name": "codex",
+          "cpu_percent": 4.412654136263931
+        }
+      ],
+      "new_or_exited_processes": 3,
+      "observer_cpu_percent": 4.473843075102576,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.048821749999660824,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 346.1346790463583,
+      "maximum_process_percent": 107.79695258738869,
+      "top_processes": [
+        {
+          "pid": 4976,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 107.79695258738869
+        },
+        {
+          "pid": 12386,
+          "name": "SYNTH05AudioUnit",
+          "cpu_percent": 28.720446283780504
+        },
+        {
+          "pid": 4943,
+          "name": "com.docker.backend",
+          "cpu_percent": 27.696188059741417
+        },
+        {
+          "pid": 12307,
+          "name": "Logic Pro",
+          "cpu_percent": 20.411775583710508
+        },
+        {
+          "pid": 8224,
+          "name": "Antigravity IDE Helper (GPU)",
+          "cpu_percent": 4.734081539699578
+        }
+      ],
+      "new_or_exited_processes": 9,
+      "observer_cpu_percent": 4.894321602173013,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.051598791999822424,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 158.29397014903506,
+      "maximum_process_percent": 36.857782228017484,
+      "top_processes": [
+        {
+          "pid": 12386,
+          "name": "SYNTH05AudioUnit",
+          "cpu_percent": 36.857782228017484
+        },
+        {
+          "pid": 12307,
+          "name": "Logic Pro",
+          "cpu_percent": 20.27288733533339
+        },
+        {
+          "pid": 4976,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 6.755493754556755
+        },
+        {
+          "pid": 4943,
+          "name": "com.docker.backend",
+          "cpu_percent": 6.416942573294319
+        },
+        {
+          "pid": 8224,
+          "name": "Antigravity IDE Helper (GPU)",
+          "cpu_percent": 5.293162304755004
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.736057766872585,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04946637499961071,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 219.85343983434328,
+      "maximum_process_percent": 36.18337329373293,
+      "top_processes": [
+        {
+          "pid": 5012,
+          "name": "Docker Desktop Helper (Renderer)",
+          "cpu_percent": 36.18337329373293
+        },
+        {
+          "pid": 12386,
+          "name": "SYNTH05AudioUnit",
+          "cpu_percent": 35.4081795823422
+        },
+        {
+          "pid": 4976,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 27.68454817053802
+        },
+        {
+          "pid": 12307,
+          "name": "Logic Pro",
+          "cpu_percent": 18.526925647801345
+        },
+        {
+          "pid": 8224,
+          "name": "Antigravity IDE Helper (GPU)",
+          "cpu_percent": 5.459839182750413
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 4.348053090911971,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04519758400056162,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 174.95184070245656,
+      "maximum_process_percent": 31.07113047412139,
+      "top_processes": [
+        {
+          "pid": 12386,
+          "name": "SYNTH05AudioUnit",
+          "cpu_percent": 31.07113047412139
+        },
+        {
+          "pid": 12307,
+          "name": "Logic Pro",
+          "cpu_percent": 20.99100785570432
+        },
+        {
+          "pid": 4976,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 9.434230848933302
+        },
+        {
+          "pid": 1887,
+          "name": "codex",
+          "cpu_percent": 6.2036766509622385
+        },
+        {
+          "pid": 8224,
+          "name": "Antigravity IDE Helper (GPU)",
+          "cpu_percent": 5.5164779912468145
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.795914494186686,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.05020358299952932,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 160.90322864619057,
+      "maximum_process_percent": 28.610517320109686,
+      "top_processes": [
+        {
+          "pid": 12386,
+          "name": "SYNTH05AudioUnit",
+          "cpu_percent": 28.610517320109686
+        },
+        {
+          "pid": 12307,
+          "name": "Logic Pro",
+          "cpu_percent": 22.814511949658442
+        },
+        {
+          "pid": 4976,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 19.283309249623613
+        },
+        {
+          "pid": 8224,
+          "name": "Antigravity IDE Helper (GPU)",
+          "cpu_percent": 5.292248785012128
+        },
+        {
+          "pid": 8231,
+          "name": "Antigravity IDE Helper (Renderer)",
+          "cpu_percent": 3.5492783794509903
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.849932245593109,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.05100779199983663,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 161.29924331631554,
+      "maximum_process_percent": 28.623724984988627,
+      "top_processes": [
+        {
+          "pid": 12386,
+          "name": "SYNTH05AudioUnit",
+          "cpu_percent": 28.623724984988627
+        },
+        {
+          "pid": 12307,
+          "name": "Logic Pro",
+          "cpu_percent": 24.31483544629063
+        },
+        {
+          "pid": 4976,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 11.907816063000945
+        },
+        {
+          "pid": 8224,
+          "name": "Antigravity IDE Helper (GPU)",
+          "cpu_percent": 5.192569530610541
+        },
+        {
+          "pid": 8231,
+          "name": "Antigravity IDE Helper (Renderer)",
+          "cpu_percent": 3.4973380140678043
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.911166491193111,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.05134183300015138,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    }
+  ]
+}

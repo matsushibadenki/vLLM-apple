@@ -100,6 +100,7 @@ class MemoryPressureMonitor:
         self._handler = handler
         self._source = source or DarwinMemoryPressureSource()
         self._lock = threading.Lock()
+        self._delivery_lock = threading.Lock()
         self._last_pressure: MemoryPressure | None = None
         self._notifications = 0
 
@@ -107,12 +108,16 @@ class MemoryPressureMonitor:
         self._source.start(self._receive)
 
     def _receive(self, pressure: MemoryPressure) -> None:
-        with self._lock:
-            if pressure == self._last_pressure:
-                return
-            self._last_pressure = pressure
-            self._notifications += 1
-        self._handler(pressure)
+        # Apply transitions serially, and acknowledge only a completed delivery.
+        # The snapshot lock stays available while the runtime handles pressure.
+        with self._delivery_lock:
+            with self._lock:
+                if pressure == self._last_pressure:
+                    return
+            self._handler(pressure)
+            with self._lock:
+                self._last_pressure = pressure
+                self._notifications += 1
 
     def stop(self) -> None:
         self._source.stop()

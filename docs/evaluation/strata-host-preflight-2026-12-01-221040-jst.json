@@ -1,0 +1,113 @@
+{
+  "passed": true,
+  "observations": [
+    {
+      "total_percent": 112.39903012266497,
+      "maximum_process_percent": 17.773297405979918,
+      "top_processes": [
+        {
+          "pid": 1525,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 17.773297405979918
+        },
+        {
+          "pid": 1350,
+          "name": "Codex (Aperitif)",
+          "cpu_percent": 11.63666383690696
+        },
+        {
+          "pid": 81186,
+          "name": "layer",
+          "cpu_percent": 5.279504921030184
+        },
+        {
+          "pid": 81194,
+          "name": "com.apple.WebKit.WebContent",
+          "cpu_percent": 4.488147534385251
+        },
+        {
+          "pid": 748,
+          "name": "CursorUIViewService",
+          "cpu_percent": 3.312748242281455
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 2.774523742417562,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.028877500000817236,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 117.97246909886502,
+      "maximum_process_percent": 15.74014211196273,
+      "top_processes": [
+        {
+          "pid": 1525,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 15.74014211196273
+        },
+        {
+          "pid": 1350,
+          "name": "Codex (Aperitif)",
+          "cpu_percent": 15.00502123223092
+        },
+        {
+          "pid": 852,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 8.330313761904849
+        },
+        {
+          "pid": 81186,
+          "name": "layer",
+          "cpu_percent": 6.952933741440126
+        },
+        {
+          "pid": 81194,
+          "name": "com.apple.WebKit.WebContent",
+          "cpu_percent": 6.1803958624796
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 2.8146347435574435,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.028759834000084084,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 101.80016223306689,
+      "maximum_process_percent": 12.827047859045189,
+      "top_processes": [
+        {
+          "pid": 1525,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 12.827047859045189
+        },
+        {
+          "pid": 1350,
+          "name": "Codex (Aperitif)",
+          "cpu_percent": 7.42527463772741
+        },
+        {
+          "pid": 1545,
+          "name": "codex",
+          "cpu_percent": 6.341143630007173
+        },
+        {
+          "pid": 81186,
+          "name": "layer",
+          "cpu_percent": 4.273818204126039
+        },
+        {
+          "pid": 81194,
+          "name": "com.apple.WebKit.WebContent",
+          "cpu_percent": 3.876974281134447
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 3.462113650185544,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.03593287500007136,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    }
+  ]
+}

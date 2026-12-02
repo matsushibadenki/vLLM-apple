@@ -1,0 +1,401 @@
+{
+  "passed": false,
+  "observations": [
+    {
+      "total_percent": 650.7921672652152,
+      "maximum_process_percent": 57.2086939658467,
+      "top_processes": [
+        {
+          "pid": 22356,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 57.2086939658467
+        },
+        {
+          "pid": 22375,
+          "name": "node",
+          "cpu_percent": 38.15157866387149
+        },
+        {
+          "pid": 1294,
+          "name": "Brave Browser",
+          "cpu_percent": 22.874344834593792
+        },
+        {
+          "pid": 5264,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 13.537583710782005
+        },
+        {
+          "pid": 1302,
+          "name": "Brave Browser Helper (Aperitif)",
+          "cpu_percent": 13.300496989084506
+        }
+      ],
+      "new_or_exited_processes": 8,
+      "observer_cpu_percent": 4.453152476450773,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.047513665999758814,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 446.25635395351753,
+      "maximum_process_percent": 97.61471534920499,
+      "top_processes": [
+        {
+          "pid": 22447,
+          "name": "rustc",
+          "cpu_percent": 97.61471534920499
+        },
+        {
+          "pid": 22448,
+          "name": "Google Chrome",
+          "cpu_percent": 49.95981872312599
+        },
+        {
+          "pid": 5264,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 42.712410798509026
+        },
+        {
+          "pid": 679,
+          "name": "fontd",
+          "cpu_percent": 26.848765947325905
+        },
+        {
+          "pid": 1294,
+          "name": "Brave Browser",
+          "cpu_percent": 9.272787292765642
+        }
+      ],
+      "new_or_exited_processes": 8,
+      "observer_cpu_percent": 5.965321168532052,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.06556162500055507,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 516.4403881181869,
+      "maximum_process_percent": 90.86552237762328,
+      "top_processes": [
+        {
+          "pid": 22447,
+          "name": "rustc",
+          "cpu_percent": 90.86552237762328
+        },
+        {
+          "pid": 22478,
+          "name": "Google Chrome Helper (Aperitif Renderer)",
+          "cpu_percent": 79.73887888139092
+        },
+        {
+          "pid": 5108,
+          "name": "node",
+          "cpu_percent": 74.64119909835168
+        },
+        {
+          "pid": 22454,
+          "name": "Google Chrome Helper (Aperitif GPU)",
+          "cpu_percent": 27.59402966562942
+        },
+        {
+          "pid": 1294,
+          "name": "Brave Browser",
+          "cpu_percent": 25.210460442464772
+        }
+      ],
+      "new_or_exited_processes": 1,
+      "observer_cpu_percent": 9.780746694841747,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.1234331249997922,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 518.9691106490156,
+      "maximum_process_percent": 97.10914753365655,
+      "top_processes": [
+        {
+          "pid": 22447,
+          "name": "rustc",
+          "cpu_percent": 97.10914753365655
+        },
+        {
+          "pid": 22478,
+          "name": "Google Chrome Helper (Aperitif Renderer)",
+          "cpu_percent": 55.25549844321793
+        },
+        {
+          "pid": 5264,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 45.12442838865755
+        },
+        {
+          "pid": 5108,
+          "name": "node",
+          "cpu_percent": 44.55228697237634
+        },
+        {
+          "pid": 22356,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 18.652018655253393
+        }
+      ],
+      "new_or_exited_processes": 1,
+      "observer_cpu_percent": 6.010877958453954,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.06696625000040513,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 443.90288631718033,
+      "maximum_process_percent": 97.28854408451897,
+      "top_processes": [
+        {
+          "pid": 22447,
+          "name": "rustc",
+          "cpu_percent": 97.28854408451897
+        },
+        {
+          "pid": 5108,
+          "name": "node",
+          "cpu_percent": 82.60387460949606
+        },
+        {
+          "pid": 22478,
+          "name": "Google Chrome Helper (Aperitif Renderer)",
+          "cpu_percent": 56.774203910125934
+        },
+        {
+          "pid": 5264,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 19.425694349836913
+        },
+        {
+          "pid": 22448,
+          "name": "Google Chrome",
+          "cpu_percent": 16.965889653549883
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.360749214403933,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.045047083999634197,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 758.779097119922,
+      "maximum_process_percent": 128.65026063411895,
+      "top_processes": [
+        {
+          "pid": 22447,
+          "name": "rustc",
+          "cpu_percent": 128.65026063411895
+        },
+        {
+          "pid": 5108,
+          "name": "node",
+          "cpu_percent": 67.71642450368837
+        },
+        {
+          "pid": 22478,
+          "name": "Google Chrome Helper (Aperitif Renderer)",
+          "cpu_percent": 57.13448944859767
+        },
+        {
+          "pid": 22356,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 36.557974779249136
+        },
+        {
+          "pid": 5264,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 35.548685160720346
+        }
+      ],
+      "new_or_exited_processes": 5,
+      "observer_cpu_percent": 8.057604374928655,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.12410495899985108,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 748.8940758741842,
+      "maximum_process_percent": 84.20511734440053,
+      "top_processes": [
+        {
+          "pid": 22478,
+          "name": "Google Chrome Helper (Aperitif Renderer)",
+          "cpu_percent": 84.20511734440053
+        },
+        {
+          "pid": 22502,
+          "name": "rustc",
+          "cpu_percent": 72.55947815564248
+        },
+        {
+          "pid": 22501,
+          "name": "rustc",
+          "cpu_percent": 69.77782968570298
+        },
+        {
+          "pid": 5108,
+          "name": "node",
+          "cpu_percent": 60.205136926589894
+        },
+        {
+          "pid": 5264,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 16.703510983890176
+        }
+      ],
+      "new_or_exited_processes": 9,
+      "observer_cpu_percent": 8.266414851497352,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.14848862500002724,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 832.4226549261057,
+      "maximum_process_percent": 162.72407732736357,
+      "top_processes": [
+        {
+          "pid": 5264,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 162.72407732736357
+        },
+        {
+          "pid": 22501,
+          "name": "rustc",
+          "cpu_percent": 72.82178922320108
+        },
+        {
+          "pid": 5108,
+          "name": "node",
+          "cpu_percent": 64.30390946096796
+        },
+        {
+          "pid": 22508,
+          "name": "rustc",
+          "cpu_percent": 63.26279587366006
+        },
+        {
+          "pid": 1589,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 42.7616251496211
+        }
+      ],
+      "new_or_exited_processes": 10,
+      "observer_cpu_percent": 9.809172957385323,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.19878562499980035,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 874.885297709989,
+      "maximum_process_percent": 127.30925542391638,
+      "top_processes": [
+        {
+          "pid": 22508,
+          "name": "rustc",
+          "cpu_percent": 127.30925542391638
+        },
+        {
+          "pid": 22478,
+          "name": "Google Chrome Helper (Aperitif Renderer)",
+          "cpu_percent": 95.67187044262518
+        },
+        {
+          "pid": 5108,
+          "name": "node",
+          "cpu_percent": 67.94458211940766
+        },
+        {
+          "pid": 5264,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 45.80258050814438
+        },
+        {
+          "pid": 22356,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 42.60142652816838
+        }
+      ],
+      "new_or_exited_processes": 3,
+      "observer_cpu_percent": 10.50925431816848,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.17459620800036646,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 739.0780184655692,
+      "maximum_process_percent": 66.84670021786037,
+      "top_processes": [
+        {
+          "pid": 5108,
+          "name": "node",
+          "cpu_percent": 66.84670021786037
+        },
+        {
+          "pid": 22478,
+          "name": "Google Chrome Helper (Aperitif Renderer)",
+          "cpu_percent": 62.818034235391295
+        },
+        {
+          "pid": 5264,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 36.67035254386089
+        },
+        {
+          "pid": 1294,
+          "name": "Brave Browser",
+          "cpu_percent": 29.8488936697133
+        },
+        {
+          "pid": 22356,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 26.697143024393867
+        }
+      ],
+      "new_or_exited_processes": 6,
+      "observer_cpu_percent": 7.067707961734022,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.08677950000037526,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 515.3595178586758,
+      "maximum_process_percent": 97.16438025599143,
+      "top_processes": [
+        {
+          "pid": 22531,
+          "name": "rustc",
+          "cpu_percent": 97.16438025599143
+        },
+        {
+          "pid": 5108,
+          "name": "node",
+          "cpu_percent": 93.22360803556312
+        },
+        {
+          "pid": 22478,
+          "name": "Google Chrome Helper (Aperitif Renderer)",
+          "cpu_percent": 59.6913569650517
+        },
+        {
+          "pid": 5264,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 31.258362912425618
+        },
+        {
+          "pid": 22448,
+          "name": "Google Chrome",
+          "cpu_percent": 20.778589408860157
+        }
+      ],
+      "new_or_exited_processes": 3,
+      "observer_cpu_percent": 5.843469833067857,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.06393029099945124,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    }
+  ]
+}

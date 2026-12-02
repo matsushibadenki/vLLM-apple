@@ -8,13 +8,38 @@ from vllm_apple.hardware import (
     _ioreg_gpu_core_count,
     _parse_power_mode,
     _system_profiler_chip,
+    _vm_stat_available,
     detect_hardware,
+    detect_memory,
     detect_thermal_state,
 )
-from vllm_apple.types import PowerMode, ThermalState
+from vllm_apple.types import MemoryPressure, PowerMode, ThermalState
 
 
 class HardwareTests(unittest.TestCase):
+    def test_zero_available_pages_remain_critical_instead_of_estimated_half(self):
+        output = ("Mach Virtual Memory Statistics: (page size of 16384 bytes)\n"
+                  "Pages free: 0.\nPages inactive: 0.\nPages speculative: 0.\nPages purgeable: 0.\n")
+        result = subprocess.CompletedProcess([], 0, stdout=output)
+        with (patch("vllm_apple.hardware.subprocess.run", return_value=result),
+              patch("vllm_apple.hardware._total_memory", return_value=(16*1024**3, "fixture")),
+              patch("vllm_apple.hardware._process_resident_bytes", return_value=0)):
+            memory = detect_memory()
+        self.assertEqual(memory.available_bytes, 0)
+        self.assertEqual(memory.pressure, MemoryPressure.CRITICAL)
+        self.assertEqual(memory.source, "fixture")
+
+    def test_invalid_or_incomplete_vm_stats_use_unavailable_result(self):
+        for output in (
+            "Mach Virtual Memory Statistics: (page size of 0 bytes)\nPages free: 1.",
+            "Mach Virtual Memory Statistics: (page size of 16384 bytes)\nPages free: 0.",
+        ):
+            with patch("vllm_apple.hardware.subprocess.run",
+                       return_value=subprocess.CompletedProcess([], 0, stdout=output)):
+                self.assertIsNone(_vm_stat_available(16*1024**3))
+        with patch("vllm_apple.hardware.subprocess.run", side_effect=PermissionError()):
+            self.assertIsNone(_vm_stat_available(16*1024**3))
+
     def test_thermal_state_maps_nsprocessinfo_and_fails_soft(self) -> None:
         for value, expected in (
             (0, ThermalState.NOMINAL),

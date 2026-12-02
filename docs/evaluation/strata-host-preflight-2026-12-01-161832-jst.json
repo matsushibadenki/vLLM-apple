@@ -1,0 +1,437 @@
+{
+  "passed": false,
+  "observations": [
+    {
+      "total_percent": 824.2896527940982,
+      "maximum_process_percent": 122.15365799965889,
+      "top_processes": [
+        {
+          "pid": 14752,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 122.15365799965889
+        },
+        {
+          "pid": 75378,
+          "name": "python3.10",
+          "cpu_percent": 83.37598898443547
+        },
+        {
+          "pid": 76044,
+          "name": "python3.10",
+          "cpu_percent": 82.70337748910023
+        },
+        {
+          "pid": 793,
+          "name": "Creative Cloud",
+          "cpu_percent": 77.68190166064198
+        },
+        {
+          "pid": 46490,
+          "name": "SYNTH05",
+          "cpu_percent": 58.793201438387094
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 6.81054732092661,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.0782098749987199,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 714.8104943034178,
+      "maximum_process_percent": 96.94211912174073,
+      "top_processes": [
+        {
+          "pid": 75378,
+          "name": "python3.10",
+          "cpu_percent": 96.94211912174073
+        },
+        {
+          "pid": 76044,
+          "name": "python3.10",
+          "cpu_percent": 96.42088929629485
+        },
+        {
+          "pid": 793,
+          "name": "Creative Cloud",
+          "cpu_percent": 94.52341198551383
+        },
+        {
+          "pid": 17564,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 60.47231829313226
+        },
+        {
+          "pid": 76589,
+          "name": "BackgroundShortcutRunner",
+          "cpu_percent": 59.00302448983469
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 6.473965963732971,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.0756414159986889,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 902.0713402716594,
+      "maximum_process_percent": 153.0618358105168,
+      "top_processes": [
+        {
+          "pid": 793,
+          "name": "Creative Cloud",
+          "cpu_percent": 153.0618358105168
+        },
+        {
+          "pid": 947,
+          "name": "Creative Cloud UI Helper (Renderer)",
+          "cpu_percent": 131.76237593675097
+        },
+        {
+          "pid": 76044,
+          "name": "python3.10",
+          "cpu_percent": 95.56324712477702
+        },
+        {
+          "pid": 75378,
+          "name": "python3.10",
+          "cpu_percent": 95.30828076935622
+        },
+        {
+          "pid": 46490,
+          "name": "SYNTH05",
+          "cpu_percent": 55.95524909274999
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.869859806577956,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.05452566700114403,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 591.6431810109295,
+      "maximum_process_percent": 97.21198212666415,
+      "top_processes": [
+        {
+          "pid": 75378,
+          "name": "python3.10",
+          "cpu_percent": 97.21198212666415
+        },
+        {
+          "pid": 76044,
+          "name": "python3.10",
+          "cpu_percent": 96.88154225005721
+        },
+        {
+          "pid": 793,
+          "name": "Creative Cloud",
+          "cpu_percent": 96.81519380101072
+        },
+        {
+          "pid": 46490,
+          "name": "SYNTH05",
+          "cpu_percent": 49.41061373053897
+        },
+        {
+          "pid": 19870,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 36.173049013117655
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 5.045649115218216,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.055666457999905106,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 574.6742485365719,
+      "maximum_process_percent": 96.07884115777117,
+      "top_processes": [
+        {
+          "pid": 76044,
+          "name": "python3.10",
+          "cpu_percent": 96.07884115777117
+        },
+        {
+          "pid": 75378,
+          "name": "python3.10",
+          "cpu_percent": 95.89901846134363
+        },
+        {
+          "pid": 793,
+          "name": "Creative Cloud",
+          "cpu_percent": 95.14519782722327
+        },
+        {
+          "pid": 46490,
+          "name": "SYNTH05",
+          "cpu_percent": 47.16718931325014
+        },
+        {
+          "pid": 19870,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 27.637885194840138
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.7777759710067205,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.050501584002631716,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 563.6117245909566,
+      "maximum_process_percent": 97.69678140055368,
+      "top_processes": [
+        {
+          "pid": 75378,
+          "name": "python3.10",
+          "cpu_percent": 97.69678140055368
+        },
+        {
+          "pid": 76044,
+          "name": "python3.10",
+          "cpu_percent": 96.34999729303762
+        },
+        {
+          "pid": 793,
+          "name": "Creative Cloud",
+          "cpu_percent": 93.03547800566048
+        },
+        {
+          "pid": 46490,
+          "name": "SYNTH05",
+          "cpu_percent": 45.7248927208603
+        },
+        {
+          "pid": 28443,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 36.27420338779634
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 5.584616990526758,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.0647182500033523,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 623.9126900705988,
+      "maximum_process_percent": 97.69559683547904,
+      "top_processes": [
+        {
+          "pid": 76044,
+          "name": "python3.10",
+          "cpu_percent": 97.69559683547904
+        },
+        {
+          "pid": 75378,
+          "name": "python3.10",
+          "cpu_percent": 97.42679698773823
+        },
+        {
+          "pid": 793,
+          "name": "Creative Cloud",
+          "cpu_percent": 94.74220720404158
+        },
+        {
+          "pid": 46490,
+          "name": "SYNTH05",
+          "cpu_percent": 47.438595737643915
+        },
+        {
+          "pid": 19870,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 26.01670874144207
+        }
+      ],
+      "new_or_exited_processes": 1,
+      "observer_cpu_percent": 4.461074646993821,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04531854200467933,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 857.674974334833,
+      "maximum_process_percent": 194.9057411207481,
+      "top_processes": [
+        {
+          "pid": 28443,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 194.9057411207481
+        },
+        {
+          "pid": 76726,
+          "name": "python3.10",
+          "cpu_percent": 89.35216954976954
+        },
+        {
+          "pid": 75378,
+          "name": "python3.10",
+          "cpu_percent": 88.50006795807346
+        },
+        {
+          "pid": 76044,
+          "name": "python3.10",
+          "cpu_percent": 88.02759437572112
+        },
+        {
+          "pid": 46490,
+          "name": "SYNTH05",
+          "cpu_percent": 49.53198769119207
+        }
+      ],
+      "new_or_exited_processes": 12,
+      "observer_cpu_percent": 5.342511584080147,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.05747362499823794,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 667.9410335614288,
+      "maximum_process_percent": 97.08375034978194,
+      "top_processes": [
+        {
+          "pid": 75378,
+          "name": "python3.10",
+          "cpu_percent": 97.08375034978194
+        },
+        {
+          "pid": 76044,
+          "name": "python3.10",
+          "cpu_percent": 96.40425826384923
+        },
+        {
+          "pid": 76726,
+          "name": "python3.10",
+          "cpu_percent": 95.91492804940725
+        },
+        {
+          "pid": 793,
+          "name": "Creative Cloud",
+          "cpu_percent": 94.31949350427207
+        },
+        {
+          "pid": 46490,
+          "name": "SYNTH05",
+          "cpu_percent": 53.50035632244042
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 5.306073898351282,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.05728424999688286,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 620.4631757239015,
+      "maximum_process_percent": 96.53843209440338,
+      "top_processes": [
+        {
+          "pid": 75378,
+          "name": "python3.10",
+          "cpu_percent": 96.53843209440338
+        },
+        {
+          "pid": 76044,
+          "name": "python3.10",
+          "cpu_percent": 96.42157400356636
+        },
+        {
+          "pid": 76726,
+          "name": "python3.10",
+          "cpu_percent": 96.16820725562171
+        },
+        {
+          "pid": 793,
+          "name": "Creative Cloud",
+          "cpu_percent": 93.87018436865719
+        },
+        {
+          "pid": 46490,
+          "name": "SYNTH05",
+          "cpu_percent": 52.83956169194802
+        }
+      ],
+      "new_or_exited_processes": 3,
+      "observer_cpu_percent": 5.622585108175933,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.05963841699849581,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 560.837704088461,
+      "maximum_process_percent": 97.68154665658278,
+      "top_processes": [
+        {
+          "pid": 793,
+          "name": "Creative Cloud",
+          "cpu_percent": 97.68154665658278
+        },
+        {
+          "pid": 76044,
+          "name": "python3.10",
+          "cpu_percent": 97.6138893216394
+        },
+        {
+          "pid": 76726,
+          "name": "python3.10",
+          "cpu_percent": 97.36729989623632
+        },
+        {
+          "pid": 75378,
+          "name": "python3.10",
+          "cpu_percent": 97.03548591494697
+        },
+        {
+          "pid": 46490,
+          "name": "SYNTH05",
+          "cpu_percent": 50.66307566533183
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.60716235941702,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04807083299965598,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 647.5563175808879,
+      "maximum_process_percent": 95.97699029272091,
+      "top_processes": [
+        {
+          "pid": 76726,
+          "name": "python3.10",
+          "cpu_percent": 95.97699029272091
+        },
+        {
+          "pid": 76044,
+          "name": "python3.10",
+          "cpu_percent": 95.37422740158684
+        },
+        {
+          "pid": 75378,
+          "name": "python3.10",
+          "cpu_percent": 95.31207414864953
+        },
+        {
+          "pid": 793,
+          "name": "Creative Cloud",
+          "cpu_percent": 92.61432642451437
+        },
+        {
+          "pid": 46490,
+          "name": "SYNTH05",
+          "cpu_percent": 49.673793695139004
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.862355685530066,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.05231975000060629,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    }
+  ]
+}

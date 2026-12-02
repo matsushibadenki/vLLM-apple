@@ -1,0 +1,401 @@
+{
+  "passed": false,
+  "observations": [
+    {
+      "total_percent": 1049.884351967295,
+      "maximum_process_percent": 423.8724519445013,
+      "top_processes": [
+        {
+          "pid": 28443,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 423.8724519445013
+        },
+        {
+          "pid": 71704,
+          "name": "swift-frontend",
+          "cpu_percent": 82.5070531072497
+        },
+        {
+          "pid": 72036,
+          "name": "swift-frontend",
+          "cpu_percent": 81.09684844568669
+        },
+        {
+          "pid": 72019,
+          "name": "swift-frontend",
+          "cpu_percent": 80.73007267389565
+        },
+        {
+          "pid": 71706,
+          "name": "swift-frontend",
+          "cpu_percent": 78.97177032749737
+        }
+      ],
+      "new_or_exited_processes": 1,
+      "observer_cpu_percent": 4.620281025546882,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.05022158300198498,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 996.4099424704932,
+      "maximum_process_percent": 429.42589451343605,
+      "top_processes": [
+        {
+          "pid": 28443,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 429.42589451343605
+        },
+        {
+          "pid": 72036,
+          "name": "swift-frontend",
+          "cpu_percent": 80.35976961755298
+        },
+        {
+          "pid": 71706,
+          "name": "swift-frontend",
+          "cpu_percent": 79.53974071686864
+        },
+        {
+          "pid": 71704,
+          "name": "swift-frontend",
+          "cpu_percent": 79.25482441103232
+        },
+        {
+          "pid": 72019,
+          "name": "swift-frontend",
+          "cpu_percent": 79.0730792375262
+        }
+      ],
+      "new_or_exited_processes": 1,
+      "observer_cpu_percent": 4.9598784673621585,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.06283220800105482,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 907.8802423424156,
+      "maximum_process_percent": 226.3851645552276,
+      "top_processes": [
+        {
+          "pid": 28443,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 226.3851645552276
+        },
+        {
+          "pid": 19870,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 138.18753987906024
+        },
+        {
+          "pid": 71704,
+          "name": "swift-frontend",
+          "cpu_percent": 67.83542919199918
+        },
+        {
+          "pid": 72019,
+          "name": "swift-frontend",
+          "cpu_percent": 66.80928825780316
+        },
+        {
+          "pid": 72036,
+          "name": "swift-frontend",
+          "cpu_percent": 66.64083402453798
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 5.115113300667602,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.31587491699974635,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 1013.6780227484251,
+      "maximum_process_percent": 195.88050985855955,
+      "top_processes": [
+        {
+          "pid": 28443,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 195.88050985855955
+        },
+        {
+          "pid": 71706,
+          "name": "swift-frontend",
+          "cpu_percent": 93.05571886513903
+        },
+        {
+          "pid": 72036,
+          "name": "swift-frontend",
+          "cpu_percent": 93.02749836850215
+        },
+        {
+          "pid": 71704,
+          "name": "swift-frontend",
+          "cpu_percent": 92.68854690147404
+        },
+        {
+          "pid": 16715,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 61.952202874155205
+        }
+      ],
+      "new_or_exited_processes": 7,
+      "observer_cpu_percent": 5.686674178603673,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.06642674999966403,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 807.4613481995481,
+      "maximum_process_percent": 162.4097248722597,
+      "top_processes": [
+        {
+          "pid": 28443,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 162.4097248722597
+        },
+        {
+          "pid": 71706,
+          "name": "swift-frontend",
+          "cpu_percent": 95.24759562098825
+        },
+        {
+          "pid": 72036,
+          "name": "swift-frontend",
+          "cpu_percent": 94.73093270058848
+        },
+        {
+          "pid": 71704,
+          "name": "swift-frontend",
+          "cpu_percent": 94.0011409740773
+        },
+        {
+          "pid": 46490,
+          "name": "SYNTH05",
+          "cpu_percent": 48.59995045386626
+        }
+      ],
+      "new_or_exited_processes": 6,
+      "observer_cpu_percent": 4.686617248330906,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.048783292000734946,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 529.4522391959154,
+      "maximum_process_percent": 116.22005181822915,
+      "top_processes": [
+        {
+          "pid": 28443,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 116.22005181822915
+        },
+        {
+          "pid": 71704,
+          "name": "swift-frontend",
+          "cpu_percent": 99.66111843531206
+        },
+        {
+          "pid": 71706,
+          "name": "swift-frontend",
+          "cpu_percent": 99.62423172800365
+        },
+        {
+          "pid": 72036,
+          "name": "swift-frontend",
+          "cpu_percent": 91.1565900375034
+        },
+        {
+          "pid": 46490,
+          "name": "SYNTH05",
+          "cpu_percent": 41.963752205362994
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 3.721906519646392,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.03840929100260837,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 581.7308659285973,
+      "maximum_process_percent": 188.47824741932118,
+      "top_processes": [
+        {
+          "pid": 28443,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 188.47824741932118
+        },
+        {
+          "pid": 71706,
+          "name": "swift-frontend",
+          "cpu_percent": 98.5936437334859
+        },
+        {
+          "pid": 71704,
+          "name": "swift-frontend",
+          "cpu_percent": 98.38234232608477
+        },
+        {
+          "pid": 72036,
+          "name": "swift-frontend",
+          "cpu_percent": 96.25701041042078
+        },
+        {
+          "pid": 46490,
+          "name": "SYNTH05",
+          "cpu_percent": 39.655760236452295
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 4.7282338339138485,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.049577707999560516,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 657.7285409461468,
+      "maximum_process_percent": 129.55223221764814,
+      "top_processes": [
+        {
+          "pid": 71420,
+          "name": "swift-package",
+          "cpu_percent": 129.55223221764814
+        },
+        {
+          "pid": 71704,
+          "name": "swift-frontend",
+          "cpu_percent": 97.61268810194791
+        },
+        {
+          "pid": 71706,
+          "name": "swift-frontend",
+          "cpu_percent": 97.24341852868652
+        },
+        {
+          "pid": 28443,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 80.32068320429003
+        },
+        {
+          "pid": 46490,
+          "name": "SYNTH05",
+          "cpu_percent": 42.52423797941914
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 3.3353175836649496,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.034129540999856545,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 951.3917996839496,
+      "maximum_process_percent": 82.38493006905155,
+      "top_processes": [
+        {
+          "pid": 28443,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 82.38493006905155
+        },
+        {
+          "pid": 71706,
+          "name": "swift-frontend",
+          "cpu_percent": 70.57914789192097
+        },
+        {
+          "pid": 71704,
+          "name": "swift-frontend",
+          "cpu_percent": 58.630401335700256
+        },
+        {
+          "pid": 46490,
+          "name": "SYNTH05",
+          "cpu_percent": 47.361143945463525
+        },
+        {
+          "pid": 28381,
+          "name": "com.docker.backend",
+          "cpu_percent": 19.120949347179202
+        }
+      ],
+      "new_or_exited_processes": 11,
+      "observer_cpu_percent": 4.308881840621843,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04555308300041361,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 997.2058444186698,
+      "maximum_process_percent": 65.31043885984636,
+      "top_processes": [
+        {
+          "pid": 72265,
+          "name": "swift-frontend",
+          "cpu_percent": 65.31043885984636
+        },
+        {
+          "pid": 72257,
+          "name": "swift-frontend",
+          "cpu_percent": 65.1720540405726
+        },
+        {
+          "pid": 72261,
+          "name": "swift-frontend",
+          "cpu_percent": 64.8071807908106
+        },
+        {
+          "pid": 72258,
+          "name": "swift-frontend",
+          "cpu_percent": 64.70382847765521
+        },
+        {
+          "pid": 72262,
+          "name": "swift-frontend",
+          "cpu_percent": 64.62764043158975
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 4.590740624251555,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04753254200113588,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 998.4516477796416,
+      "maximum_process_percent": 76.78058482362482,
+      "top_processes": [
+        {
+          "pid": 72256,
+          "name": "swift-frontend",
+          "cpu_percent": 76.78058482362482
+        },
+        {
+          "pid": 72269,
+          "name": "swift-frontend",
+          "cpu_percent": 76.37732522740664
+        },
+        {
+          "pid": 71704,
+          "name": "swift-frontend",
+          "cpu_percent": 76.01942614536243
+        },
+        {
+          "pid": 72263,
+          "name": "swift-frontend",
+          "cpu_percent": 75.93960022139473
+        },
+        {
+          "pid": 72264,
+          "name": "swift-frontend",
+          "cpu_percent": 75.88376604452583
+        }
+      ],
+      "new_or_exited_processes": 3,
+      "observer_cpu_percent": 4.40583962951108,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04598495800019009,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    }
+  ]
+}

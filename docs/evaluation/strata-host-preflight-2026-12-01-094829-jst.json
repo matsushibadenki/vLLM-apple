@@ -1,0 +1,329 @@
+{
+  "passed": false,
+  "observations": [
+    {
+      "total_percent": 1038.7194319304667,
+      "maximum_process_percent": 249.13823747143263,
+      "top_processes": [
+        {
+          "pid": 28443,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 249.13823747143263
+        },
+        {
+          "pid": 17411,
+          "name": "OngakuDesktop",
+          "cpu_percent": 99.91569607439907
+        },
+        {
+          "pid": 22451,
+          "name": "OngakuDesktop",
+          "cpu_percent": 99.51234951726043
+        },
+        {
+          "pid": 29895,
+          "name": "node",
+          "cpu_percent": 54.8212231485144
+        },
+        {
+          "pid": 29711,
+          "name": "python3.10",
+          "cpu_percent": 44.94143950519594
+        }
+      ],
+      "new_or_exited_processes": 5,
+      "observer_cpu_percent": 8.697131345600855,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.1939490830009163,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 980.5874455667469,
+      "maximum_process_percent": 251.83467830110902,
+      "top_processes": [
+        {
+          "pid": 28443,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 251.83467830110902
+        },
+        {
+          "pid": 22451,
+          "name": "OngakuDesktop",
+          "cpu_percent": 98.20905703284666
+        },
+        {
+          "pid": 30056,
+          "name": "python3.10",
+          "cpu_percent": 89.1202146766524
+        },
+        {
+          "pid": 17411,
+          "name": "OngakuDesktop",
+          "cpu_percent": 74.40026559269936
+        },
+        {
+          "pid": 29895,
+          "name": "node",
+          "cpu_percent": 54.073209638463126
+        }
+      ],
+      "new_or_exited_processes": 6,
+      "observer_cpu_percent": 8.809089098238758,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.22871241600114445,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 983.9615464942789,
+      "maximum_process_percent": 171.65183226914135,
+      "top_processes": [
+        {
+          "pid": 19870,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 171.65183226914135
+        },
+        {
+          "pid": 28443,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 147.62656400896103
+        },
+        {
+          "pid": 17411,
+          "name": "OngakuDesktop",
+          "cpu_percent": 92.74395521012501
+        },
+        {
+          "pid": 22451,
+          "name": "OngakuDesktop",
+          "cpu_percent": 82.59644101981041
+        },
+        {
+          "pid": 25508,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 80.73548867191101
+        }
+      ],
+      "new_or_exited_processes": 6,
+      "observer_cpu_percent": 8.994237839778544,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.24639912499878847,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 1050.9808529617633,
+      "maximum_process_percent": 246.56716196066947,
+      "top_processes": [
+        {
+          "pid": 28443,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 246.56716196066947
+        },
+        {
+          "pid": 17411,
+          "name": "OngakuDesktop",
+          "cpu_percent": 99.13187719004925
+        },
+        {
+          "pid": 22451,
+          "name": "OngakuDesktop",
+          "cpu_percent": 87.35075854356494
+        },
+        {
+          "pid": 19870,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 53.999953108519364
+        },
+        {
+          "pid": 30056,
+          "name": "python3.10",
+          "cpu_percent": 47.014664830631475
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 8.28154895319022,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.16723300000012387,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 774.313257770168,
+      "maximum_process_percent": 201.62848041388773,
+      "top_processes": [
+        {
+          "pid": 28443,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 201.62848041388773
+        },
+        {
+          "pid": 22451,
+          "name": "OngakuDesktop",
+          "cpu_percent": 97.11135620611168
+        },
+        {
+          "pid": 17411,
+          "name": "OngakuDesktop",
+          "cpu_percent": 95.79980652730377
+        },
+        {
+          "pid": 19870,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 80.3822930900777
+        },
+        {
+          "pid": 25508,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 67.47078192182045
+        }
+      ],
+      "new_or_exited_processes": 6,
+      "observer_cpu_percent": 7.87536898079735,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.6340202499995939,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 1054.3354010915182,
+      "maximum_process_percent": 196.83052309366872,
+      "top_processes": [
+        {
+          "pid": 28443,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 196.83052309366872
+        },
+        {
+          "pid": 22451,
+          "name": "OngakuDesktop",
+          "cpu_percent": 97.30441975029639
+        },
+        {
+          "pid": 17411,
+          "name": "OngakuDesktop",
+          "cpu_percent": 76.34620605138804
+        },
+        {
+          "pid": 25508,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 67.75401161427273
+        },
+        {
+          "pid": 28381,
+          "name": "com.docker.backend",
+          "cpu_percent": 32.86998040458243
+        }
+      ],
+      "new_or_exited_processes": 18,
+      "observer_cpu_percent": 7.609643573962585,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.6018897920002928,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 1111.9194164237347,
+      "maximum_process_percent": 271.4367769217286,
+      "top_processes": [
+        {
+          "pid": 28443,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 271.4367769217286
+        },
+        {
+          "pid": 17411,
+          "name": "OngakuDesktop",
+          "cpu_percent": 98.76048542640265
+        },
+        {
+          "pid": 22451,
+          "name": "OngakuDesktop",
+          "cpu_percent": 72.77096902940343
+        },
+        {
+          "pid": 25508,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 63.134904672032185
+        },
+        {
+          "pid": 30234,
+          "name": "cargo",
+          "cpu_percent": 25.793428205853747
+        }
+      ],
+      "new_or_exited_processes": 9,
+      "observer_cpu_percent": 8.191033116999249,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.29773716700037767,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 1047.4400500706945,
+      "maximum_process_percent": 241.08895557027296,
+      "top_processes": [
+        {
+          "pid": 28443,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 241.08895557027296
+        },
+        {
+          "pid": 17411,
+          "name": "OngakuDesktop",
+          "cpu_percent": 98.30540498518276
+        },
+        {
+          "pid": 22451,
+          "name": "OngakuDesktop",
+          "cpu_percent": 97.81681203244318
+        },
+        {
+          "pid": 25508,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 69.91978883651052
+        },
+        {
+          "pid": 29711,
+          "name": "python3.10",
+          "cpu_percent": 41.81810153324052
+        }
+      ],
+      "new_or_exited_processes": 5,
+      "observer_cpu_percent": 9.156769107635336,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.29722508399936487,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 1038.0385346662415,
+      "maximum_process_percent": 215.396550291113,
+      "top_processes": [
+        {
+          "pid": 28443,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 215.396550291113
+        },
+        {
+          "pid": 17411,
+          "name": "OngakuDesktop",
+          "cpu_percent": 99.9482943909049
+        },
+        {
+          "pid": 22451,
+          "name": "OngakuDesktop",
+          "cpu_percent": 99.49333785852954
+        },
+        {
+          "pid": 25508,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 71.32786889218923
+        },
+        {
+          "pid": 19870,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 42.55748240119024
+        }
+      ],
+      "new_or_exited_processes": 6,
+      "observer_cpu_percent": 8.440875810916946,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.2165792079995299,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    }
+  ]
+}

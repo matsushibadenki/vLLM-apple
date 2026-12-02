@@ -45,6 +45,56 @@
 
 ## 直近の更新 / Recent updates / 最近更新
 
+### P1／P2 · ページングとSLOを実モデル負荷で同時観測 · 2026-12-01
+
+- 🟢 [Done] 実HTTP比較に `--observe-paging` を追加。長文＋短文の各ペア前後でOSのpageout／swap-in／swap-outを観測。SLOは既存P1基準（長文TTFT10秒・完了20秒、短文TTFT5秒・完了10秒）で要求ごとに記録する。品質／再利用の合格とSLO合格を別項目として出力。
+- 🟢 [Done] Gemma 2の3言語・長短混在負荷を独立workerで3campaign比較（2回目は方式順を反転）。144要求が算術品質・SLOに合格し、72窓すべてのページング観測が取得できた。関連21 tests合格。[集計・制約](evaluation/p2-paging-slo-summary-2026-12-01.json)。
+- 🟢 [Done] 10窓でいずれかのページング増加を観測。Pageoutsは6窓・計775ページ、Swapinsは5窓・56ページ、Swapoutsは1窓・16ページ。増加あり10窓と増加なし62窓の双方でSLO超過0。超過との関係は結果に変動がないため推定保留。観測はOS全体・長短ペア単位で、個別要求への原因帰属は未検証。
+- 🟢 [Done] 各方式の負荷全体の総時間中央値はLRU33.27秒／RuntimeService36.07秒、process J/tokenは0.01516／0.01472。要求群終了後RSSはLRU0.79〜1.29 GB／RuntimeService0.39〜2.02 GBと実行回でも大きく変動。観測費用を含み、model loadとwarmupは窓外。RSSから方式固有の省メモリ効果を認定する追加測定が必要。
+- 🟠 [Next] 通常LRUを優先し、低変動のホスト条件と広い品質sliceで比較を継続。受付制御の閾値は、SLO超過と回復を含む追加観測に基づいて判断する。
+- ⭕️ [Pending] 大量swap下のSLO関係、device全体のJ/token、長期安定性の認定。
+
+English · Live mixed-language HTTP trials now record OS paging deltas per long/short pair and request-level SLO outcomes. All 144 requests pass quality and SLO across three campaigns. Paging increased in 10 of 72 windows, with no SLO violations in either group. Association with violations remains unidentifiable in this sample. Normal LRU stays preferred pending broader and lower-variance evaluation.
+
+简体中文 · 实际多语言HTTP负载现按长短请求对记录OS分页差值，并逐请求记录SLO。三个campaign的144项请求均通过质量与SLO检查。72个窗口中10个出现分页增长，两组均无SLO超限，因此暂不能估计与超限的关系。普通LRU继续优先，后续扩展质量及低波动验证。
+
+### P1 · swap／pageoutの増加率診断 · 2026-12-01
+
+- 🟢 [Done] `vllm-apple memory-activity --interval 1` を追加。共通のvm_stat取得からPageouts／Swapins／Swapoutsの差分とbytes/secondを返す。観測間隔は0.1〜5秒。取得時間の中点をmonotonic clockで推定する。
+- 🟢 [Done] 有効な増加0、取得不能、カウンタ巻き戻り、ページサイズ変更を区別。取得不能時のCLI終了codeは1、無効な間隔は2。利用可能メモリ取得も同じparserを再利用する。
+- 🟢 [Done] 実機の約1.075秒観測は全3指標で増加0。関連15 tests合格、全Python回帰1,649件成功（46 skip、OpenSSL 3明示）。[計測・検証記録](evaluation/os-paging-rates-2026-12-01.json)
+- 🟠 [Next] このOS全体の診断を負荷比較と合わせて集め、swap増加とSLO超過の関係を確認する。受付制御への接続時は観測失敗・回復条件・誤拒否も検証する。
+- ⭕️ [Pending] 実OS圧力下の故障注入、GPU性能・エネルギー効果、長時間SLO認定。
+
+English · A bounded memory-activity CLI reports pageout and swap deltas and byte rates. Missing observations and resets stay explicit; valid zero rates remain available. Live sampling and all 1,649 Python tests pass with 46 skips. Admission-policy integration awaits workload evidence.
+
+简体中文 · 新增有界memory-activity命令，报告pageout和swap差值及字节速率。明确区分缺失观测、计数器重置与有效零值。实机采样及1,649项Python测试通过，46项skip；受付策略接入等待负载证据。
+
+### P1 · 利用可能メモリ0の誤判定を修正 · 2026-12-01
+
+- 🟢 [Done] vm_statの正常な0ページ観測を取得失敗から区別。利用可能量0を保持し、MemoryInfoがcriticalを返す。従来は0がNoneへ変わり、物理メモリの50%という代替推定に置き換わっていた。
+- 🟢 [Done] ページサイズ0・主要カウンタ欠落を検出し、PermissionErrorなどのOS取得例外も既存の取得不能経路へ渡す。正常な0と不完全な出力をCPU回帰で区別した。
+- 🟢 [Done] 関連11 tests合格、通常状態の実vm_stat読み取り成功。全回帰再実行1,645件成功（46 skip、OpenSSL 3明示）。初回のdaemon起動待ち1失敗・process group終了権限1エラーは個別2試験と全回帰再実行で再現せず、初回の失敗情報も[保存](evaluation/memory-zero-availability-2026-12-01.json)。
+- 🟠 [Next] swap／pageoutの時間差分計測と、メモリ圧力・受付判定との接続を検討する。累積値からの差分、再起動／巻き戻り、観測失敗、回復条件を先に検証する。
+- ⭕️ [Pending] 実OSのメモリ逼迫下でのSLO・GPU性能・エネルギー認定。今回の0ページ観測は模擬入力による回帰検証。
+
+English · A valid zero-available-page observation now remains zero and produces critical pressure. Invalid page size and incomplete counters remain unavailable observations, and OS read errors use the fallback path.
+
+简体中文 · 有效的可用页数0现在保持为0，并返回critical压力。无效页面大小与缺失计数器视为观测不可用，OS读取错误进入既有回退路径。
+
+### P1 · 圧力フィードバックの失敗回復 · 2026-12-01
+
+- 🟢 [Done] 提案の動的メモリ圧力対応を既存のdispatch通知・RuntimeService・scheduler経路と照合。通知の適用に失敗した時は未適用として保持し、同じ圧力の次の通知を再び処理する。適用成功後にlast_pressureとnotificationsを更新する。
+- 🟢 [Done] callbackの適用を直列化し、適用中もsnapshotの読み取りを維持。失敗後の同一通知再処理、成功後の重複抑制、warning→criticalの適用順をCPU回帰で確認。既存のdispatch通知経路で適用成功を追跡する。
+- 🟢 [Done] 全Python回帰1,643件成功（46 skip、OpenSSL 3明示）。[検証記録](evaluation/pressure-notification-recovery-2026-12-01.json)。
+- 🟠 [Next] swap／pageoutの時間差分を既存のメモリ受付判定へ接続できるか調査する。累積カウンタの増加率と回復条件を測定してから受付制御を検討する。熱・電力モード制御、Core ML／ANE、階層cache、モデル整合性の既存実装も継続評価する。
+- 🔴 [Later] kernel融合・tile調整・ANE/GPU間の分担は実モデルの品質、転送・同期費用、総時間とエネルギーを測る候補として扱う。
+- ⭕️ [Pending] 今回の障害注入はCPU模擬source。OSの実圧力下での故障回復、長時間SLO、GPU性能とエネルギーの認定は追加検証が必要。
+
+English · Pressure notifications are acknowledged after successful runtime application. Failed transitions can be retried by later identical notifications, and concurrent applications are serialized. CPU regressions cover failure recovery and ordering. Real-pressure and energy qualification remain open.
+
+简体中文 · 内存压力通知在运行时成功应用后才确认。失败后，相同压力的后续通知可再次处理，并串行应用并发通知。CPU回归验证故障恢复与顺序，真实压力和能耗认证仍待验证。
+
 ### P2 · snapshotと実行中KVの予算・所有権を修正 · 2026-11-28
 
 - 🟢 [Done] RuntimeServiceの復元APIにconsumeオプションを追加。復元先が独立した作業状態を所有できるP2では保存handleを解放して実行中KVへ所有権を移す。既存呼び出しの既定値はconsume=false。保存前の余分なsnapshotコピーを削減した。

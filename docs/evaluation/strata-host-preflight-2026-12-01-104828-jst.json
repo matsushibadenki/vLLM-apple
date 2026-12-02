@@ -1,0 +1,437 @@
+{
+  "passed": false,
+  "observations": [
+    {
+      "total_percent": 558.0843157767704,
+      "maximum_process_percent": 99.64303983000723,
+      "top_processes": [
+        {
+          "pid": 40960,
+          "name": "python3.10",
+          "cpu_percent": 99.64303983000723
+        },
+        {
+          "pid": 43317,
+          "name": "SYNTH05",
+          "cpu_percent": 36.27815334738524
+        },
+        {
+          "pid": 43319,
+          "name": "SDS",
+          "cpu_percent": 31.546753032587763
+        },
+        {
+          "pid": 46358,
+          "name": "synth-StandaloneOutputRecovery",
+          "cpu_percent": 21.270487582552537
+        },
+        {
+          "pid": 46431,
+          "name": "ManagedAppsSubscriber",
+          "cpu_percent": 20.94620488516864
+        }
+      ],
+      "new_or_exited_processes": 4,
+      "observer_cpu_percent": 6.277261337946344,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.067989667000802,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 588.8789694161977,
+      "maximum_process_percent": 97.21928434206168,
+      "top_processes": [
+        {
+          "pid": 40960,
+          "name": "python3.10",
+          "cpu_percent": 97.21928434206168
+        },
+        {
+          "pid": 43317,
+          "name": "SYNTH05",
+          "cpu_percent": 37.1062329042181
+        },
+        {
+          "pid": 43319,
+          "name": "SDS",
+          "cpu_percent": 32.430313243810794
+        },
+        {
+          "pid": 28443,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 21.98780447495094
+        },
+        {
+          "pid": 46358,
+          "name": "synth-StandaloneOutputRecovery",
+          "cpu_percent": 21.975224827503833
+        }
+      ],
+      "new_or_exited_processes": 3,
+      "observer_cpu_percent": 5.865521520699382,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.06815487500171002,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 924.7005032369115,
+      "maximum_process_percent": 127.29079926152454,
+      "top_processes": [
+        {
+          "pid": 19870,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 127.29079926152454
+        },
+        {
+          "pid": 45767,
+          "name": "SpringBoard",
+          "cpu_percent": 52.39445386401784
+        },
+        {
+          "pid": 40960,
+          "name": "python3.10",
+          "cpu_percent": 51.21448742448392
+        },
+        {
+          "pid": 43317,
+          "name": "SYNTH05",
+          "cpu_percent": 41.51660652629742
+        },
+        {
+          "pid": 45807,
+          "name": "diagnosticd",
+          "cpu_percent": 39.11939404271814
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 8.77192563711445,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.17606658300064737,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 697.614813097378,
+      "maximum_process_percent": 93.08484565196345,
+      "top_processes": [
+        {
+          "pid": 40960,
+          "name": "python3.10",
+          "cpu_percent": 93.08484565196345
+        },
+        {
+          "pid": 45807,
+          "name": "diagnosticd",
+          "cpu_percent": 49.54759962188246
+        },
+        {
+          "pid": 43317,
+          "name": "SYNTH05",
+          "cpu_percent": 42.42704748713696
+        },
+        {
+          "pid": 43319,
+          "name": "SDS",
+          "cpu_percent": 36.90139515912388
+        },
+        {
+          "pid": 46358,
+          "name": "synth-StandaloneOutputRecovery",
+          "cpu_percent": 23.80322491339887
+        }
+      ],
+      "new_or_exited_processes": 1,
+      "observer_cpu_percent": 5.158002533911265,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.05386658299903502,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 452.06580211117137,
+      "maximum_process_percent": 97.88457343226148,
+      "top_processes": [
+        {
+          "pid": 40960,
+          "name": "python3.10",
+          "cpu_percent": 97.88457343226148
+        },
+        {
+          "pid": 43317,
+          "name": "SYNTH05",
+          "cpu_percent": 33.49139408162533
+        },
+        {
+          "pid": 43319,
+          "name": "SDS",
+          "cpu_percent": 28.98694598395205
+        },
+        {
+          "pid": 1028,
+          "name": "Brave Browser Helper (Aperitif)",
+          "cpu_percent": 16.09897416839893
+        },
+        {
+          "pid": 37157,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 15.82180722308645
+        }
+      ],
+      "new_or_exited_processes": 1,
+      "observer_cpu_percent": 4.5055580755903035,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04940270800034341,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 374.60338588961514,
+      "maximum_process_percent": 95.84978351680056,
+      "top_processes": [
+        {
+          "pid": 40960,
+          "name": "python3.10",
+          "cpu_percent": 95.84978351680056
+        },
+        {
+          "pid": 28443,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 59.75502133585328
+        },
+        {
+          "pid": 43317,
+          "name": "SYNTH05",
+          "cpu_percent": 27.64774108264044
+        },
+        {
+          "pid": 43319,
+          "name": "SDS",
+          "cpu_percent": 23.905285657270312
+        },
+        {
+          "pid": 46350,
+          "name": "sds-StandaloneOutputRecovery",
+          "cpu_percent": 20.312387257659072
+        }
+      ],
+      "new_or_exited_processes": 1,
+      "observer_cpu_percent": 6.039703197273793,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.08038783399933891,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 559.2807473817556,
+      "maximum_process_percent": 99.71663746071276,
+      "top_processes": [
+        {
+          "pid": 40960,
+          "name": "python3.10",
+          "cpu_percent": 99.71663746071276
+        },
+        {
+          "pid": 28443,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 89.90275936876654
+        },
+        {
+          "pid": 43317,
+          "name": "SYNTH05",
+          "cpu_percent": 33.1714144232722
+        },
+        {
+          "pid": 43319,
+          "name": "SDS",
+          "cpu_percent": 28.79412870265829
+        },
+        {
+          "pid": 46350,
+          "name": "sds-StandaloneOutputRecovery",
+          "cpu_percent": 26.57063447184167
+        }
+      ],
+      "new_or_exited_processes": 1,
+      "observer_cpu_percent": 4.343295147839845,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.045580541000163066,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 438.09736500160886,
+      "maximum_process_percent": 98.718318694547,
+      "top_processes": [
+        {
+          "pid": 40960,
+          "name": "python3.10",
+          "cpu_percent": 98.718318694547
+        },
+        {
+          "pid": 43317,
+          "name": "SYNTH05",
+          "cpu_percent": 30.43562786435023
+        },
+        {
+          "pid": 43319,
+          "name": "SDS",
+          "cpu_percent": 26.1805312762402
+        },
+        {
+          "pid": 28443,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 26.174789824959838
+        },
+        {
+          "pid": 46350,
+          "name": "sds-StandaloneOutputRecovery",
+          "cpu_percent": 24.459143144297556
+        }
+      ],
+      "new_or_exited_processes": 12,
+      "observer_cpu_percent": 4.460400607258348,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04668591700101388,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 341.5359328248498,
+      "maximum_process_percent": 99.2443982090169,
+      "top_processes": [
+        {
+          "pid": 40960,
+          "name": "python3.10",
+          "cpu_percent": 99.2443982090169
+        },
+        {
+          "pid": 43317,
+          "name": "SYNTH05",
+          "cpu_percent": 29.708775200749496
+        },
+        {
+          "pid": 19870,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 27.091982597684307
+        },
+        {
+          "pid": 43319,
+          "name": "SDS",
+          "cpu_percent": 25.872997732130283
+        },
+        {
+          "pid": 46350,
+          "name": "sds-StandaloneOutputRecovery",
+          "cpu_percent": 24.184006189200684
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.365407733769952,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04528500000014901,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 298.4671306804378,
+      "maximum_process_percent": 99.46512716434698,
+      "top_processes": [
+        {
+          "pid": 40960,
+          "name": "python3.10",
+          "cpu_percent": 99.46512716434698
+        },
+        {
+          "pid": 43317,
+          "name": "SYNTH05",
+          "cpu_percent": 27.863036587822286
+        },
+        {
+          "pid": 43319,
+          "name": "SDS",
+          "cpu_percent": 23.81658945258646
+        },
+        {
+          "pid": 46350,
+          "name": "sds-StandaloneOutputRecovery",
+          "cpu_percent": 22.08474894646001
+        },
+        {
+          "pid": 1028,
+          "name": "Brave Browser Helper (Aperitif)",
+          "cpu_percent": 15.884890539831424
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 3.6870541979958285,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.03777674999946612,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 368.5680665139679,
+      "maximum_process_percent": 99.3272682720944,
+      "top_processes": [
+        {
+          "pid": 40960,
+          "name": "python3.10",
+          "cpu_percent": 99.3272682720944
+        },
+        {
+          "pid": 43317,
+          "name": "SYNTH05",
+          "cpu_percent": 27.714631973209517
+        },
+        {
+          "pid": 43319,
+          "name": "SDS",
+          "cpu_percent": 23.7578990951963
+        },
+        {
+          "pid": 46350,
+          "name": "sds-StandaloneOutputRecovery",
+          "cpu_percent": 22.183500062246587
+        },
+        {
+          "pid": 1028,
+          "name": "Brave Browser Helper (Aperitif)",
+          "cpu_percent": 14.279926443954368
+        }
+      ],
+      "new_or_exited_processes": 1,
+      "observer_cpu_percent": 4.02523688674141,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04166979199908383,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 366.3936015406961,
+      "maximum_process_percent": 99.25422304940614,
+      "top_processes": [
+        {
+          "pid": 40960,
+          "name": "python3.10",
+          "cpu_percent": 99.25422304940614
+        },
+        {
+          "pid": 43317,
+          "name": "SYNTH05",
+          "cpu_percent": 29.656782021439835
+        },
+        {
+          "pid": 43319,
+          "name": "SDS",
+          "cpu_percent": 25.478124093183165
+        },
+        {
+          "pid": 46350,
+          "name": "sds-StandaloneOutputRecovery",
+          "cpu_percent": 23.823635623384913
+        },
+        {
+          "pid": 37157,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 15.055232997980683
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 4.341370947523828,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.045081792000928544,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    }
+  ]
+}

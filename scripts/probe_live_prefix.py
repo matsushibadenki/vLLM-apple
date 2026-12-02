@@ -12,6 +12,7 @@ from pathlib import Path
 
 from vllm_apple.backend import BackendConfig, BackendProcess
 from vllm_apple.benchmark_gpu_lock import BenchmarkGpuLock
+from vllm_apple.memory_activity import _timed_vm_stat, paging_delta
 from vllm_apple.phase_probe import PhaseProbeConfig, measure_stream
 from vllm_apple.process_memory import resident_bytes
 
@@ -33,6 +34,7 @@ parser.add_argument("--semantic", action="store_true")
 parser.add_argument("--compare-reuse", action="store_true")
 parser.add_argument("--reverse", action="store_true")
 parser.add_argument("--diverse-shorts", action="store_true")
+parser.add_argument("--observe-paging", action="store_true")
 args = parser.parse_args()
 if args.output.exists():
     parser.error("output must be new")
@@ -42,6 +44,8 @@ report = dict(
     passed=False,
     compare_reuse=args.compare_reuse,
     diverse_shorts=args.diverse_shorts,
+    observe_paging=args.observe_paging,
+    slo=dict(long_ttft_ms=10000, long_e2e_ms=20000, short_ttft_ms=5000, short_e2e_ms=10000),
     scope="live P2 HTTP; includes first request saving and later reuse; process energy",
 )
 with BenchmarkGpuLock():
@@ -108,6 +112,9 @@ with BenchmarkGpuLock():
                 start = time.perf_counter_ns()
                 trials = []
                 for index in range(4):
+                    paging_before, paging_started = (
+                        _timed_vm_stat() if args.observe_paging else (None, 0)
+                    )
                     prompt = prefix + f" Revision {index}. " + question
                     result = measure_stream(
                         replace(config, prompt=prompt),
@@ -128,11 +135,56 @@ with BenchmarkGpuLock():
                         expected_text="4",
                         expected_match_mode="trimmed_exact",
                     )
+                    paging_after, paging_completed = (
+                        _timed_vm_stat() if args.observe_paging else (None, 0)
+                    )
+                    long_m = result.measurement
+                    short_m = short_result.measurement
+                    long_e2e = (
+                        (long_m.stream_done_ns - long_m.started_ns) / 1e6
+                        if long_m.stream_done_ns is not None
+                        else None
+                    )
+                    short_e2e = (
+                        (short_m.stream_done_ns - short_m.started_ns) / 1e6
+                        if short_m.stream_done_ns is not None
+                        else None
+                    )
+                    long_ttft = (
+                        (long_m.first_token_ns - long_m.started_ns) / 1e6
+                        if long_m.first_token_ns is not None
+                        else None
+                    )
+                    short_ttft = (
+                        (short_m.first_token_ns - short_m.started_ns) / 1e6
+                        if short_m.first_token_ns is not None
+                        else None
+                    )
                     if short_result.expected_text_matched is not True:
                         raise RuntimeError("short request quality failed")
                     trials.append(
                         dict(
                             index=index,
+                            paging=paging_delta(
+                                paging_before, paging_after, paging_completed - paging_started
+                            )
+                            if args.observe_paging
+                            else None,
+                            long_e2e_ms=long_e2e,
+                            short_e2e_ms=short_e2e,
+                            short_ttft_ms=short_ttft,
+                            long_slo_passed=(
+                                long_e2e is not None
+                                and long_e2e <= 20000
+                                and long_ttft is not None
+                                and long_ttft <= 10000
+                            ),
+                            short_slo_passed=(
+                                short_e2e is not None
+                                and short_e2e <= 10000
+                                and short_ttft is not None
+                                and short_ttft <= 5000
+                            ),
                             peak_rss_bytes=max(
                                 result.measurement.peak_memory_bytes,
                                 short_result.measurement.peak_memory_bytes,
@@ -140,10 +192,7 @@ with BenchmarkGpuLock():
                             short_output_tokens=short_result.measurement.output_tokens,
                             short_quality_passed=short_result.expected_text_matched,
                             quality_passed=result.expected_text_matched,
-                            ttft_ms=(
-                                result.measurement.first_token_ns - result.measurement.started_ns
-                            )
-                            / 1e6,
+                            ttft_ms=long_ttft,
                             output_tokens=result.measurement.output_tokens,
                             cached_prompt_tokens=result.cached_prompt_tokens,
                         )
@@ -189,5 +238,16 @@ with BenchmarkGpuLock():
             any((trial["cached_prompt_tokens"] or 0) >= 512 for trial in row["trials"])
             for row in report["rows"]
         )
+    if args.observe_paging:
+        report["pass_scope"] = "quality and cache reuse"
+        report["slo_passed"] = all(
+            trial["long_slo_passed"] and trial["short_slo_passed"]
+            for row in report["rows"]
+            for trial in row["trials"]
+        )
+        report["paging_available"] = all(
+            trial["paging"]["available"] for row in report["rows"] for trial in row["trials"]
+        )
+        report["qualification"] = False
     args.output.write_text(json.dumps(report, indent=2) + chr(10))
     raise SystemExit(0 if report["passed"] else 1)

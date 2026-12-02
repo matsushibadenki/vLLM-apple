@@ -188,6 +188,8 @@ def build_parser() -> argparse.ArgumentParser:
     commands = parser.add_subparsers(dest="command", required=True)
 
     commands.add_parser("hardware", help="detect Apple hardware and memory")
+    memory_activity = commands.add_parser("memory-activity", help="sample OS pageout and swap rates")
+    memory_activity.add_argument("--interval", type=float, default=1.0)
     preview = commands.add_parser("execution-plan-preview", help="read the local daemon's dry-run plan")
     preview.add_argument("--url", default="http://127.0.0.1:8000")
     preview.add_argument("--session-token-file", type=Path)
@@ -1071,6 +1073,14 @@ def main(argv: list[str] | None = None) -> int:
         except (OSError, ValueError, http.client.HTTPException):
             _json({"error_code": "execution_preview_failed"})
             return 2
+        _json(result)
+        return 0 if result["available"] else 1
+    if arguments.command == "memory-activity":
+        from .memory_activity import measure_memory_activity
+        if not math.isfinite(arguments.interval) or not 0.1 <= arguments.interval <= 5:
+            print("vllm-apple: memory activity interval must be between 0.1 and 5 seconds", file=sys.stderr)
+            return 2
+        result = measure_memory_activity(arguments.interval)
         _json(result)
         return 0 if result["available"] else 1
     if arguments.command == "hardware":

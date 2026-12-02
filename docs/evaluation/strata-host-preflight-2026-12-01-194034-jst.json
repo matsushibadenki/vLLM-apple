@@ -1,0 +1,437 @@
+{
+  "passed": false,
+  "observations": [
+    {
+      "total_percent": 254.442453742386,
+      "maximum_process_percent": 33.13186092890329,
+      "top_processes": [
+        {
+          "pid": 1525,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 33.13186092890329
+        },
+        {
+          "pid": 1350,
+          "name": "Codex (Aperitif)",
+          "cpu_percent": 11.991746300874365
+        },
+        {
+          "pid": 1545,
+          "name": "codex",
+          "cpu_percent": 5.856756787226729
+        },
+        {
+          "pid": 1337,
+          "name": "ChatGPT",
+          "cpu_percent": 4.977081695805305
+        },
+        {
+          "pid": 1159,
+          "name": "Adobe Crash Processor",
+          "cpu_percent": 2.5073637847089265
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 2.993266830596114,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.031057165999982317,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 322.55693692959125,
+      "maximum_process_percent": 159.24970660517093,
+      "top_processes": [
+        {
+          "pid": 1525,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 159.24970660517093
+        },
+        {
+          "pid": 1350,
+          "name": "Codex (Aperitif)",
+          "cpu_percent": 9.52950280826791
+        },
+        {
+          "pid": 1337,
+          "name": "ChatGPT",
+          "cpu_percent": 5.725071403862833
+        },
+        {
+          "pid": 1589,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 1.2159354266194626
+        },
+        {
+          "pid": 1545,
+          "name": "codex",
+          "cpu_percent": 0.527138238289694
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 3.044837133568362,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.031133417000091868,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 207.3554250028986,
+      "maximum_process_percent": 37.43506629741391,
+      "top_processes": [
+        {
+          "pid": 1525,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 37.43506629741391
+        },
+        {
+          "pid": 1350,
+          "name": "Codex (Aperitif)",
+          "cpu_percent": 6.142098686405482
+        },
+        {
+          "pid": 1337,
+          "name": "ChatGPT",
+          "cpu_percent": 5.433217539700746
+        },
+        {
+          "pid": 772,
+          "name": "Slack Helper (Renderer)",
+          "cpu_percent": 2.2463096124136124
+        },
+        {
+          "pid": 935,
+          "name": "UniversalControl",
+          "cpu_percent": 1.34805676354752
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 2.8272040143621173,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.028845457999977953,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 617.6432941514504,
+      "maximum_process_percent": 180.39776984757458,
+      "top_processes": [
+        {
+          "pid": 1525,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 180.39776984757458
+        },
+        {
+          "pid": 1337,
+          "name": "ChatGPT",
+          "cpu_percent": 12.963295103504896
+        },
+        {
+          "pid": 852,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 11.907075659042226
+        },
+        {
+          "pid": 1350,
+          "name": "Codex (Aperitif)",
+          "cpu_percent": 8.590479403839442
+        },
+        {
+          "pid": 1545,
+          "name": "codex",
+          "cpu_percent": 6.236714927023758
+        }
+      ],
+      "new_or_exited_processes": 15,
+      "observer_cpu_percent": 3.1078922699465212,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.03269633399997929,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 578.3472716333517,
+      "maximum_process_percent": 200.98004953431854,
+      "top_processes": [
+        {
+          "pid": 3766,
+          "name": "tsc",
+          "cpu_percent": 200.98004953431854
+        },
+        {
+          "pid": 3768,
+          "name": "node",
+          "cpu_percent": 95.18925843590897
+        },
+        {
+          "pid": 1525,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 17.404603028373735
+        },
+        {
+          "pid": 1337,
+          "name": "ChatGPT",
+          "cpu_percent": 8.17848145866376
+        },
+        {
+          "pid": 1350,
+          "name": "Codex (Aperitif)",
+          "cpu_percent": 8.053195182370814
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 5.3827907367053855,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.0648711670000921,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 699.5599600149468,
+      "maximum_process_percent": 117.71558388401957,
+      "top_processes": [
+        {
+          "pid": 3768,
+          "name": "node",
+          "cpu_percent": 117.71558388401957
+        },
+        {
+          "pid": 1525,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 50.74744258727482
+        },
+        {
+          "pid": 1350,
+          "name": "Codex (Aperitif)",
+          "cpu_percent": 12.38484700420155
+        },
+        {
+          "pid": 1337,
+          "name": "ChatGPT",
+          "cpu_percent": 9.73165565119392
+        },
+        {
+          "pid": 1159,
+          "name": "Adobe Crash Processor",
+          "cpu_percent": 4.540453096841004
+        }
+      ],
+      "new_or_exited_processes": 1,
+      "observer_cpu_percent": 3.686765319794522,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.03776620799999364,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 531.7489970858113,
+      "maximum_process_percent": 151.24631244628915,
+      "top_processes": [
+        {
+          "pid": 3768,
+          "name": "node",
+          "cpu_percent": 151.24631244628915
+        },
+        {
+          "pid": 1525,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 69.05277537895888
+        },
+        {
+          "pid": 1337,
+          "name": "ChatGPT",
+          "cpu_percent": 25.824476298658073
+        },
+        {
+          "pid": 1350,
+          "name": "Codex (Aperitif)",
+          "cpu_percent": 9.23785675004614
+        },
+        {
+          "pid": 3760,
+          "name": "mdworker_shared",
+          "cpu_percent": 7.572104391499244
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.639035122127188,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.050503000000048814,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 715.6450801058602,
+      "maximum_process_percent": 238.17134156144934,
+      "top_processes": [
+        {
+          "pid": 1525,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 238.17134156144934
+        },
+        {
+          "pid": 3768,
+          "name": "node",
+          "cpu_percent": 72.40758925852808
+        },
+        {
+          "pid": 1545,
+          "name": "codex",
+          "cpu_percent": 49.57832692893934
+        },
+        {
+          "pid": 1350,
+          "name": "Codex (Aperitif)",
+          "cpu_percent": 20.90046555640127
+        },
+        {
+          "pid": 1337,
+          "name": "ChatGPT",
+          "cpu_percent": 17.841659926701197
+        }
+      ],
+      "new_or_exited_processes": 8,
+      "observer_cpu_percent": 6.2289128836127805,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.1318676249999271,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 787.901669783133,
+      "maximum_process_percent": 93.62308622739017,
+      "top_processes": [
+        {
+          "pid": 3768,
+          "name": "node",
+          "cpu_percent": 93.62308622739017
+        },
+        {
+          "pid": 1545,
+          "name": "codex",
+          "cpu_percent": 63.82217171001421
+        },
+        {
+          "pid": 1123,
+          "name": "trustd",
+          "cpu_percent": 51.46172807909488
+        },
+        {
+          "pid": 1525,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 46.772078363110616
+        },
+        {
+          "pid": 3823,
+          "name": "zsh",
+          "cpu_percent": 19.825168453008196
+        }
+      ],
+      "new_or_exited_processes": 10,
+      "observer_cpu_percent": 5.961534961170937,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.08181954099995892,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 723.3630872690923,
+      "maximum_process_percent": 100.19210451414617,
+      "top_processes": [
+        {
+          "pid": 3768,
+          "name": "node",
+          "cpu_percent": 100.19210451414617
+        },
+        {
+          "pid": 1123,
+          "name": "trustd",
+          "cpu_percent": 47.79991189190529
+        },
+        {
+          "pid": 1525,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 13.895920112229826
+        },
+        {
+          "pid": 852,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 12.369503469261947
+        },
+        {
+          "pid": 2033,
+          "name": "JapaneseIM-RomajiTyping",
+          "cpu_percent": 9.595147291828761
+        }
+      ],
+      "new_or_exited_processes": 10,
+      "observer_cpu_percent": 4.4360784086728735,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.046445791999985886,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 690.9977262960282,
+      "maximum_process_percent": 168.84447975136462,
+      "top_processes": [
+        {
+          "pid": 3768,
+          "name": "node",
+          "cpu_percent": 168.84447975136462
+        },
+        {
+          "pid": 1525,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 55.58663053748969
+        },
+        {
+          "pid": 638,
+          "name": "tccd",
+          "cpu_percent": 17.152253923260137
+        },
+        {
+          "pid": 1521,
+          "name": "Codex (Aperitif)",
+          "cpu_percent": 13.535608507543168
+        },
+        {
+          "pid": 1545,
+          "name": "codex",
+          "cpu_percent": 12.634423982714928
+        }
+      ],
+      "new_or_exited_processes": 16,
+      "observer_cpu_percent": 5.854986995604168,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.09555279200003497,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 803.1725158863561,
+      "maximum_process_percent": 124.51860518219833,
+      "top_processes": [
+        {
+          "pid": 3768,
+          "name": "node",
+          "cpu_percent": 124.51860518219833
+        },
+        {
+          "pid": 1525,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 110.74715395439554
+        },
+        {
+          "pid": 1545,
+          "name": "codex",
+          "cpu_percent": 49.313273749210474
+        },
+        {
+          "pid": 1350,
+          "name": "Codex (Aperitif)",
+          "cpu_percent": 24.189554979822237
+        },
+        {
+          "pid": 4102,
+          "name": "yt-dlp",
+          "cpu_percent": 17.335341038305927
+        }
+      ],
+      "new_or_exited_processes": 11,
+      "observer_cpu_percent": 5.055854731364757,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.05346454100003939,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    }
+  ]
+}

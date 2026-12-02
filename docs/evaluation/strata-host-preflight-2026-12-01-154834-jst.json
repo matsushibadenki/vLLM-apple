@@ -1,0 +1,329 @@
+{
+  "passed": false,
+  "observations": [
+    {
+      "total_percent": 1130.209526258868,
+      "maximum_process_percent": 206.9570077208599,
+      "top_processes": [
+        {
+          "pid": 28443,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 206.9570077208599
+        },
+        {
+          "pid": 19870,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 86.50930404010317
+        },
+        {
+          "pid": 47278,
+          "name": "rustc",
+          "cpu_percent": 78.77282786760642
+        },
+        {
+          "pid": 46490,
+          "name": "SYNTH05",
+          "cpu_percent": 50.504713273704866
+        },
+        {
+          "pid": 1052,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 38.526736812016146
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 7.022488170127496,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.40454775000034715,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 1125.4255056249515,
+      "maximum_process_percent": 244.90102248052494,
+      "top_processes": [
+        {
+          "pid": 28443,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 244.90102248052494
+        },
+        {
+          "pid": 47278,
+          "name": "rustc",
+          "cpu_percent": 138.4546987564063
+        },
+        {
+          "pid": 19870,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 88.05592670276747
+        },
+        {
+          "pid": 46490,
+          "name": "SYNTH05",
+          "cpu_percent": 51.187997276490094
+        },
+        {
+          "pid": 28381,
+          "name": "com.docker.backend",
+          "cpu_percent": 44.957641677365494
+        }
+      ],
+      "new_or_exited_processes": 1,
+      "observer_cpu_percent": 8.04178284925109,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.15965133300051093,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 901.8828242986398,
+      "maximum_process_percent": 226.93711820045112,
+      "top_processes": [
+        {
+          "pid": 28443,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 226.93711820045112
+        },
+        {
+          "pid": 47278,
+          "name": "rustc",
+          "cpu_percent": 131.96787660743627
+        },
+        {
+          "pid": 19870,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 109.66083035163136
+        },
+        {
+          "pid": 47735,
+          "name": "rustc",
+          "cpu_percent": 58.83087252924969
+        },
+        {
+          "pid": 46490,
+          "name": "SYNTH05",
+          "cpu_percent": 53.463091544682506
+        }
+      ],
+      "new_or_exited_processes": 3,
+      "observer_cpu_percent": 7.704571182681747,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.29958895800155005,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 1036.5956067938898,
+      "maximum_process_percent": 307.0154969702838,
+      "top_processes": [
+        {
+          "pid": 28443,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 307.0154969702838
+        },
+        {
+          "pid": 47278,
+          "name": "rustc",
+          "cpu_percent": 161.06405003498398
+        },
+        {
+          "pid": 47735,
+          "name": "rustc",
+          "cpu_percent": 78.46195861385306
+        },
+        {
+          "pid": 19870,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 57.662565764407994
+        },
+        {
+          "pid": 46490,
+          "name": "SYNTH05",
+          "cpu_percent": 54.73432281127219
+        }
+      ],
+      "new_or_exited_processes": 3,
+      "observer_cpu_percent": 7.580176615910455,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.25863862499682,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 1038.3006892722797,
+      "maximum_process_percent": 321.23824395129026,
+      "top_processes": [
+        {
+          "pid": 28443,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 321.23824395129026
+        },
+        {
+          "pid": 47278,
+          "name": "rustc",
+          "cpu_percent": 151.54563382246442
+        },
+        {
+          "pid": 46490,
+          "name": "SYNTH05",
+          "cpu_percent": 55.01035355101859
+        },
+        {
+          "pid": 47735,
+          "name": "rustc",
+          "cpu_percent": 42.78269933547155
+        },
+        {
+          "pid": 20076,
+          "name": "SkyComputerUseService",
+          "cpu_percent": 17.287921754027675
+        }
+      ],
+      "new_or_exited_processes": 6,
+      "observer_cpu_percent": 7.259705684397267,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.20496000000275671,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 1067.8900997569897,
+      "maximum_process_percent": 318.42114455700283,
+      "top_processes": [
+        {
+          "pid": 28443,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 318.42114455700283
+        },
+        {
+          "pid": 47278,
+          "name": "rustc",
+          "cpu_percent": 156.35139438162128
+        },
+        {
+          "pid": 46490,
+          "name": "SYNTH05",
+          "cpu_percent": 53.64262469131317
+        },
+        {
+          "pid": 47735,
+          "name": "rustc",
+          "cpu_percent": 38.950471778552675
+        },
+        {
+          "pid": 47906,
+          "name": "rustc",
+          "cpu_percent": 18.62632729759935
+        }
+      ],
+      "new_or_exited_processes": 6,
+      "observer_cpu_percent": 7.305621845799069,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.11164729099982651,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 893.2868467536105,
+      "maximum_process_percent": 229.95319418754846,
+      "top_processes": [
+        {
+          "pid": 28443,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 229.95319418754846
+        },
+        {
+          "pid": 47278,
+          "name": "rustc",
+          "cpu_percent": 102.2208630844051
+        },
+        {
+          "pid": 46490,
+          "name": "SYNTH05",
+          "cpu_percent": 49.857354841396564
+        },
+        {
+          "pid": 19870,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 39.165569251464866
+        },
+        {
+          "pid": 48018,
+          "name": "node",
+          "cpu_percent": 28.813005787503954
+        }
+      ],
+      "new_or_exited_processes": 1,
+      "observer_cpu_percent": 7.626087273541106,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.35775462499805144,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 1010.4630151118711,
+      "maximum_process_percent": 259.6483833188762,
+      "top_processes": [
+        {
+          "pid": 28443,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 259.6483833188762
+        },
+        {
+          "pid": 47278,
+          "name": "rustc",
+          "cpu_percent": 132.2164702297645
+        },
+        {
+          "pid": 14752,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 95.13257600211988
+        },
+        {
+          "pid": 46490,
+          "name": "SYNTH05",
+          "cpu_percent": 49.48526410749385
+        },
+        {
+          "pid": 47906,
+          "name": "rustc",
+          "cpu_percent": 40.48718319349063
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 7.84491670824758,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.25327329200081294,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 892.6320546261114,
+      "maximum_process_percent": 217.6091271629187,
+      "top_processes": [
+        {
+          "pid": 28443,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 217.6091271629187
+        },
+        {
+          "pid": 47278,
+          "name": "rustc",
+          "cpu_percent": 112.00197160113078
+        },
+        {
+          "pid": 19870,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 54.3177316825282
+        },
+        {
+          "pid": 46490,
+          "name": "SYNTH05",
+          "cpu_percent": 46.523911276586894
+        },
+        {
+          "pid": 48018,
+          "name": "node",
+          "cpu_percent": 41.08619875780602
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 6.387400498553465,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.4300935829996888,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    }
+  ]
+}

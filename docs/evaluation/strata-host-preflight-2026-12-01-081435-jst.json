@@ -1,0 +1,401 @@
+{
+  "passed": false,
+  "observations": [
+    {
+      "total_percent": 934.2825513777061,
+      "maximum_process_percent": 62.37642537121993,
+      "top_processes": [
+        {
+          "pid": 6490,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 62.37642537121993
+        },
+        {
+          "pid": 13292,
+          "name": "rustc",
+          "cpu_percent": 49.15312763065592
+        },
+        {
+          "pid": 13503,
+          "name": "rustc",
+          "cpu_percent": 47.73494255128305
+        },
+        {
+          "pid": 13517,
+          "name": "rustc",
+          "cpu_percent": 38.72729332226868
+        },
+        {
+          "pid": 13476,
+          "name": "rustc",
+          "cpu_percent": 38.20501188151467
+        }
+      ],
+      "new_or_exited_processes": 8,
+      "observer_cpu_percent": 6.357028958223328,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.07085133300006419,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 861.3383033396224,
+      "maximum_process_percent": 93.80706935016426,
+      "top_processes": [
+        {
+          "pid": 13292,
+          "name": "rustc",
+          "cpu_percent": 93.80706935016426
+        },
+        {
+          "pid": 6490,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 64.09004104058663
+        },
+        {
+          "pid": 13430,
+          "name": "rustc",
+          "cpu_percent": 51.535567899758036
+        },
+        {
+          "pid": 13517,
+          "name": "rustc",
+          "cpu_percent": 44.00825944036532
+        },
+        {
+          "pid": 4120,
+          "name": "python3.10",
+          "cpu_percent": 42.88785267054248
+        }
+      ],
+      "new_or_exited_processes": 6,
+      "observer_cpu_percent": 5.885386812590641,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.0627463330001774,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 802.3734078186753,
+      "maximum_process_percent": 96.19707890190901,
+      "top_processes": [
+        {
+          "pid": 13430,
+          "name": "rustc",
+          "cpu_percent": 96.19707890190901
+        },
+        {
+          "pid": 13476,
+          "name": "rustc",
+          "cpu_percent": 46.10392893770469
+        },
+        {
+          "pid": 13517,
+          "name": "rustc",
+          "cpu_percent": 45.564264396577876
+        },
+        {
+          "pid": 13387,
+          "name": "rustc",
+          "cpu_percent": 45.5226696498973
+        },
+        {
+          "pid": 4121,
+          "name": "python3.10",
+          "cpu_percent": 45.108158640514034
+        }
+      ],
+      "new_or_exited_processes": 8,
+      "observer_cpu_percent": 7.242261997862226,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.09484983299989835,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 849.4553798779776,
+      "maximum_process_percent": 124.17636717393754,
+      "top_processes": [
+        {
+          "pid": 2357,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 124.17636717393754
+        },
+        {
+          "pid": 13445,
+          "name": "rustc",
+          "cpu_percent": 44.31990419177049
+        },
+        {
+          "pid": 4121,
+          "name": "python3.10",
+          "cpu_percent": 43.463248577081394
+        },
+        {
+          "pid": 13525,
+          "name": "rustc",
+          "cpu_percent": 43.322095503811035
+        },
+        {
+          "pid": 13517,
+          "name": "rustc",
+          "cpu_percent": 43.212443645072206
+        }
+      ],
+      "new_or_exited_processes": 7,
+      "observer_cpu_percent": 5.809188394572104,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.062046499999269145,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 814.9514255752939,
+      "maximum_process_percent": 67.12665470066916,
+      "top_processes": [
+        {
+          "pid": 13532,
+          "name": "rustc",
+          "cpu_percent": 67.12665470066916
+        },
+        {
+          "pid": 13531,
+          "name": "rustc",
+          "cpu_percent": 64.94142690823794
+        },
+        {
+          "pid": 4120,
+          "name": "python3.10",
+          "cpu_percent": 49.56279712810405
+        },
+        {
+          "pid": 4121,
+          "name": "python3.10",
+          "cpu_percent": 49.51585592602352
+        },
+        {
+          "pid": 13445,
+          "name": "rustc",
+          "cpu_percent": 49.32209307506835
+        }
+      ],
+      "new_or_exited_processes": 6,
+      "observer_cpu_percent": 6.537882615564283,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.07372929199937062,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 818.3212021507076,
+      "maximum_process_percent": 79.48713607504875,
+      "top_processes": [
+        {
+          "pid": 13531,
+          "name": "rustc",
+          "cpu_percent": 79.48713607504875
+        },
+        {
+          "pid": 13558,
+          "name": "rustc",
+          "cpu_percent": 48.035156269114204
+        },
+        {
+          "pid": 13559,
+          "name": "rustc",
+          "cpu_percent": 47.38521762769095
+        },
+        {
+          "pid": 13387,
+          "name": "rustc",
+          "cpu_percent": 47.26364884599661
+        },
+        {
+          "pid": 4120,
+          "name": "python3.10",
+          "cpu_percent": 45.98918996238413
+        }
+      ],
+      "new_or_exited_processes": 6,
+      "observer_cpu_percent": 7.326129611265502,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.09375,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 822.5264833196738,
+      "maximum_process_percent": 88.9605959139786,
+      "top_processes": [
+        {
+          "pid": 13558,
+          "name": "rustc",
+          "cpu_percent": 88.9605959139786
+        },
+        {
+          "pid": 4120,
+          "name": "python3.10",
+          "cpu_percent": 76.8489754258406
+        },
+        {
+          "pid": 4121,
+          "name": "python3.10",
+          "cpu_percent": 67.21263564568957
+        },
+        {
+          "pid": 13445,
+          "name": "rustc",
+          "cpu_percent": 66.24875511054816
+        },
+        {
+          "pid": 13564,
+          "name": "rustc",
+          "cpu_percent": 64.31697324601991
+        }
+      ],
+      "new_or_exited_processes": 4,
+      "observer_cpu_percent": 5.830857923453412,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.08533991700005572,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 827.8037738576402,
+      "maximum_process_percent": 156.541641681195,
+      "top_processes": [
+        {
+          "pid": 13558,
+          "name": "rustc",
+          "cpu_percent": 156.541641681195
+        },
+        {
+          "pid": 13387,
+          "name": "rustc",
+          "cpu_percent": 71.98250944427599
+        },
+        {
+          "pid": 4120,
+          "name": "python3.10",
+          "cpu_percent": 60.226550758120695
+        },
+        {
+          "pid": 4121,
+          "name": "python3.10",
+          "cpu_percent": 58.72896665296603
+        },
+        {
+          "pid": 13476,
+          "name": "rustc",
+          "cpu_percent": 58.34254710386064
+        }
+      ],
+      "new_or_exited_processes": 3,
+      "observer_cpu_percent": 6.01072543305282,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.0648248749994309,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 793.9903051078295,
+      "maximum_process_percent": 232.17176090903868,
+      "top_processes": [
+        {
+          "pid": 13387,
+          "name": "rustc",
+          "cpu_percent": 232.17176090903868
+        },
+        {
+          "pid": 13590,
+          "name": "rustc",
+          "cpu_percent": 77.80189820594849
+        },
+        {
+          "pid": 13476,
+          "name": "rustc",
+          "cpu_percent": 44.46795344099649
+        },
+        {
+          "pid": 13445,
+          "name": "rustc",
+          "cpu_percent": 43.78623019280197
+        },
+        {
+          "pid": 4121,
+          "name": "python3.10",
+          "cpu_percent": 43.58949227070627
+        }
+      ],
+      "new_or_exited_processes": 6,
+      "observer_cpu_percent": 6.031031678905725,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.06828145899999072,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 797.1283625719961,
+      "maximum_process_percent": 283.0030979121405,
+      "top_processes": [
+        {
+          "pid": 13387,
+          "name": "rustc",
+          "cpu_percent": 283.0030979121405
+        },
+        {
+          "pid": 4121,
+          "name": "python3.10",
+          "cpu_percent": 71.49607931305744
+        },
+        {
+          "pid": 13445,
+          "name": "rustc",
+          "cpu_percent": 70.70601530385902
+        },
+        {
+          "pid": 13476,
+          "name": "rustc",
+          "cpu_percent": 70.41521991457884
+        },
+        {
+          "pid": 13559,
+          "name": "rustc",
+          "cpu_percent": 65.57253975634411
+        }
+      ],
+      "new_or_exited_processes": 3,
+      "observer_cpu_percent": 6.004759622902217,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.07457845899989479,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 817.3036205739271,
+      "maximum_process_percent": 81.19734757097835,
+      "top_processes": [
+        {
+          "pid": 4121,
+          "name": "python3.10",
+          "cpu_percent": 81.19734757097835
+        },
+        {
+          "pid": 4120,
+          "name": "python3.10",
+          "cpu_percent": 76.99935108474487
+        },
+        {
+          "pid": 13476,
+          "name": "rustc",
+          "cpu_percent": 75.80490678123225
+        },
+        {
+          "pid": 13445,
+          "name": "rustc",
+          "cpu_percent": 75.76252048193115
+        },
+        {
+          "pid": 13559,
+          "name": "rustc",
+          "cpu_percent": 74.09176810256685
+        }
+      ],
+      "new_or_exited_processes": 12,
+      "observer_cpu_percent": 6.745295192166612,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.08878212499985239,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    }
+  ]
+}

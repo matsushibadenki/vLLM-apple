@@ -1,0 +1,113 @@
+{
+  "passed": true,
+  "observations": [
+    {
+      "total_percent": 184.3794858036889,
+      "maximum_process_percent": 61.64288338627987,
+      "top_processes": [
+        {
+          "pid": 21164,
+          "name": "OngakuDesktop",
+          "cpu_percent": 61.64288338627987
+        },
+        {
+          "pid": 19870,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 58.12219668370751
+        },
+        {
+          "pid": 19881,
+          "name": "codex",
+          "cpu_percent": 3.4124453256921656
+        },
+        {
+          "pid": 630,
+          "name": "WindowManager",
+          "cpu_percent": 1.9633947835097387
+        },
+        {
+          "pid": 750,
+          "name": "JapaneseIM-RomajiTyping",
+          "cpu_percent": 1.7327516852385298
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 3.05835446618426,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.0318122080007015,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 146.32739433443135,
+      "maximum_process_percent": 67.526609311993,
+      "top_processes": [
+        {
+          "pid": 21164,
+          "name": "OngakuDesktop",
+          "cpu_percent": 67.526609311993
+        },
+        {
+          "pid": 19870,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 9.153466545098274
+        },
+        {
+          "pid": 19595,
+          "name": "ChatGPT",
+          "cpu_percent": 4.781707911288594
+        },
+        {
+          "pid": 424,
+          "name": "loginwindow",
+          "cpu_percent": 2.511841709124659
+        },
+        {
+          "pid": 19612,
+          "name": "Codex (Aperitif)",
+          "cpu_percent": 2.063043380600081
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 2.5968391255546712,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.026592000000164262,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 153.87732269877824,
+      "maximum_process_percent": 58.73251051722104,
+      "top_processes": [
+        {
+          "pid": 21164,
+          "name": "OngakuDesktop",
+          "cpu_percent": 58.73251051722104
+        },
+        {
+          "pid": 630,
+          "name": "WindowManager",
+          "cpu_percent": 8.099068819170432
+        },
+        {
+          "pid": 17564,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 5.739063339314337
+        },
+        {
+          "pid": 750,
+          "name": "JapaneseIM-RomajiTyping",
+          "cpu_percent": 5.279872131515924
+        },
+        {
+          "pid": 19595,
+          "name": "ChatGPT",
+          "cpu_percent": 4.938104898641986
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.697623519008252,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.049123500000860076,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    }
+  ]
+}

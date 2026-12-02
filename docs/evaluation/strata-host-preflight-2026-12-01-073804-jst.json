@@ -1,0 +1,437 @@
+{
+  "passed": false,
+  "observations": [
+    {
+      "total_percent": 709.2476500855983,
+      "maximum_process_percent": 74.3782744045078,
+      "top_processes": [
+        {
+          "pid": 1111,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 74.3782744045078
+        },
+        {
+          "pid": 4407,
+          "name": "python3.10",
+          "cpu_percent": 71.57015724847686
+        },
+        {
+          "pid": 4120,
+          "name": "python3.10",
+          "cpu_percent": 69.33478775649864
+        },
+        {
+          "pid": 4408,
+          "name": "python3.10",
+          "cpu_percent": 68.93233293054956
+        },
+        {
+          "pid": 4121,
+          "name": "python3.10",
+          "cpu_percent": 68.07264770645496
+        }
+      ],
+      "new_or_exited_processes": 4,
+      "observer_cpu_percent": 5.949572266366432,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.08484995800017714,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 773.477293406303,
+      "maximum_process_percent": 85.65070436786363,
+      "top_processes": [
+        {
+          "pid": 4820,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 85.65070436786363
+        },
+        {
+          "pid": 4121,
+          "name": "python3.10",
+          "cpu_percent": 80.7613354019468
+        },
+        {
+          "pid": 4120,
+          "name": "python3.10",
+          "cpu_percent": 80.22501343302979
+        },
+        {
+          "pid": 4408,
+          "name": "python3.10",
+          "cpu_percent": 80.16899930430255
+        },
+        {
+          "pid": 4407,
+          "name": "python3.10",
+          "cpu_percent": 78.31508656587586
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 4.956038548104269,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.05171083400000498,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 474.3544043435072,
+      "maximum_process_percent": 99.93453899732343,
+      "top_processes": [
+        {
+          "pid": 4120,
+          "name": "python3.10",
+          "cpu_percent": 99.93453899732343
+        },
+        {
+          "pid": 4121,
+          "name": "python3.10",
+          "cpu_percent": 99.85618931114296
+        },
+        {
+          "pid": 4407,
+          "name": "python3.10",
+          "cpu_percent": 99.32989120210685
+        },
+        {
+          "pid": 4408,
+          "name": "python3.10",
+          "cpu_percent": 99.08983903276088
+        },
+        {
+          "pid": 4820,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 17.30497994738393
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 4.657282884746969,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04813129200010735,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 428.50218888848264,
+      "maximum_process_percent": 99.96530794972148,
+      "top_processes": [
+        {
+          "pid": 4408,
+          "name": "python3.10",
+          "cpu_percent": 99.96530794972148
+        },
+        {
+          "pid": 4121,
+          "name": "python3.10",
+          "cpu_percent": 99.48225391675707
+        },
+        {
+          "pid": 4407,
+          "name": "python3.10",
+          "cpu_percent": 99.4399562851699
+        },
+        {
+          "pid": 4120,
+          "name": "python3.10",
+          "cpu_percent": 99.40218272459336
+        },
+        {
+          "pid": 2106,
+          "name": "Codex (Aperitif)",
+          "cpu_percent": 2.6177345037023634
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.502268508165052,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04694508300008238,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 517.5455106190852,
+      "maximum_process_percent": 98.77342674869394,
+      "top_processes": [
+        {
+          "pid": 4407,
+          "name": "python3.10",
+          "cpu_percent": 98.77342674869394
+        },
+        {
+          "pid": 4120,
+          "name": "python3.10",
+          "cpu_percent": 98.01688481004179
+        },
+        {
+          "pid": 4408,
+          "name": "python3.10",
+          "cpu_percent": 97.58947746105356
+        },
+        {
+          "pid": 4121,
+          "name": "python3.10",
+          "cpu_percent": 97.52364567209624
+        },
+        {
+          "pid": 947,
+          "name": "Creative Cloud UI Helper (Renderer)",
+          "cpu_percent": 61.36513982081232
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.681558381021259,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.048587416000373196,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 502.2830416363485,
+      "maximum_process_percent": 99.60509481810723,
+      "top_processes": [
+        {
+          "pid": 4120,
+          "name": "python3.10",
+          "cpu_percent": 99.60509481810723
+        },
+        {
+          "pid": 4408,
+          "name": "python3.10",
+          "cpu_percent": 98.91494386637797
+        },
+        {
+          "pid": 4121,
+          "name": "python3.10",
+          "cpu_percent": 98.65356982404761
+        },
+        {
+          "pid": 4407,
+          "name": "python3.10",
+          "cpu_percent": 98.06635936046746
+        },
+        {
+          "pid": 947,
+          "name": "Creative Cloud UI Helper (Renderer)",
+          "cpu_percent": 55.307141133091136
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.570539444447812,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04763304199968843,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 491.33525627787185,
+      "maximum_process_percent": 99.22894227058335,
+      "top_processes": [
+        {
+          "pid": 4407,
+          "name": "python3.10",
+          "cpu_percent": 99.22894227058335
+        },
+        {
+          "pid": 4408,
+          "name": "python3.10",
+          "cpu_percent": 98.44610824051503
+        },
+        {
+          "pid": 4120,
+          "name": "python3.10",
+          "cpu_percent": 98.25126782185806
+        },
+        {
+          "pid": 4121,
+          "name": "python3.10",
+          "cpu_percent": 98.06441624886858
+        },
+        {
+          "pid": 947,
+          "name": "Creative Cloud UI Helper (Renderer)",
+          "cpu_percent": 47.627701063635975
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.662807246566392,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04865879099997983,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 461.7398913003001,
+      "maximum_process_percent": 99.16183784882183,
+      "top_processes": [
+        {
+          "pid": 4120,
+          "name": "python3.10",
+          "cpu_percent": 99.16183784882183
+        },
+        {
+          "pid": 4121,
+          "name": "python3.10",
+          "cpu_percent": 98.45360463803055
+        },
+        {
+          "pid": 4408,
+          "name": "python3.10",
+          "cpu_percent": 98.15185181161822
+        },
+        {
+          "pid": 4407,
+          "name": "python3.10",
+          "cpu_percent": 97.62041490183796
+        },
+        {
+          "pid": 1052,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 18.990125979944953
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.663544721718695,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.048747791000096186,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 447.07205387856885,
+      "maximum_process_percent": 100.43822481723436,
+      "top_processes": [
+        {
+          "pid": 4407,
+          "name": "python3.10",
+          "cpu_percent": 100.43822481723436
+        },
+        {
+          "pid": 4408,
+          "name": "python3.10",
+          "cpu_percent": 100.4296891222263
+        },
+        {
+          "pid": 4120,
+          "name": "python3.10",
+          "cpu_percent": 99.78220255610317
+        },
+        {
+          "pid": 4121,
+          "name": "python3.10",
+          "cpu_percent": 99.7486608813392
+        },
+        {
+          "pid": 2106,
+          "name": "Codex (Aperitif)",
+          "cpu_percent": 7.449666075822751
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 5.267622342226176,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.05910370800029341,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 525.3176749710498,
+      "maximum_process_percent": 94.53638759156412,
+      "top_processes": [
+        {
+          "pid": 4408,
+          "name": "python3.10",
+          "cpu_percent": 94.53638759156412
+        },
+        {
+          "pid": 4121,
+          "name": "python3.10",
+          "cpu_percent": 94.20614781409948
+        },
+        {
+          "pid": 4120,
+          "name": "python3.10",
+          "cpu_percent": 93.98245491029056
+        },
+        {
+          "pid": 4407,
+          "name": "python3.10",
+          "cpu_percent": 93.93035245088186
+        },
+        {
+          "pid": 1111,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 73.93527312134316
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 5.34311717163193,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.05718691600031889,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 575.3964259469932,
+      "maximum_process_percent": 94.74163477520241,
+      "top_processes": [
+        {
+          "pid": 4121,
+          "name": "python3.10",
+          "cpu_percent": 94.74163477520241
+        },
+        {
+          "pid": 4408,
+          "name": "python3.10",
+          "cpu_percent": 94.61176799053148
+        },
+        {
+          "pid": 4407,
+          "name": "python3.10",
+          "cpu_percent": 94.4234877153092
+        },
+        {
+          "pid": 4120,
+          "name": "python3.10",
+          "cpu_percent": 94.11770432102853
+        },
+        {
+          "pid": 1111,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 65.14898376025123
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 5.14454813296586,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.054355583999949886,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 588.2056544556217,
+      "maximum_process_percent": 89.25220470823065,
+      "top_processes": [
+        {
+          "pid": 4120,
+          "name": "python3.10",
+          "cpu_percent": 89.25220470823065
+        },
+        {
+          "pid": 4407,
+          "name": "python3.10",
+          "cpu_percent": 89.05341900994694
+        },
+        {
+          "pid": 4408,
+          "name": "python3.10",
+          "cpu_percent": 89.0001865861458
+        },
+        {
+          "pid": 4121,
+          "name": "python3.10",
+          "cpu_percent": 88.6945752240086
+        },
+        {
+          "pid": 1111,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 79.36398732020481
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 5.376163600099377,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.05857466699990255,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    }
+  ]
+}

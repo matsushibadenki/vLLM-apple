@@ -1,0 +1,437 @@
+{
+  "passed": false,
+  "observations": [
+    {
+      "total_percent": 990.6632387410884,
+      "maximum_process_percent": 277.734979391143,
+      "top_processes": [
+        {
+          "pid": 69693,
+          "name": "python3.10",
+          "cpu_percent": 277.734979391143
+        },
+        {
+          "pid": 71564,
+          "name": "python3.10",
+          "cpu_percent": 185.72249300475514
+        },
+        {
+          "pid": 687,
+          "name": "Siri AI",
+          "cpu_percent": 150.8419637572826
+        },
+        {
+          "pid": 77519,
+          "name": "rustc",
+          "cpu_percent": 93.29923489052626
+        },
+        {
+          "pid": 77934,
+          "name": "clamscan",
+          "cpu_percent": 45.58743017933975
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 5.803514165395454,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.07100029199955316,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 1001.6105015297317,
+      "maximum_process_percent": 262.7542189911563,
+      "top_processes": [
+        {
+          "pid": 69693,
+          "name": "python3.10",
+          "cpu_percent": 262.7542189911563
+        },
+        {
+          "pid": 71564,
+          "name": "python3.10",
+          "cpu_percent": 175.1186450310606
+        },
+        {
+          "pid": 1525,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 104.47100940158981
+        },
+        {
+          "pid": 77519,
+          "name": "rustc",
+          "cpu_percent": 87.00251410800414
+        },
+        {
+          "pid": 687,
+          "name": "Siri AI",
+          "cpu_percent": 84.77931392963552
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 5.120246388680542,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.06038637500023469,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 1000.4425997625051,
+      "maximum_process_percent": 245.61410697984718,
+      "top_processes": [
+        {
+          "pid": 1525,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 245.61410697984718
+        },
+        {
+          "pid": 69693,
+          "name": "python3.10",
+          "cpu_percent": 206.3233355099662
+        },
+        {
+          "pid": 71564,
+          "name": "python3.10",
+          "cpu_percent": 136.23086342296946
+        },
+        {
+          "pid": 687,
+          "name": "Siri AI",
+          "cpu_percent": 87.59441614621542
+        },
+        {
+          "pid": 5264,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 81.04254582147357
+        }
+      ],
+      "new_or_exited_processes": 1,
+      "observer_cpu_percent": 5.233506284327402,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.059589499999674445,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 987.8471877112996,
+      "maximum_process_percent": 240.98911717021969,
+      "top_processes": [
+        {
+          "pid": 69693,
+          "name": "python3.10",
+          "cpu_percent": 240.98911717021969
+        },
+        {
+          "pid": 71564,
+          "name": "python3.10",
+          "cpu_percent": 164.7657265671058
+        },
+        {
+          "pid": 687,
+          "name": "Siri AI",
+          "cpu_percent": 102.15024828320338
+        },
+        {
+          "pid": 5264,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 85.05955797116295
+        },
+        {
+          "pid": 77519,
+          "name": "rustc",
+          "cpu_percent": 80.66087201374056
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 5.440732279150051,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.06647216600049433,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 996.6094573908424,
+      "maximum_process_percent": 267.0437087457307,
+      "top_processes": [
+        {
+          "pid": 69693,
+          "name": "python3.10",
+          "cpu_percent": 267.0437087457307
+        },
+        {
+          "pid": 71564,
+          "name": "python3.10",
+          "cpu_percent": 166.6626225042403
+        },
+        {
+          "pid": 687,
+          "name": "Siri AI",
+          "cpu_percent": 107.23263165497075
+        },
+        {
+          "pid": 5264,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 87.99677306981975
+        },
+        {
+          "pid": 77519,
+          "name": "rustc",
+          "cpu_percent": 87.78737900202702
+        }
+      ],
+      "new_or_exited_processes": 4,
+      "observer_cpu_percent": 5.504178559659032,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.06901270799971826,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 998.0336968917791,
+      "maximum_process_percent": 263.82834043639934,
+      "top_processes": [
+        {
+          "pid": 69693,
+          "name": "python3.10",
+          "cpu_percent": 263.82834043639934
+        },
+        {
+          "pid": 71564,
+          "name": "python3.10",
+          "cpu_percent": 182.3282978362954
+        },
+        {
+          "pid": 5264,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 155.19107964356505
+        },
+        {
+          "pid": 77519,
+          "name": "rustc",
+          "cpu_percent": 87.11606322676668
+        },
+        {
+          "pid": 687,
+          "name": "Siri AI",
+          "cpu_percent": 68.9121786154613
+        }
+      ],
+      "new_or_exited_processes": 6,
+      "observer_cpu_percent": 5.898050625327859,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.06957125000008091,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 982.2199492067908,
+      "maximum_process_percent": 211.66730132209642,
+      "top_processes": [
+        {
+          "pid": 69693,
+          "name": "python3.10",
+          "cpu_percent": 211.66730132209642
+        },
+        {
+          "pid": 71564,
+          "name": "python3.10",
+          "cpu_percent": 142.92773811605508
+        },
+        {
+          "pid": 687,
+          "name": "Siri AI",
+          "cpu_percent": 88.83075381207627
+        },
+        {
+          "pid": 77519,
+          "name": "rustc",
+          "cpu_percent": 69.06696396981357
+        },
+        {
+          "pid": 1294,
+          "name": "Brave Browser",
+          "cpu_percent": 40.711646936908316
+        }
+      ],
+      "new_or_exited_processes": 9,
+      "observer_cpu_percent": 5.836059583055602,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.08269354200001544,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 1013.4026098993705,
+      "maximum_process_percent": 271.64499610417806,
+      "top_processes": [
+        {
+          "pid": 69693,
+          "name": "python3.10",
+          "cpu_percent": 271.64499610417806
+        },
+        {
+          "pid": 71564,
+          "name": "python3.10",
+          "cpu_percent": 180.97583712073242
+        },
+        {
+          "pid": 687,
+          "name": "Siri AI",
+          "cpu_percent": 127.86767184814819
+        },
+        {
+          "pid": 77519,
+          "name": "rustc",
+          "cpu_percent": 91.02094462124364
+        },
+        {
+          "pid": 1294,
+          "name": "Brave Browser",
+          "cpu_percent": 29.723043973281097
+        }
+      ],
+      "new_or_exited_processes": 5,
+      "observer_cpu_percent": 5.557863495576026,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.06074791699938942,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 978.9214812557357,
+      "maximum_process_percent": 241.63095566496335,
+      "top_processes": [
+        {
+          "pid": 69693,
+          "name": "python3.10",
+          "cpu_percent": 241.63095566496335
+        },
+        {
+          "pid": 71564,
+          "name": "python3.10",
+          "cpu_percent": 159.9272756646063
+        },
+        {
+          "pid": 687,
+          "name": "Siri AI",
+          "cpu_percent": 106.41038743633936
+        },
+        {
+          "pid": 77519,
+          "name": "rustc",
+          "cpu_percent": 81.276707696613
+        },
+        {
+          "pid": 1294,
+          "name": "Brave Browser",
+          "cpu_percent": 35.68448216614803
+        }
+      ],
+      "new_or_exited_processes": 4,
+      "observer_cpu_percent": 5.430459420606163,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.07725020799989579,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 999.9837726057418,
+      "maximum_process_percent": 268.7096157657615,
+      "top_processes": [
+        {
+          "pid": 69693,
+          "name": "python3.10",
+          "cpu_percent": 268.7096157657615
+        },
+        {
+          "pid": 71564,
+          "name": "python3.10",
+          "cpu_percent": 199.37505548466234
+        },
+        {
+          "pid": 687,
+          "name": "Siri AI",
+          "cpu_percent": 137.16714982746987
+        },
+        {
+          "pid": 77519,
+          "name": "rustc",
+          "cpu_percent": 90.03434102311691
+        },
+        {
+          "pid": 77934,
+          "name": "clamscan",
+          "cpu_percent": 41.70918882076454
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 5.028405324558523,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.05759916700026224,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 967.318941725466,
+      "maximum_process_percent": 233.22916034608764,
+      "top_processes": [
+        {
+          "pid": 69693,
+          "name": "python3.10",
+          "cpu_percent": 233.22916034608764
+        },
+        {
+          "pid": 71564,
+          "name": "python3.10",
+          "cpu_percent": 143.5538514672745
+        },
+        {
+          "pid": 687,
+          "name": "Siri AI",
+          "cpu_percent": 111.64459687808247
+        },
+        {
+          "pid": 1589,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 81.69737013687396
+        },
+        {
+          "pid": 77519,
+          "name": "rustc",
+          "cpu_percent": 77.41239440788695
+        }
+      ],
+      "new_or_exited_processes": 5,
+      "observer_cpu_percent": 4.71343152872926,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.05924933299957047,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 974.2670766151966,
+      "maximum_process_percent": 279.61722290297956,
+      "top_processes": [
+        {
+          "pid": 69693,
+          "name": "python3.10",
+          "cpu_percent": 279.61722290297956
+        },
+        {
+          "pid": 71564,
+          "name": "python3.10",
+          "cpu_percent": 204.64492532519
+        },
+        {
+          "pid": 687,
+          "name": "Siri AI",
+          "cpu_percent": 151.06072757913248
+        },
+        {
+          "pid": 77519,
+          "name": "rustc",
+          "cpu_percent": 93.23362498135332
+        },
+        {
+          "pid": 77934,
+          "name": "clamscan",
+          "cpu_percent": 50.63107325434229
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.240960086495776,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.05568937499992899,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    }
+  ]
+}

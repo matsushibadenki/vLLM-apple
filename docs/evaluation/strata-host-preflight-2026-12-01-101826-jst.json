@@ -1,0 +1,437 @@
+{
+  "passed": false,
+  "observations": [
+    {
+      "total_percent": 424.7175574430397,
+      "maximum_process_percent": 99.89665502641753,
+      "top_processes": [
+        {
+          "pid": 17411,
+          "name": "OngakuDesktop",
+          "cpu_percent": 99.89665502641753
+        },
+        {
+          "pid": 22451,
+          "name": "OngakuDesktop",
+          "cpu_percent": 99.33146691970339
+        },
+        {
+          "pid": 37975,
+          "name": "SDS",
+          "cpu_percent": 26.129052677766904
+        },
+        {
+          "pid": 1028,
+          "name": "Brave Browser Helper (Aperitif)",
+          "cpu_percent": 22.66707961839477
+        },
+        {
+          "pid": 37157,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 18.10979747596416
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 3.890952714897491,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.040951458000563434,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 575.5073053003332,
+      "maximum_process_percent": 156.76013549015542,
+      "top_processes": [
+        {
+          "pid": 28443,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 156.76013549015542
+        },
+        {
+          "pid": 17411,
+          "name": "OngakuDesktop",
+          "cpu_percent": 98.28060789655899
+        },
+        {
+          "pid": 22451,
+          "name": "OngakuDesktop",
+          "cpu_percent": 73.47189209026031
+        },
+        {
+          "pid": 25508,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 58.22361104259845
+        },
+        {
+          "pid": 28381,
+          "name": "com.docker.backend",
+          "cpu_percent": 37.398041194091704
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 4.498305548293928,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.06408012499923643,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 471.70534906238095,
+      "maximum_process_percent": 93.66448940783252,
+      "top_processes": [
+        {
+          "pid": 22451,
+          "name": "OngakuDesktop",
+          "cpu_percent": 93.66448940783252
+        },
+        {
+          "pid": 17411,
+          "name": "OngakuDesktop",
+          "cpu_percent": 62.11737563093358
+        },
+        {
+          "pid": 18980,
+          "name": "Xcode",
+          "cpu_percent": 57.556311647741964
+        },
+        {
+          "pid": 37975,
+          "name": "SDS",
+          "cpu_percent": 17.90266455999484
+        },
+        {
+          "pid": 37157,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 16.75890104160788
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 3.774278635970911,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.03902583300077822,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 452.3218636368878,
+      "maximum_process_percent": 99.78307919432312,
+      "top_processes": [
+        {
+          "pid": 17411,
+          "name": "OngakuDesktop",
+          "cpu_percent": 99.78307919432312
+        },
+        {
+          "pid": 22451,
+          "name": "OngakuDesktop",
+          "cpu_percent": 99.77800861863243
+        },
+        {
+          "pid": 973,
+          "name": "mdbulkimport",
+          "cpu_percent": 26.32584398976484
+        },
+        {
+          "pid": 28475,
+          "name": "Docker Desktop Helper (Renderer)",
+          "cpu_percent": 24.966905323272602
+        },
+        {
+          "pid": 37975,
+          "name": "SDS",
+          "cpu_percent": 23.848623980586108
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 4.462646739611601,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.049251874999754364,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 528.3598523541269,
+      "maximum_process_percent": 99.9504673016876,
+      "top_processes": [
+        {
+          "pid": 22451,
+          "name": "OngakuDesktop",
+          "cpu_percent": 99.9504673016876
+        },
+        {
+          "pid": 17411,
+          "name": "OngakuDesktop",
+          "cpu_percent": 99.85868364733581
+        },
+        {
+          "pid": 973,
+          "name": "mdbulkimport",
+          "cpu_percent": 51.264842301669084
+        },
+        {
+          "pid": 35090,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 45.798038773321686
+        },
+        {
+          "pid": 37975,
+          "name": "SDS",
+          "cpu_percent": 26.040423648022106
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.965965940702409,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.054465084000185016,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 305.09591394031764,
+      "maximum_process_percent": 66.86019810759977,
+      "top_processes": [
+        {
+          "pid": 22451,
+          "name": "OngakuDesktop",
+          "cpu_percent": 66.86019810759977
+        },
+        {
+          "pid": 17411,
+          "name": "OngakuDesktop",
+          "cpu_percent": 51.55421258953419
+        },
+        {
+          "pid": 1028,
+          "name": "Brave Browser Helper (Aperitif)",
+          "cpu_percent": 21.75047904888038
+        },
+        {
+          "pid": 37975,
+          "name": "SDS",
+          "cpu_percent": 20.582273574307635
+        },
+        {
+          "pid": 37157,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 12.326827123749517
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.208452357430744,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.05877154200061341,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 428.7525426275313,
+      "maximum_process_percent": 99.51164037319398,
+      "top_processes": [
+        {
+          "pid": 17411,
+          "name": "OngakuDesktop",
+          "cpu_percent": 99.51164037319398
+        },
+        {
+          "pid": 22451,
+          "name": "OngakuDesktop",
+          "cpu_percent": 99.39397695542863
+        },
+        {
+          "pid": 25508,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 89.9459752548836
+        },
+        {
+          "pid": 1028,
+          "name": "Brave Browser Helper (Aperitif)",
+          "cpu_percent": 13.729350041278897
+        },
+        {
+          "pid": 37975,
+          "name": "SDS",
+          "cpu_percent": 13.397677745488195
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.189387970965044,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04424716700123099,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 599.7601886232779,
+      "maximum_process_percent": 96.74460588943585,
+      "top_processes": [
+        {
+          "pid": 17411,
+          "name": "OngakuDesktop",
+          "cpu_percent": 96.74460588943585
+        },
+        {
+          "pid": 22451,
+          "name": "OngakuDesktop",
+          "cpu_percent": 96.29979481157481
+        },
+        {
+          "pid": 19870,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 60.546894155296904
+        },
+        {
+          "pid": 25508,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 35.46604212504767
+        },
+        {
+          "pid": 37157,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 28.35350254851638
+        }
+      ],
+      "new_or_exited_processes": 1,
+      "observer_cpu_percent": 6.083985151531959,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.07328154199967685,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 733.5646611681865,
+      "maximum_process_percent": 181.3683493114974,
+      "top_processes": [
+        {
+          "pid": 19870,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 181.3683493114974
+        },
+        {
+          "pid": 25508,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 103.42972130312607
+        },
+        {
+          "pid": 22451,
+          "name": "OngakuDesktop",
+          "cpu_percent": 98.20361497169964
+        },
+        {
+          "pid": 17411,
+          "name": "OngakuDesktop",
+          "cpu_percent": 97.70478510410376
+        },
+        {
+          "pid": 1028,
+          "name": "Brave Browser Helper (Aperitif)",
+          "cpu_percent": 23.611657872292938
+        }
+      ],
+      "new_or_exited_processes": 11,
+      "observer_cpu_percent": 7.150564192789875,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.08134029199936776,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 455.3023226822139,
+      "maximum_process_percent": 69.13583379471193,
+      "top_processes": [
+        {
+          "pid": 22451,
+          "name": "OngakuDesktop",
+          "cpu_percent": 69.13583379471193
+        },
+        {
+          "pid": 17411,
+          "name": "OngakuDesktop",
+          "cpu_percent": 61.465815102187534
+        },
+        {
+          "pid": 25508,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 46.29689284359458
+        },
+        {
+          "pid": 19870,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 23.3339525669618
+        },
+        {
+          "pid": 37975,
+          "name": "SDS",
+          "cpu_percent": 22.510202278243703
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 3.1590195813181614,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.03280158300003677,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 661.4981399284535,
+      "maximum_process_percent": 97.36320234229348,
+      "top_processes": [
+        {
+          "pid": 22451,
+          "name": "OngakuDesktop",
+          "cpu_percent": 97.36320234229348
+        },
+        {
+          "pid": 17411,
+          "name": "OngakuDesktop",
+          "cpu_percent": 95.07319975380621
+        },
+        {
+          "pid": 25508,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 79.95213797915957
+        },
+        {
+          "pid": 28443,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 44.3566871093464
+        },
+        {
+          "pid": 37975,
+          "name": "SDS",
+          "cpu_percent": 39.175323156499125
+        }
+      ],
+      "new_or_exited_processes": 4,
+      "observer_cpu_percent": 5.586231943797497,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.27892337499906716,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 933.8030908277177,
+      "maximum_process_percent": 127.7595843664842,
+      "top_processes": [
+        {
+          "pid": 28443,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 127.7595843664842
+        },
+        {
+          "pid": 17411,
+          "name": "OngakuDesktop",
+          "cpu_percent": 96.56763814989131
+        },
+        {
+          "pid": 22451,
+          "name": "OngakuDesktop",
+          "cpu_percent": 94.036089822333
+        },
+        {
+          "pid": 25508,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 58.53400318347444
+        },
+        {
+          "pid": 645,
+          "name": "MenuBarAgent",
+          "cpu_percent": 40.990233512366885
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 7.348218747259329,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.22443699999894307,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    }
+  ]
+}

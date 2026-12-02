@@ -1,0 +1,365 @@
+{
+  "passed": false,
+  "observations": [
+    {
+      "total_percent": 1562.9347492388597,
+      "maximum_process_percent": 180.36602610230176,
+      "top_processes": [
+        {
+          "pid": 95747,
+          "name": "tsc",
+          "cpu_percent": 180.36602610230176
+        },
+        {
+          "pid": 93167,
+          "name": "python3.10",
+          "cpu_percent": 108.57205336365244
+        },
+        {
+          "pid": 46490,
+          "name": "SYNTH05",
+          "cpu_percent": 74.76968170346038
+        },
+        {
+          "pid": 28443,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 61.50575465147019
+        },
+        {
+          "pid": 95636,
+          "name": "rustc",
+          "cpu_percent": 61.147590890993
+        }
+      ],
+      "new_or_exited_processes": 10,
+      "observer_cpu_percent": 5.3699312114267075,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.07354695899994113,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 982.2133928941195,
+      "maximum_process_percent": 131.50407947965545,
+      "top_processes": [
+        {
+          "pid": 95747,
+          "name": "tsc",
+          "cpu_percent": 131.50407947965545
+        },
+        {
+          "pid": 28443,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 112.27955714123446
+        },
+        {
+          "pid": 93167,
+          "name": "python3.10",
+          "cpu_percent": 111.75746948488793
+        },
+        {
+          "pid": 94401,
+          "name": "rustc",
+          "cpu_percent": 76.06586819370885
+        },
+        {
+          "pid": 95636,
+          "name": "rustc",
+          "cpu_percent": 68.22261683238432
+        }
+      ],
+      "new_or_exited_processes": 9,
+      "observer_cpu_percent": 5.441471194017688,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.06501174999721115,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 950.2134029426938,
+      "maximum_process_percent": 134.92604392964952,
+      "top_processes": [
+        {
+          "pid": 93167,
+          "name": "python3.10",
+          "cpu_percent": 134.92604392964952
+        },
+        {
+          "pid": 28443,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 112.96343922194754
+        },
+        {
+          "pid": 28381,
+          "name": "com.docker.backend",
+          "cpu_percent": 76.89514448935945
+        },
+        {
+          "pid": 94401,
+          "name": "rustc",
+          "cpu_percent": 73.84343001409702
+        },
+        {
+          "pid": 46490,
+          "name": "SYNTH05",
+          "cpu_percent": 57.24147635729919
+        }
+      ],
+      "new_or_exited_processes": 3,
+      "observer_cpu_percent": 5.187989531802044,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.09088524999970105,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 1017.2965723635184,
+      "maximum_process_percent": 165.71590698878654,
+      "top_processes": [
+        {
+          "pid": 93167,
+          "name": "python3.10",
+          "cpu_percent": 165.71590698878654
+        },
+        {
+          "pid": 46490,
+          "name": "SYNTH05",
+          "cpu_percent": 58.16615799371232
+        },
+        {
+          "pid": 95740,
+          "name": "rustc",
+          "cpu_percent": 51.24605121374494
+        },
+        {
+          "pid": 19870,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 51.16229697208939
+        },
+        {
+          "pid": 94401,
+          "name": "rustc",
+          "cpu_percent": 48.960066804091426
+        }
+      ],
+      "new_or_exited_processes": 6,
+      "observer_cpu_percent": 5.514015711987937,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.06141029200080084,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 926.4198550563184,
+      "maximum_process_percent": 66.09471561539068,
+      "top_processes": [
+        {
+          "pid": 83911,
+          "name": "python3.10",
+          "cpu_percent": 66.09471561539068
+        },
+        {
+          "pid": 94783,
+          "name": "rustc",
+          "cpu_percent": 64.9342627896315
+        },
+        {
+          "pid": 93924,
+          "name": "Python",
+          "cpu_percent": 64.13168416542229
+        },
+        {
+          "pid": 95740,
+          "name": "rustc",
+          "cpu_percent": 59.417936897163344
+        },
+        {
+          "pid": 46490,
+          "name": "SYNTH05",
+          "cpu_percent": 57.49538749108295
+        }
+      ],
+      "new_or_exited_processes": 14,
+      "observer_cpu_percent": 6.354280162879861,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.11272962499788264,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 825.62760430544,
+      "maximum_process_percent": 206.54455882097358,
+      "top_processes": [
+        {
+          "pid": 19870,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 206.54455882097358
+        },
+        {
+          "pid": 95832,
+          "name": "ld",
+          "cpu_percent": 140.03725826093168
+        },
+        {
+          "pid": 46490,
+          "name": "SYNTH05",
+          "cpu_percent": 52.90527547861903
+        },
+        {
+          "pid": 19595,
+          "name": "ChatGPT",
+          "cpu_percent": 40.47731942249468
+        },
+        {
+          "pid": 28443,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 31.509182763708008
+        }
+      ],
+      "new_or_exited_processes": 8,
+      "observer_cpu_percent": 3.926702067921832,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.9950994160026312,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 1357.3875009293417,
+      "maximum_process_percent": 139.25184212591384,
+      "top_processes": [
+        {
+          "pid": 95832,
+          "name": "ld",
+          "cpu_percent": 139.25184212591384
+        },
+        {
+          "pid": 83911,
+          "name": "python3.10",
+          "cpu_percent": 54.50973870830979
+        },
+        {
+          "pid": 94783,
+          "name": "rustc",
+          "cpu_percent": 54.179324762130705
+        },
+        {
+          "pid": 95838,
+          "name": "networkserviceproxy",
+          "cpu_percent": 53.53712383111643
+        },
+        {
+          "pid": 93924,
+          "name": "Python",
+          "cpu_percent": 53.098819783650455
+        }
+      ],
+      "new_or_exited_processes": 12,
+      "observer_cpu_percent": 5.759730564717745,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.07513304199528648,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 950.8980731508433,
+      "maximum_process_percent": 139.43840371506892,
+      "top_processes": [
+        {
+          "pid": 95832,
+          "name": "ld",
+          "cpu_percent": 139.43840371506892
+        },
+        {
+          "pid": 19870,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 83.13028582831275
+        },
+        {
+          "pid": 46490,
+          "name": "SYNTH05",
+          "cpu_percent": 58.86626471061905
+        },
+        {
+          "pid": 83911,
+          "name": "python3.10",
+          "cpu_percent": 57.508953150040874
+        },
+        {
+          "pid": 93924,
+          "name": "Python",
+          "cpu_percent": 54.73724683223479
+        }
+      ],
+      "new_or_exited_processes": 7,
+      "observer_cpu_percent": 6.37737362563718,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.14038712500041584,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 1032.1433214913889,
+      "maximum_process_percent": 118.35409651342714,
+      "top_processes": [
+        {
+          "pid": 19870,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 118.35409651342714
+        },
+        {
+          "pid": 46490,
+          "name": "SYNTH05",
+          "cpu_percent": 58.02925518417317
+        },
+        {
+          "pid": 19881,
+          "name": "codex",
+          "cpu_percent": 55.637883298794705
+        },
+        {
+          "pid": 83911,
+          "name": "python3.10",
+          "cpu_percent": 54.48909056479699
+        },
+        {
+          "pid": 94783,
+          "name": "rustc",
+          "cpu_percent": 53.74075310984293
+        }
+      ],
+      "new_or_exited_processes": 5,
+      "observer_cpu_percent": 6.578822957271856,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.1215011670064996,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 966.4666463629443,
+      "maximum_process_percent": 80.29680360039424,
+      "top_processes": [
+        {
+          "pid": 94783,
+          "name": "rustc",
+          "cpu_percent": 80.29680360039424
+        },
+        {
+          "pid": 28443,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 63.47833240798999
+        },
+        {
+          "pid": 83911,
+          "name": "python3.10",
+          "cpu_percent": 61.67093024143352
+        },
+        {
+          "pid": 93924,
+          "name": "Python",
+          "cpu_percent": 61.52005953462134
+        },
+        {
+          "pid": 46490,
+          "name": "SYNTH05",
+          "cpu_percent": 56.83845909562002
+        }
+      ],
+      "new_or_exited_processes": 9,
+      "observer_cpu_percent": 5.471172109290738,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.30871787500655046,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    }
+  ]
+}

@@ -93,28 +93,38 @@ def _total_memory() -> tuple[int, str]:
     raise RuntimeError("unable to determine physical memory")
 
 
-def _vm_stat_available(total_bytes: int) -> int | None:
+def _vm_stat_counters() -> tuple[int, dict[str, int]] | None:
     try:
         result = subprocess.run(
             ["/usr/bin/vm_stat"], capture_output=True, check=True, text=True, timeout=1.0
         )
-    except (FileNotFoundError, subprocess.SubprocessError):
+    except (OSError, subprocess.SubprocessError):
         return None
     page_match = re.search(r"page size of (\d+) bytes", result.stdout)
     if not page_match:
         return None
     page_size = int(page_match.group(1))
+    if page_size <= 0:
+        return None
     counters: dict[str, int] = {}
     for line in result.stdout.splitlines():
         match = re.match(r"([^:]+):\s+(\d+)\.?", line)
         if match:
             counters[match.group(1)] = int(match.group(2))
+    return page_size, counters
+
+
+def _vm_stat_available(total_bytes: int) -> int | None:
+    observation = _vm_stat_counters()
+    if observation is None:
+        return None
+    page_size, counters = observation
+    if not all(key in counters for key in ("Pages free", "Pages inactive", "Pages speculative")):
+        return None
     available_pages = sum(
         counters.get(key, 0)
         for key in ("Pages free", "Pages inactive", "Pages speculative", "Pages purgeable")
     )
-    if available_pages <= 0:
-        return None
     return min(total_bytes, available_pages * page_size)
 
 
