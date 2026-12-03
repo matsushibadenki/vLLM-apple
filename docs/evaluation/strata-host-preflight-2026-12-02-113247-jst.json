@@ -1,0 +1,437 @@
+{
+  "passed": false,
+  "observations": [
+    {
+      "total_percent": 374.432633506212,
+      "maximum_process_percent": 59.28548769785617,
+      "top_processes": [
+        {
+          "pid": 2429,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 59.28548769785617
+        },
+        {
+          "pid": 680,
+          "name": "fontd",
+          "cpu_percent": 22.079755332835905
+        },
+        {
+          "pid": 791,
+          "name": "siriactionsd",
+          "cpu_percent": 21.001098879388426
+        },
+        {
+          "pid": 900,
+          "name": "Brave Browser",
+          "cpu_percent": 18.40101446658959
+        },
+        {
+          "pid": 49212,
+          "name": "Codex (Aperitif)",
+          "cpu_percent": 7.415865991875581
+        }
+      ],
+      "new_or_exited_processes": 14,
+      "observer_cpu_percent": 4.301984741156781,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.05257312500179978,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 541.4913205674212,
+      "maximum_process_percent": 112.85074579098718,
+      "top_processes": [
+        {
+          "pid": 68176,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 112.85074579098718
+        },
+        {
+          "pid": 791,
+          "name": "siriactionsd",
+          "cpu_percent": 96.67077079997318
+        },
+        {
+          "pid": 39496,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 94.77923558304384
+        },
+        {
+          "pid": 900,
+          "name": "Brave Browser",
+          "cpu_percent": 29.918347127636046
+        },
+        {
+          "pid": 680,
+          "name": "fontd",
+          "cpu_percent": 25.250125925545074
+        }
+      ],
+      "new_or_exited_processes": 3,
+      "observer_cpu_percent": 4.902755998194433,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.05408437499863794,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 473.93033215379137,
+      "maximum_process_percent": 134.4570195855237,
+      "top_processes": [
+        {
+          "pid": 39496,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 134.4570195855237
+        },
+        {
+          "pid": 68176,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 99.58370166074928
+        },
+        {
+          "pid": 68174,
+          "name": "BackgroundShortcutRunner",
+          "cpu_percent": 50.80162481479977
+        },
+        {
+          "pid": 791,
+          "name": "siriactionsd",
+          "cpu_percent": 43.213256736398804
+        },
+        {
+          "pid": 40525,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 31.257848509146015
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.496758353122622,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.060133333998237504,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 470.20825438362215,
+      "maximum_process_percent": 81.89258594874993,
+      "top_processes": [
+        {
+          "pid": 39496,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 81.89258594874993
+        },
+        {
+          "pid": 68176,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 69.40762092877455
+        },
+        {
+          "pid": 68174,
+          "name": "BackgroundShortcutRunner",
+          "cpu_percent": 61.94687585250589
+        },
+        {
+          "pid": 40525,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 40.9036284008916
+        },
+        {
+          "pid": 39480,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 33.4157773355607
+        }
+      ],
+      "new_or_exited_processes": 3,
+      "observer_cpu_percent": 3.8573792004450156,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.039499624999734806,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 275.9917984279137,
+      "maximum_process_percent": 77.11865994203582,
+      "top_processes": [
+        {
+          "pid": 39496,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 77.11865994203582
+        },
+        {
+          "pid": 68174,
+          "name": "BackgroundShortcutRunner",
+          "cpu_percent": 66.27799448154386
+        },
+        {
+          "pid": 40525,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 32.63988349941504
+        },
+        {
+          "pid": 791,
+          "name": "siriactionsd",
+          "cpu_percent": 17.026480753685828
+        },
+        {
+          "pid": 49212,
+          "name": "Codex (Aperitif)",
+          "cpu_percent": 7.995803040756739
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 5.289701384878046,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.05619020899757743,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 200.32499252717062,
+      "maximum_process_percent": 67.78469493885503,
+      "top_processes": [
+        {
+          "pid": 68174,
+          "name": "BackgroundShortcutRunner",
+          "cpu_percent": 67.78469493885503
+        },
+        {
+          "pid": 818,
+          "name": "axassetsd",
+          "cpu_percent": 20.0238089277335
+        },
+        {
+          "pid": 40525,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 16.537573493260606
+        },
+        {
+          "pid": 6993,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 11.558652284210776
+        },
+        {
+          "pid": 791,
+          "name": "siriactionsd",
+          "cpu_percent": 10.435647006927683
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.951822151122495,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.05276654200133635,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 287.9467271139384,
+      "maximum_process_percent": 65.31350032822283,
+      "top_processes": [
+        {
+          "pid": 68176,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 65.31350032822283
+        },
+        {
+          "pid": 68174,
+          "name": "BackgroundShortcutRunner",
+          "cpu_percent": 64.95372439314659
+        },
+        {
+          "pid": 40525,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 48.506660502439345
+        },
+        {
+          "pid": 791,
+          "name": "siriactionsd",
+          "cpu_percent": 26.056311043263435
+        },
+        {
+          "pid": 49212,
+          "name": "Codex (Aperitif)",
+          "cpu_percent": 7.693749241517114
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 5.106085106631065,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.053742791002150625,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 228.58733349995714,
+      "maximum_process_percent": 64.4550598450417,
+      "top_processes": [
+        {
+          "pid": 68174,
+          "name": "BackgroundShortcutRunner",
+          "cpu_percent": 64.4550598450417
+        },
+        {
+          "pid": 40525,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 53.57689317499442
+        },
+        {
+          "pid": 791,
+          "name": "siriactionsd",
+          "cpu_percent": 25.627268272953422
+        },
+        {
+          "pid": 6993,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 12.176461113015524
+        },
+        {
+          "pid": 49212,
+          "name": "Codex (Aperitif)",
+          "cpu_percent": 7.886533532245349
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 5.074129488453854,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.05304033300126321,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 309.2496667442984,
+      "maximum_process_percent": 66.31613470737278,
+      "top_processes": [
+        {
+          "pid": 68174,
+          "name": "BackgroundShortcutRunner",
+          "cpu_percent": 66.31613470737278
+        },
+        {
+          "pid": 6993,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 65.82150368293148
+        },
+        {
+          "pid": 40525,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 40.377657798581474
+        },
+        {
+          "pid": 6960,
+          "name": "com.docker.backend",
+          "cpu_percent": 26.752113721963717
+        },
+        {
+          "pid": 791,
+          "name": "siriactionsd",
+          "cpu_percent": 23.506469851771854
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 5.435703011640703,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.05840616700152168,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 237.1882515508846,
+      "maximum_process_percent": 65.42477959867348,
+      "top_processes": [
+        {
+          "pid": 68174,
+          "name": "BackgroundShortcutRunner",
+          "cpu_percent": 65.42477959867348
+        },
+        {
+          "pid": 40525,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 54.47109275555019
+        },
+        {
+          "pid": 791,
+          "name": "siriactionsd",
+          "cpu_percent": 26.797877166283353
+        },
+        {
+          "pid": 6993,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 16.157473857657596
+        },
+        {
+          "pid": 49212,
+          "name": "Codex (Aperitif)",
+          "cpu_percent": 8.077188684869306
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 5.0309159010346125,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.05275679100304842,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 232.35452531737891,
+      "maximum_process_percent": 64.80173817864338,
+      "top_processes": [
+        {
+          "pid": 68174,
+          "name": "BackgroundShortcutRunner",
+          "cpu_percent": 64.80173817864338
+        },
+        {
+          "pid": 40525,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 55.832161349374964
+        },
+        {
+          "pid": 791,
+          "name": "siriactionsd",
+          "cpu_percent": 27.082741736351792
+        },
+        {
+          "pid": 49212,
+          "name": "Codex (Aperitif)",
+          "cpu_percent": 7.732952042429538
+        },
+        {
+          "pid": 6993,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 7.508561799053029
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 5.0699409837012634,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.05324724999809405,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 234.04636076222346,
+      "maximum_process_percent": 52.28142706479944,
+      "top_processes": [
+        {
+          "pid": 40525,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 52.28142706479944
+        },
+        {
+          "pid": 791,
+          "name": "siriactionsd",
+          "cpu_percent": 22.76416443509355
+        },
+        {
+          "pid": 662,
+          "name": "com.apple.dock.extra",
+          "cpu_percent": 8.34429937268772
+        },
+        {
+          "pid": 672,
+          "name": "linkd",
+          "cpu_percent": 8.119324950863302
+        },
+        {
+          "pid": 49212,
+          "name": "Codex (Aperitif)",
+          "cpu_percent": 7.9104408388467595
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 5.1566679678564915,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.05414904100325657,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "passed": true,
+  "observations": [
+    {
+      "total_percent": 73.3151209494831,
+      "maximum_process_percent": 7.409274111238476,
+      "top_processes": [
+        {
+          "pid": 4029,
+          "name": "Codex (Aperitif)",
+          "cpu_percent": 7.409274111238476
+        },
+        {
+          "pid": 4266,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 5.103323509348043
+        },
+        {
+          "pid": 864,
+          "name": "Creative Cloud Content Manager.node",
+          "cpu_percent": 4.63271736612228
+        },
+        {
+          "pid": 4275,
+          "name": "codex",
+          "cpu_percent": 4.255735203634982
+        },
+        {
+          "pid": 5133,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 1.8831832415848913
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.307013513086893,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04514675000064017,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 103.39070447152439,
+      "maximum_process_percent": 19.02596050027922,
+      "top_processes": [
+        {
+          "pid": 4266,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 19.02596050027922
+        },
+        {
+          "pid": 4029,
+          "name": "Codex (Aperitif)",
+          "cpu_percent": 10.586754750499304
+        },
+        {
+          "pid": 782,
+          "name": "WiFiAgent",
+          "cpu_percent": 3.5060140180548327
+        },
+        {
+          "pid": 647,
+          "name": "ControlCenter",
+          "cpu_percent": 2.671162416158524
+        },
+        {
+          "pid": 699,
+          "name": "ContinuityCaptureAgent",
+          "cpu_percent": 1.9465881055092014
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 3.7652761656591327,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.03896966699994664,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 104.49641758068356,
+      "maximum_process_percent": 28.04639465386208,
+      "top_processes": [
+        {
+          "pid": 4266,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 28.04639465386208
+        },
+        {
+          "pid": 4029,
+          "name": "Codex (Aperitif)",
+          "cpu_percent": 10.774630936558337
+        },
+        {
+          "pid": 1468,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 1.6195591971356902
+        },
+        {
+          "pid": 3976,
+          "name": "ChatGPT",
+          "cpu_percent": 1.5479878907952225
+        },
+        {
+          "pid": 4040,
+          "name": "Codex (Aperitif)",
+          "cpu_percent": 1.2951415190516413
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.516462843458584,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.047170625000035216,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    }
+  ]
+}

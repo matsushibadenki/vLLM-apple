@@ -1,0 +1,149 @@
+{
+  "passed": true,
+  "observations": [
+    {
+      "total_percent": 124.23806613960308,
+      "maximum_process_percent": 13.803743662160004,
+      "top_processes": [
+        {
+          "pid": 4473,
+          "name": "Docker Desktop Helper (Renderer)",
+          "cpu_percent": 13.803743662160004
+        },
+        {
+          "pid": 1423,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 10.606154011091835
+        },
+        {
+          "pid": 4429,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 10.460646388039795
+        },
+        {
+          "pid": 1222,
+          "name": "Codex (Aperitif)",
+          "cpu_percent": 6.88577057770854
+        },
+        {
+          "pid": 735,
+          "name": "JapaneseIM-RomajiTyping",
+          "cpu_percent": 5.518456117004855
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 2.452031580750757,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.025238041000193334,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 127.10179870623395,
+      "maximum_process_percent": 13.925702727648298,
+      "top_processes": [
+        {
+          "pid": 1423,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 13.925702727648298
+        },
+        {
+          "pid": 735,
+          "name": "JapaneseIM-RomajiTyping",
+          "cpu_percent": 12.733782196799659
+        },
+        {
+          "pid": 591,
+          "name": "WindowManager",
+          "cpu_percent": 10.73437954276383
+        },
+        {
+          "pid": 1202,
+          "name": "ChatGPT",
+          "cpu_percent": 6.570241743978266
+        },
+        {
+          "pid": 48330,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 5.824948906292434
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 3.953733672339326,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.041075500000260945,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 91.90052775532769,
+      "maximum_process_percent": 19.080456545415572,
+      "top_processes": [
+        {
+          "pid": 4429,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 19.080456545415572
+        },
+        {
+          "pid": 1423,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 10.540275793787476
+        },
+        {
+          "pid": 1222,
+          "name": "Codex (Aperitif)",
+          "cpu_percent": 8.411730720738978
+        },
+        {
+          "pid": 735,
+          "name": "JapaneseIM-RomajiTyping",
+          "cpu_percent": 4.196551762970485
+        },
+        {
+          "pid": 51827,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 3.2248816089557244
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.746401526355828,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.050130583999816736,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 106.6517699610124,
+      "maximum_process_percent": 18.099309534419106,
+      "top_processes": [
+        {
+          "pid": 1423,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 18.099309534419106
+        },
+        {
+          "pid": 1222,
+          "name": "Codex (Aperitif)",
+          "cpu_percent": 6.795729780649258
+        },
+        {
+          "pid": 1202,
+          "name": "ChatGPT",
+          "cpu_percent": 6.678575720027094
+        },
+        {
+          "pid": 735,
+          "name": "JapaneseIM-RomajiTyping",
+          "cpu_percent": 6.60848184986061
+        },
+        {
+          "pid": 48330,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 6.2179021257310225
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 2.5591464513812108,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.025995250000050873,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    }
+  ]
+}

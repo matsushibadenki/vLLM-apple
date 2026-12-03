@@ -1,0 +1,221 @@
+{
+  "passed": false,
+  "observations": [
+    {
+      "total_percent": 1048.85883698491,
+      "maximum_process_percent": 93.03819545210493,
+      "top_processes": [
+        {
+          "pid": 82887,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 93.03819545210493
+        },
+        {
+          "pid": 23667,
+          "name": "SDS",
+          "cpu_percent": 80.68818296236263
+        },
+        {
+          "pid": 4429,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 79.96314538137877
+        },
+        {
+          "pid": 17824,
+          "name": "SDS",
+          "cpu_percent": 75.09850837490087
+        },
+        {
+          "pid": 17678,
+          "name": "SDS",
+          "cpu_percent": 68.82024603819019
+        }
+      ],
+      "new_or_exited_processes": 5,
+      "observer_cpu_percent": 6.477895250551703,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 1.3087040419995901,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 1583.1651914322003,
+      "maximum_process_percent": 110.51272577034287,
+      "top_processes": [
+        {
+          "pid": 24472,
+          "name": "rustc",
+          "cpu_percent": 110.51272577034287
+        },
+        {
+          "pid": 17824,
+          "name": "SDS",
+          "cpu_percent": 88.80990415004338
+        },
+        {
+          "pid": 17678,
+          "name": "SDS",
+          "cpu_percent": 87.45572021195989
+        },
+        {
+          "pid": 23667,
+          "name": "SDS",
+          "cpu_percent": 72.7615616099252
+        },
+        {
+          "pid": 1423,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 72.37260709145957
+        }
+      ],
+      "new_or_exited_processes": 12,
+      "observer_cpu_percent": 8.156028075681002,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.4411617500009015,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 993.2599798483957,
+      "maximum_process_percent": 87.49365290230249,
+      "top_processes": [
+        {
+          "pid": 24472,
+          "name": "rustc",
+          "cpu_percent": 87.49365290230249
+        },
+        {
+          "pid": 1423,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 75.22775822777363
+        },
+        {
+          "pid": 17824,
+          "name": "SDS",
+          "cpu_percent": 69.43783972459231
+        },
+        {
+          "pid": 23667,
+          "name": "SDS",
+          "cpu_percent": 68.8480571900727
+        },
+        {
+          "pid": 17678,
+          "name": "SDS",
+          "cpu_percent": 66.62360567662861
+        }
+      ],
+      "new_or_exited_processes": 14,
+      "observer_cpu_percent": 7.808049618136948,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.5520014590001665,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 736.0363732648428,
+      "maximum_process_percent": 118.46959502559808,
+      "top_processes": [
+        {
+          "pid": 24493,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 118.46959502559808
+        },
+        {
+          "pid": 24470,
+          "name": "rustc",
+          "cpu_percent": 75.43145970554693
+        },
+        {
+          "pid": 23667,
+          "name": "SDS",
+          "cpu_percent": 67.7146944773115
+        },
+        {
+          "pid": 17824,
+          "name": "SDS",
+          "cpu_percent": 66.76691024047024
+        },
+        {
+          "pid": 17678,
+          "name": "SDS",
+          "cpu_percent": 64.05624240336226
+        }
+      ],
+      "new_or_exited_processes": 6,
+      "observer_cpu_percent": 7.057022964679903,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 1.07306483299908,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 1309.4246430199585,
+      "maximum_process_percent": 299.5575503641243,
+      "top_processes": [
+        {
+          "pid": 1423,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 299.5575503641243
+        },
+        {
+          "pid": 24489,
+          "name": "rustc",
+          "cpu_percent": 85.26685801263764
+        },
+        {
+          "pid": 17824,
+          "name": "SDS",
+          "cpu_percent": 79.46949388913264
+        },
+        {
+          "pid": 17678,
+          "name": "SDS",
+          "cpu_percent": 76.40588321390443
+        },
+        {
+          "pid": 23667,
+          "name": "SDS",
+          "cpu_percent": 74.34402486544397
+        }
+      ],
+      "new_or_exited_processes": 13,
+      "observer_cpu_percent": 7.592492802466147,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.5217889170016861,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 726.8224432142406,
+      "maximum_process_percent": 97.23481643871476,
+      "top_processes": [
+        {
+          "pid": 24470,
+          "name": "rustc",
+          "cpu_percent": 97.23481643871476
+        },
+        {
+          "pid": 23667,
+          "name": "SDS",
+          "cpu_percent": 55.32195569606803
+        },
+        {
+          "pid": 17824,
+          "name": "SDS",
+          "cpu_percent": 51.326873488390355
+        },
+        {
+          "pid": 24493,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 48.89336548438097
+        },
+        {
+          "pid": 17678,
+          "name": "SDS",
+          "cpu_percent": 48.64741993716021
+        }
+      ],
+      "new_or_exited_processes": 7,
+      "observer_cpu_percent": 6.043571238203625,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 1.1393628750010976,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    }
+  ]
+}

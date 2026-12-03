@@ -1,0 +1,437 @@
+{
+  "passed": false,
+  "observations": [
+    {
+      "total_percent": 576.7543357424915,
+      "maximum_process_percent": 72.32050770493501,
+      "top_processes": [
+        {
+          "pid": 48330,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 72.32050770493501
+        },
+        {
+          "pid": 611,
+          "name": "cloudd",
+          "cpu_percent": 19.29331669205609
+        },
+        {
+          "pid": 699,
+          "name": "transparencyd",
+          "cpu_percent": 17.666247234188397
+        },
+        {
+          "pid": 638,
+          "name": "nsurlsessiond",
+          "cpu_percent": 15.582489835561685
+        },
+        {
+          "pid": 47406,
+          "name": "moltipoly",
+          "cpu_percent": 13.732141696154441
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 2.142009781715849,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.022116541000286816,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 393.6261339888742,
+      "maximum_process_percent": 84.36916768190272,
+      "top_processes": [
+        {
+          "pid": 48330,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 84.36916768190272
+        },
+        {
+          "pid": 4429,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 11.729720369243022
+        },
+        {
+          "pid": 611,
+          "name": "cloudd",
+          "cpu_percent": 10.797213038952835
+        },
+        {
+          "pid": 47410,
+          "name": "com.apple.WebKit.WebContent",
+          "cpu_percent": 10.665825757310087
+        },
+        {
+          "pid": 45382,
+          "name": "moltipoly",
+          "cpu_percent": 9.146555599269988
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.857386140587673,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.05098916599990844,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 372.94473840767375,
+      "maximum_process_percent": 82.36108673397746,
+      "top_processes": [
+        {
+          "pid": 48330,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 82.36108673397746
+        },
+        {
+          "pid": 4429,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 15.591595637348181
+        },
+        {
+          "pid": 45382,
+          "name": "moltipoly",
+          "cpu_percent": 9.469427325046741
+        },
+        {
+          "pid": 47410,
+          "name": "com.apple.WebKit.WebContent",
+          "cpu_percent": 8.776686810018434
+        },
+        {
+          "pid": 47406,
+          "name": "moltipoly",
+          "cpu_percent": 7.011432009017405
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 3.020980358002596,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.03228983300004984,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 394.2432880078458,
+      "maximum_process_percent": 84.59364907313132,
+      "top_processes": [
+        {
+          "pid": 48330,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 84.59364907313132
+        },
+        {
+          "pid": 4429,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 67.32750910914879
+        },
+        {
+          "pid": 4392,
+          "name": "com.docker.backend",
+          "cpu_percent": 23.3273468519229
+        },
+        {
+          "pid": 47410,
+          "name": "com.apple.WebKit.WebContent",
+          "cpu_percent": 12.083648355887634
+        },
+        {
+          "pid": 47406,
+          "name": "moltipoly",
+          "cpu_percent": 11.12309766926301
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.730500323232375,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04944291699985115,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 304.41525392130353,
+      "maximum_process_percent": 89.6097513753653,
+      "top_processes": [
+        {
+          "pid": 48330,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 89.6097513753653
+        },
+        {
+          "pid": 4429,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 36.7182348730464
+        },
+        {
+          "pid": 47406,
+          "name": "moltipoly",
+          "cpu_percent": 16.136477161226146
+        },
+        {
+          "pid": 47410,
+          "name": "com.apple.WebKit.WebContent",
+          "cpu_percent": 11.450559481902706
+        },
+        {
+          "pid": 47409,
+          "name": "com.apple.WebKit.GPU",
+          "cpu_percent": 9.341391557252612
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.672398986713678,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.049048750000110886,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 284.24145262363203,
+      "maximum_process_percent": 85.4020680809389,
+      "top_processes": [
+        {
+          "pid": 48330,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 85.4020680809389
+        },
+        {
+          "pid": 4429,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 15.888172469464347
+        },
+        {
+          "pid": 47406,
+          "name": "moltipoly",
+          "cpu_percent": 14.223145162221499
+        },
+        {
+          "pid": 47410,
+          "name": "com.apple.WebKit.WebContent",
+          "cpu_percent": 13.229503745843415
+        },
+        {
+          "pid": 47409,
+          "name": "com.apple.WebKit.GPU",
+          "cpu_percent": 10.143214601119354
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 4.681595434540101,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04997154199963916,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 433.3198123643408,
+      "maximum_process_percent": 72.66818083461467,
+      "top_processes": [
+        {
+          "pid": 48330,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 72.66818083461467
+        },
+        {
+          "pid": 47410,
+          "name": "com.apple.WebKit.WebContent",
+          "cpu_percent": 11.11165351415167
+        },
+        {
+          "pid": 811,
+          "name": "generativeexperiencesd",
+          "cpu_percent": 11.071438401377458
+        },
+        {
+          "pid": 673,
+          "name": "corespotlightd",
+          "cpu_percent": 10.623246522070357
+        },
+        {
+          "pid": 47406,
+          "name": "moltipoly",
+          "cpu_percent": 10.364199783861647
+        }
+      ],
+      "new_or_exited_processes": 1,
+      "observer_cpu_percent": 4.674365129487445,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.049190083000212326,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 650.4720751710687,
+      "maximum_process_percent": 69.98009601982214,
+      "top_processes": [
+        {
+          "pid": 1157,
+          "name": "ModelCatalogAgent",
+          "cpu_percent": 69.98009601982214
+        },
+        {
+          "pid": 48330,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 55.499515724506395
+        },
+        {
+          "pid": 859,
+          "name": "duetexpertd",
+          "cpu_percent": 44.77646020529692
+        },
+        {
+          "pid": 47406,
+          "name": "moltipoly",
+          "cpu_percent": 12.370311382210694
+        },
+        {
+          "pid": 692,
+          "name": "Mail",
+          "cpu_percent": 12.118633955505992
+        }
+      ],
+      "new_or_exited_processes": 1,
+      "observer_cpu_percent": 4.551401539278298,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.0476477080001132,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 564.5175387983277,
+      "maximum_process_percent": 78.1357015144662,
+      "top_processes": [
+        {
+          "pid": 859,
+          "name": "duetexpertd",
+          "cpu_percent": 78.1357015144662
+        },
+        {
+          "pid": 48330,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 70.42988101508631
+        },
+        {
+          "pid": 1157,
+          "name": "ModelCatalogAgent",
+          "cpu_percent": 14.629566735668625
+        },
+        {
+          "pid": 47409,
+          "name": "com.apple.WebKit.GPU",
+          "cpu_percent": 11.278445138961839
+        },
+        {
+          "pid": 47406,
+          "name": "moltipoly",
+          "cpu_percent": 10.900447225949499
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.800131277227694,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.050362666999717476,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 526.3900431661314,
+      "maximum_process_percent": 88.76452889866823,
+      "top_processes": [
+        {
+          "pid": 859,
+          "name": "duetexpertd",
+          "cpu_percent": 88.76452889866823
+        },
+        {
+          "pid": 48330,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 78.21369206891507
+        },
+        {
+          "pid": 4429,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 20.143741661046555
+        },
+        {
+          "pid": 47409,
+          "name": "com.apple.WebKit.GPU",
+          "cpu_percent": 15.671449908173665
+        },
+        {
+          "pid": 47406,
+          "name": "moltipoly",
+          "cpu_percent": 11.64113306641999
+        }
+      ],
+      "new_or_exited_processes": 1,
+      "observer_cpu_percent": 4.74494851691837,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.049761917000068934,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 476.63195891609763,
+      "maximum_process_percent": 89.86517242129233,
+      "top_processes": [
+        {
+          "pid": 859,
+          "name": "duetexpertd",
+          "cpu_percent": 89.86517242129233
+        },
+        {
+          "pid": 48330,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 79.54378064974418
+        },
+        {
+          "pid": 613,
+          "name": "Dock",
+          "cpu_percent": 14.44804164850231
+        },
+        {
+          "pid": 45382,
+          "name": "moltipoly",
+          "cpu_percent": 10.627116802519106
+        },
+        {
+          "pid": 47406,
+          "name": "moltipoly",
+          "cpu_percent": 9.044896187859287
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.922448267871763,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.051776875000086875,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 631.8471264520329,
+      "maximum_process_percent": 46.47499939362003,
+      "top_processes": [
+        {
+          "pid": 40078,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 46.47499939362003
+        },
+        {
+          "pid": 859,
+          "name": "duetexpertd",
+          "cpu_percent": 32.773039054449285
+        },
+        {
+          "pid": 48330,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 28.74063313520626
+        },
+        {
+          "pid": 4429,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 23.97290016281689
+        },
+        {
+          "pid": 673,
+          "name": "corespotlightd",
+          "cpu_percent": 21.49761639017964
+        }
+      ],
+      "new_or_exited_processes": 4,
+      "observer_cpu_percent": 4.149204151026808,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04325512500008699,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    }
+  ]
+}

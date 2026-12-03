@@ -1,0 +1,437 @@
+{
+  "passed": false,
+  "observations": [
+    {
+      "total_percent": 175.46682880306054,
+      "maximum_process_percent": 17.908892439060075,
+      "top_processes": [
+        {
+          "pid": 4429,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 17.908892439060075
+        },
+        {
+          "pid": 75724,
+          "name": "Google Chrome",
+          "cpu_percent": 7.85875386658856
+        },
+        {
+          "pid": 616,
+          "name": "MenuBarAgent",
+          "cpu_percent": 7.524164896144005
+        },
+        {
+          "pid": 621,
+          "name": "Finder",
+          "cpu_percent": 7.3371475558298815
+        },
+        {
+          "pid": 1222,
+          "name": "Codex (Aperitif)",
+          "cpu_percent": 7.017458116229653
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 3.634915980111294,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.03788995899958536,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 243.33053989530217,
+      "maximum_process_percent": 20.25583441659456,
+      "top_processes": [
+        {
+          "pid": 51791,
+          "name": "Brave Browser",
+          "cpu_percent": 20.25583441659456
+        },
+        {
+          "pid": 659,
+          "name": "fontd",
+          "cpu_percent": 16.770658262360545
+        },
+        {
+          "pid": 48330,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 11.56917672415777
+        },
+        {
+          "pid": 75724,
+          "name": "Google Chrome",
+          "cpu_percent": 8.81967639102116
+        },
+        {
+          "pid": 1222,
+          "name": "Codex (Aperitif)",
+          "cpu_percent": 6.607234261683122
+        }
+      ],
+      "new_or_exited_processes": 12,
+      "observer_cpu_percent": 5.749023170366878,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.06438929199975973,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 433.6023521526579,
+      "maximum_process_percent": 107.51832775913958,
+      "top_processes": [
+        {
+          "pid": 76034,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 107.51832775913958
+        },
+        {
+          "pid": 59108,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 88.33376250120462
+        },
+        {
+          "pid": 659,
+          "name": "fontd",
+          "cpu_percent": 30.930162968113283
+        },
+        {
+          "pid": 51816,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 28.314955890725894
+        },
+        {
+          "pid": 51791,
+          "name": "Brave Browser",
+          "cpu_percent": 27.437053409252506
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 5.535606765844635,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.060086666999268346,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 581.3920813229339,
+      "maximum_process_percent": 147.1020278008231,
+      "top_processes": [
+        {
+          "pid": 59108,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 147.1020278008231
+        },
+        {
+          "pid": 4429,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 98.67948796557538
+        },
+        {
+          "pid": 76034,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 76.51592503772628
+        },
+        {
+          "pid": 51791,
+          "name": "Brave Browser",
+          "cpu_percent": 36.01704032067287
+        },
+        {
+          "pid": 4392,
+          "name": "com.docker.backend",
+          "cpu_percent": 29.95482784922699
+        }
+      ],
+      "new_or_exited_processes": 4,
+      "observer_cpu_percent": 4.093200129791765,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.0493136669992964,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 540.6980027349298,
+      "maximum_process_percent": 115.13410312602774,
+      "top_processes": [
+        {
+          "pid": 76034,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 115.13410312602774
+        },
+        {
+          "pid": 59108,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 108.4551130239775
+        },
+        {
+          "pid": 51791,
+          "name": "Brave Browser",
+          "cpu_percent": 26.42101144060216
+        },
+        {
+          "pid": 75724,
+          "name": "Google Chrome",
+          "cpu_percent": 25.486335017705674
+        },
+        {
+          "pid": 51798,
+          "name": "Brave Browser Helper (Aperitif)",
+          "cpu_percent": 15.176292668234245
+        }
+      ],
+      "new_or_exited_processes": 5,
+      "observer_cpu_percent": 4.323409151449223,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.057655000000522705,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 353.23088131246243,
+      "maximum_process_percent": 69.70679537552621,
+      "top_processes": [
+        {
+          "pid": 59108,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 69.70679537552621
+        },
+        {
+          "pid": 59124,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 26.6475583391452
+        },
+        {
+          "pid": 75916,
+          "name": "Google Chrome Helper (Aperitif Renderer)",
+          "cpu_percent": 23.274249012940412
+        },
+        {
+          "pid": 4473,
+          "name": "Docker Desktop Helper (Renderer)",
+          "cpu_percent": 14.880588044600758
+        },
+        {
+          "pid": 48330,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 11.309995409194412
+        }
+      ],
+      "new_or_exited_processes": 4,
+      "observer_cpu_percent": 5.3139631791538875,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.056192750000263914,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 179.93842133965447,
+      "maximum_process_percent": 14.378458116768499,
+      "top_processes": [
+        {
+          "pid": 76034,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 14.378458116768499
+        },
+        {
+          "pid": 75724,
+          "name": "Google Chrome",
+          "cpu_percent": 11.993705888025376
+        },
+        {
+          "pid": 51791,
+          "name": "Brave Browser",
+          "cpu_percent": 8.390943593974157
+        },
+        {
+          "pid": 1222,
+          "name": "Codex (Aperitif)",
+          "cpu_percent": 7.630589675198778
+        },
+        {
+          "pid": 48330,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 7.031558590955533
+        }
+      ],
+      "new_or_exited_processes": 1,
+      "observer_cpu_percent": 3.8001225830517473,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.039319208000961225,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 240.4167317227851,
+      "maximum_process_percent": 50.16425924626271,
+      "top_processes": [
+        {
+          "pid": 670,
+          "name": "Siri AI",
+          "cpu_percent": 50.16425924626271
+        },
+        {
+          "pid": 76034,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 24.88119466135124
+        },
+        {
+          "pid": 75781,
+          "name": "MTLCompilerService",
+          "cpu_percent": 14.513643644281496
+        },
+        {
+          "pid": 591,
+          "name": "WindowManager",
+          "cpu_percent": 14.132779274025124
+        },
+        {
+          "pid": 75724,
+          "name": "Google Chrome",
+          "cpu_percent": 8.9361876456198
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 4.0591151962684995,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04271208300087892,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 392.5909000536735,
+      "maximum_process_percent": 145.40636669916904,
+      "top_processes": [
+        {
+          "pid": 670,
+          "name": "Siri AI",
+          "cpu_percent": 145.40636669916904
+        },
+        {
+          "pid": 726,
+          "name": "mediaanalysisd",
+          "cpu_percent": 40.71598296200074
+        },
+        {
+          "pid": 4429,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 15.158050321752405
+        },
+        {
+          "pid": 48330,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 13.67158243934938
+        },
+        {
+          "pid": 75724,
+          "name": "Google Chrome",
+          "cpu_percent": 7.436751750763898
+        }
+      ],
+      "new_or_exited_processes": 6,
+      "observer_cpu_percent": 3.7543640129126628,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.038943917001233785,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 233.70951149007053,
+      "maximum_process_percent": 103.56445793117872,
+      "top_processes": [
+        {
+          "pid": 670,
+          "name": "Siri AI",
+          "cpu_percent": 103.56445793117872
+        },
+        {
+          "pid": 75724,
+          "name": "Google Chrome",
+          "cpu_percent": 11.213452377968995
+        },
+        {
+          "pid": 51827,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 7.268192689184919
+        },
+        {
+          "pid": 48330,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 6.64261599593828
+        },
+        {
+          "pid": 75735,
+          "name": "Google Chrome Helper (Aperitif)",
+          "cpu_percent": 6.616517472051861
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 3.783896639670165,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.039340916999208275,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 252.02909877976194,
+      "maximum_process_percent": 88.25472638729656,
+      "top_processes": [
+        {
+          "pid": 670,
+          "name": "Siri AI",
+          "cpu_percent": 88.25472638729656
+        },
+        {
+          "pid": 75724,
+          "name": "Google Chrome",
+          "cpu_percent": 22.27728530030413
+        },
+        {
+          "pid": 4429,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 12.327844453780756
+        },
+        {
+          "pid": 75735,
+          "name": "Google Chrome Helper (Aperitif)",
+          "cpu_percent": 11.546371093607986
+        },
+        {
+          "pid": 48330,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 6.159194084044313
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 3.7013031924483855,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.03821112500008894,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 189.30693107156205,
+      "maximum_process_percent": 87.46212126059248,
+      "top_processes": [
+        {
+          "pid": 670,
+          "name": "Siri AI",
+          "cpu_percent": 87.46212126059248
+        },
+        {
+          "pid": 75724,
+          "name": "Google Chrome",
+          "cpu_percent": 6.576077627311069
+        },
+        {
+          "pid": 1222,
+          "name": "Codex (Aperitif)",
+          "cpu_percent": 6.030898141871758
+        },
+        {
+          "pid": 48330,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 5.257846652781952
+        },
+        {
+          "pid": 1423,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 4.252174806761626
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 3.8981486642603147,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.040508624999347376,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    }
+  ]
+}
