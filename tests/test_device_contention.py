@@ -1,7 +1,8 @@
 import tempfile
-import time
+import threading
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 from tests.test_scheduler import hardware
 from vllm_apple.device_contention import (
@@ -33,20 +34,30 @@ class DeviceContentionTests(unittest.TestCase):
             "profile", ExecutionBackend.CPU, ExecutionBackend.NATIVE_MLX, 3
         )
 
-    def test_parallel_benchmark_preserves_outputs_and_measures_improvement(self):
-        def first():
-            time.sleep(0.003)
-            return "a" * 64
+    def test_parallel_benchmark_preserves_outputs_and_qualifies_recorded_improvement(self):
+        # Require the two workers to meet without relying on host scheduling speed.
+        calling_thread = threading.current_thread()
+        overlap = threading.Barrier(2)
 
-        def second():
-            time.sleep(0.003)
-            return "b" * 64
+        def operation(digest):
+            if threading.current_thread() is not calling_thread:
+                overlap.wait(timeout=5)
+            return digest
 
-        evidence = run_contention_benchmark(self.config, first, second)
+        # Three samples with different times verify that qualification uses medians.
+        with patch("vllm_apple.device_contention.time") as clock:
+            clock.perf_counter_ns.side_effect = [
+                0, 100, 200, 280,
+                300, 450, 500, 640,
+                700, 820, 900, 1000,
+            ]
+            evidence = run_contention_benchmark(
+                self.config, lambda: operation("a" * 64), lambda: operation("b" * 64)
+            )
         self.assertTrue(evidence.outputs_match)
         self.assertTrue(evidence.qualified)
-        self.assertLess(evidence.parallel_latency_nanoseconds,
-                        evidence.sequential_latency_nanoseconds)
+        self.assertEqual(evidence.sequential_latency_nanoseconds, 120)
+        self.assertEqual(evidence.parallel_latency_nanoseconds, 100)
 
     def test_output_mismatch_fails_closed(self):
         calls = 0
@@ -65,10 +76,9 @@ class DeviceContentionTests(unittest.TestCase):
             ContentionProfile("profile", (evidence,))
 
     def test_private_profile_round_trip_tamper_rejection_and_install(self):
-        evidence = run_contention_benchmark(
-            self.config,
-            lambda: (time.sleep(0.002), "a" * 64)[1],
-            lambda: (time.sleep(0.002), "b" * 64)[1],
+        evidence = BandwidthContentionEvidence(
+            "profile", ExecutionBackend.CPU, ExecutionBackend.NATIVE_MLX,
+            100, 90, 3, True,
         )
         profile = ContentionProfile("profile", (evidence,))
         ledger = UnifiedDeviceResourceLedger(
