@@ -1,0 +1,437 @@
+{
+  "passed": false,
+  "observations": [
+    {
+      "total_percent": 297.80431572748586,
+      "maximum_process_percent": 97.82607985415972,
+      "top_processes": [
+        {
+          "pid": 35619,
+          "name": "Adobe Illustrator",
+          "cpu_percent": 97.82607985415972
+        },
+        {
+          "pid": 89660,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 11.388563512436377
+        },
+        {
+          "pid": 7059,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 11.223819336795401
+        },
+        {
+          "pid": 30048,
+          "name": "Brave Browser",
+          "cpu_percent": 11.115036595099626
+        },
+        {
+          "pid": 7010,
+          "name": "com.docker.backend",
+          "cpu_percent": 4.73844824332195
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 2.301250335420098,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.023419083998305723,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 365.28572762469327,
+      "maximum_process_percent": 94.41754847957387,
+      "top_processes": [
+        {
+          "pid": 35619,
+          "name": "Adobe Illustrator",
+          "cpu_percent": 94.41754847957387
+        },
+        {
+          "pid": 7059,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 49.550088163360456
+        },
+        {
+          "pid": 7010,
+          "name": "com.docker.backend",
+          "cpu_percent": 22.04495109325873
+        },
+        {
+          "pid": 30048,
+          "name": "Brave Browser",
+          "cpu_percent": 17.084287308692765
+        },
+        {
+          "pid": 30054,
+          "name": "Brave Browser Helper (Aperitif)",
+          "cpu_percent": 12.516329650211638
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 3.6554658573438723,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.03801279199979035,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 412.53470466170216,
+      "maximum_process_percent": 92.24114649336248,
+      "top_processes": [
+        {
+          "pid": 35619,
+          "name": "Adobe Illustrator",
+          "cpu_percent": 92.24114649336248
+        },
+        {
+          "pid": 7059,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 60.99343332150265
+        },
+        {
+          "pid": 30054,
+          "name": "Brave Browser Helper (Aperitif)",
+          "cpu_percent": 19.347547620903626
+        },
+        {
+          "pid": 89660,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 18.39351069546373
+        },
+        {
+          "pid": 30048,
+          "name": "Brave Browser",
+          "cpu_percent": 15.420461697531836
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 3.854764005929851,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.041729832999408245,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 496.413995854959,
+      "maximum_process_percent": 79.73565207228047,
+      "top_processes": [
+        {
+          "pid": 35619,
+          "name": "Adobe Illustrator",
+          "cpu_percent": 79.73565207228047
+        },
+        {
+          "pid": 39608,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 57.59620425371976
+        },
+        {
+          "pid": 30048,
+          "name": "Brave Browser",
+          "cpu_percent": 32.89097610633045
+        },
+        {
+          "pid": 679,
+          "name": "fontd",
+          "cpu_percent": 17.268822290129513
+        },
+        {
+          "pid": 7123,
+          "name": "Docker Desktop Helper (Renderer)",
+          "cpu_percent": 16.277092159171804
+        }
+      ],
+      "new_or_exited_processes": 10,
+      "observer_cpu_percent": 3.6507918246437066,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.03797058399868547,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 377.88992265428345,
+      "maximum_process_percent": 92.39566210094142,
+      "top_processes": [
+        {
+          "pid": 35619,
+          "name": "Adobe Illustrator",
+          "cpu_percent": 92.39566210094142
+        },
+        {
+          "pid": 7123,
+          "name": "Docker Desktop Helper (Renderer)",
+          "cpu_percent": 27.045900189366694
+        },
+        {
+          "pid": 89675,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 21.88767972645864
+        },
+        {
+          "pid": 39608,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 17.92259854693734
+        },
+        {
+          "pid": 30048,
+          "name": "Brave Browser",
+          "cpu_percent": 17.530630402373554
+        }
+      ],
+      "new_or_exited_processes": 1,
+      "observer_cpu_percent": 3.584363028936658,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.03717766699992353,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 413.21338304936444,
+      "maximum_process_percent": 97.38645141944522,
+      "top_processes": [
+        {
+          "pid": 35619,
+          "name": "Adobe Illustrator",
+          "cpu_percent": 97.38645141944522
+        },
+        {
+          "pid": 89721,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 53.458787079070255
+        },
+        {
+          "pid": 30048,
+          "name": "Brave Browser",
+          "cpu_percent": 19.930633097040015
+        },
+        {
+          "pid": 39608,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 13.805621323592518
+        },
+        {
+          "pid": 30054,
+          "name": "Brave Browser Helper (Aperitif)",
+          "cpu_percent": 12.094414338091322
+        }
+      ],
+      "new_or_exited_processes": 1,
+      "observer_cpu_percent": 3.067320788087988,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.03128766599911614,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 344.368075073473,
+      "maximum_process_percent": 98.18718594780219,
+      "top_processes": [
+        {
+          "pid": 35619,
+          "name": "Adobe Illustrator",
+          "cpu_percent": 98.18718594780219
+        },
+        {
+          "pid": 39608,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 28.647877816846457
+        },
+        {
+          "pid": 30048,
+          "name": "Brave Browser",
+          "cpu_percent": 12.337029768355753
+        },
+        {
+          "pid": 7059,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 10.906009963901564
+        },
+        {
+          "pid": 30054,
+          "name": "Brave Browser Helper (Aperitif)",
+          "cpu_percent": 8.36232498098227
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 3.312246037619541,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.03420045800157823,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 375.340437746477,
+      "maximum_process_percent": 95.18915603293406,
+      "top_processes": [
+        {
+          "pid": 35619,
+          "name": "Adobe Illustrator",
+          "cpu_percent": 95.18915603293406
+        },
+        {
+          "pid": 39608,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 21.266796902039992
+        },
+        {
+          "pid": 7059,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 17.15574505750743
+        },
+        {
+          "pid": 30054,
+          "name": "Brave Browser Helper (Aperitif)",
+          "cpu_percent": 14.970279740504031
+        },
+        {
+          "pid": 30048,
+          "name": "Brave Browser",
+          "cpu_percent": 14.071495302800558
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 3.420113617687546,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.03517624999949476,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 271.84620915591586,
+      "maximum_process_percent": 95.3485676848279,
+      "top_processes": [
+        {
+          "pid": 35619,
+          "name": "Adobe Illustrator",
+          "cpu_percent": 95.3485676848279
+        },
+        {
+          "pid": 757,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 26.842759375188063
+        },
+        {
+          "pid": 30081,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 24.541693782008938
+        },
+        {
+          "pid": 30048,
+          "name": "Brave Browser",
+          "cpu_percent": 13.499793918024869
+        },
+        {
+          "pid": 7059,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 10.902714604849626
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 3.7796800075872836,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.039330125000560656,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 210.59135404257302,
+      "maximum_process_percent": 100.0945138852095,
+      "top_processes": [
+        {
+          "pid": 35619,
+          "name": "Adobe Illustrator",
+          "cpu_percent": 100.0945138852095
+        },
+        {
+          "pid": 615,
+          "name": "WindowManager",
+          "cpu_percent": 14.121305144287044
+        },
+        {
+          "pid": 30048,
+          "name": "Brave Browser",
+          "cpu_percent": 10.665808856654687
+        },
+        {
+          "pid": 39608,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 7.1181911764964285
+        },
+        {
+          "pid": 2506,
+          "name": "JapaneseIM-RomajiTyping",
+          "cpu_percent": 5.392529925045698
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 2.624749303252354,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.0276183329988271,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 228.7933112016289,
+      "maximum_process_percent": 99.76317786231131,
+      "top_processes": [
+        {
+          "pid": 35619,
+          "name": "Adobe Illustrator",
+          "cpu_percent": 99.76317786231131
+        },
+        {
+          "pid": 30048,
+          "name": "Brave Browser",
+          "cpu_percent": 16.826125616775226
+        },
+        {
+          "pid": 7059,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 9.862292866973236
+        },
+        {
+          "pid": 2506,
+          "name": "JapaneseIM-RomajiTyping",
+          "cpu_percent": 8.802817862070286
+        },
+        {
+          "pid": 615,
+          "name": "WindowManager",
+          "cpu_percent": 7.417305304576508
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 3.753092546055184,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.039327667000179645,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 288.78571653297155,
+      "maximum_process_percent": 96.97453316762576,
+      "top_processes": [
+        {
+          "pid": 35619,
+          "name": "Adobe Illustrator",
+          "cpu_percent": 96.97453316762576
+        },
+        {
+          "pid": 7059,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 45.53562088922448
+        },
+        {
+          "pid": 30048,
+          "name": "Brave Browser",
+          "cpu_percent": 17.68306253148256
+        },
+        {
+          "pid": 757,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 15.074448062437117
+        },
+        {
+          "pid": 2506,
+          "name": "JapaneseIM-RomajiTyping",
+          "cpu_percent": 11.989532765297795
+        }
+      ],
+      "new_or_exited_processes": 1,
+      "observer_cpu_percent": 3.6243747165849185,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.037176791000092635,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    }
+  ]
+}
