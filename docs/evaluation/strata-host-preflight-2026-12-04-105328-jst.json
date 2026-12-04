@@ -1,0 +1,437 @@
+{
+  "passed": false,
+  "observations": [
+    {
+      "total_percent": 1024.191060365298,
+      "maximum_process_percent": 871.8109972181177,
+      "top_processes": [
+        {
+          "pid": 7059,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 871.8109972181177
+        },
+        {
+          "pid": 1773,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 15.38328858093415
+        },
+        {
+          "pid": 757,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 9.413899519299918
+        },
+        {
+          "pid": 1511,
+          "name": "ChatGPT",
+          "cpu_percent": 7.852090698976336
+        },
+        {
+          "pid": 2506,
+          "name": "JapaneseIM-RomajiTyping",
+          "cpu_percent": 7.824110410665659
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.364050210474492,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04161991600085457,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 1003.7365709064956,
+      "maximum_process_percent": 914.5275041521797,
+      "top_processes": [
+        {
+          "pid": 7059,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 914.5275041521797
+        },
+        {
+          "pid": 747,
+          "name": "Mail",
+          "cpu_percent": 14.635300652593017
+        },
+        {
+          "pid": 757,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 7.3483669727972964
+        },
+        {
+          "pid": 1511,
+          "name": "ChatGPT",
+          "cpu_percent": 3.9281865248506893
+        },
+        {
+          "pid": 34701,
+          "name": "Antigravity IDE Helper (GPU)",
+          "cpu_percent": 3.285893570260009
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 3.432693697204913,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.0347583750008198,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 1005.4898657304241,
+      "maximum_process_percent": 795.9901110425718,
+      "top_processes": [
+        {
+          "pid": 7059,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 795.9901110425718
+        },
+        {
+          "pid": 1773,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 85.72809294521012
+        },
+        {
+          "pid": 2506,
+          "name": "JapaneseIM-RomajiTyping",
+          "cpu_percent": 11.118334046004433
+        },
+        {
+          "pid": 747,
+          "name": "Mail",
+          "cpu_percent": 10.776574692494965
+        },
+        {
+          "pid": 1511,
+          "name": "ChatGPT",
+          "cpu_percent": 8.843097310095349
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 2.6519073145447027,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.031933500000377535,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 991.077144242435,
+      "maximum_process_percent": 840.8006177774948,
+      "top_processes": [
+        {
+          "pid": 7059,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 840.8006177774948
+        },
+        {
+          "pid": 7010,
+          "name": "com.docker.backend",
+          "cpu_percent": 28.69151430490845
+        },
+        {
+          "pid": 757,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 11.829054266205874
+        },
+        {
+          "pid": 1773,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 11.403441180394344
+        },
+        {
+          "pid": 747,
+          "name": "Mail",
+          "cpu_percent": 7.892723259227163
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 3.7385826904616413,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.03884862499944575,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 991.6156976593986,
+      "maximum_process_percent": 807.1734702080148,
+      "top_processes": [
+        {
+          "pid": 7059,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 807.1734702080148
+        },
+        {
+          "pid": 1527,
+          "name": "Codex (Aperitif)",
+          "cpu_percent": 12.645687351950308
+        },
+        {
+          "pid": 747,
+          "name": "Mail",
+          "cpu_percent": 10.381362127869295
+        },
+        {
+          "pid": 1136,
+          "name": "dataaccessd",
+          "cpu_percent": 8.77942929163144
+        },
+        {
+          "pid": 29456,
+          "name": "CalendarWidgetExtension",
+          "cpu_percent": 4.799992526953241
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 4.024015974113752,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.03829687500001455,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 327.48096092309544,
+      "maximum_process_percent": 120.109614816096,
+      "top_processes": [
+        {
+          "pid": 7059,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 120.109614816096
+        },
+        {
+          "pid": 7123,
+          "name": "Docker Desktop Helper (Renderer)",
+          "cpu_percent": 27.76390505589376
+        },
+        {
+          "pid": 2506,
+          "name": "JapaneseIM-RomajiTyping",
+          "cpu_percent": 12.000413679399676
+        },
+        {
+          "pid": 1773,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 11.25072366245787
+        },
+        {
+          "pid": 1136,
+          "name": "dataaccessd",
+          "cpu_percent": 8.40442784656282
+        }
+      ],
+      "new_or_exited_processes": 3,
+      "observer_cpu_percent": 2.3983811564683113,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.023748458001136896,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 263.27243097934956,
+      "maximum_process_percent": 105.3402925193081,
+      "top_processes": [
+        {
+          "pid": 7059,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 105.3402925193081
+        },
+        {
+          "pid": 1773,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 5.494501829198769
+        },
+        {
+          "pid": 757,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 5.456838384941863
+        },
+        {
+          "pid": 2506,
+          "name": "JapaneseIM-RomajiTyping",
+          "cpu_percent": 4.49642055673876
+        },
+        {
+          "pid": 1511,
+          "name": "ChatGPT",
+          "cpu_percent": 4.299579503402298
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 2.726898407022292,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.02784204100134957,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 214.64444793569152,
+      "maximum_process_percent": 102.19123932531639,
+      "top_processes": [
+        {
+          "pid": 7059,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 102.19123932531639
+        },
+        {
+          "pid": 1773,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 10.98068707478715
+        },
+        {
+          "pid": 1511,
+          "name": "ChatGPT",
+          "cpu_percent": 8.9470798280824
+        },
+        {
+          "pid": 2506,
+          "name": "JapaneseIM-RomajiTyping",
+          "cpu_percent": 8.344918227579997
+        },
+        {
+          "pid": 747,
+          "name": "Mail",
+          "cpu_percent": 6.531502924253768
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 2.8052072406609785,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.028973917000257643,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 220.27360223127477,
+      "maximum_process_percent": 115.44528732667217,
+      "top_processes": [
+        {
+          "pid": 7059,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 115.44528732667217
+        },
+        {
+          "pid": 1773,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 10.411697697860726
+        },
+        {
+          "pid": 757,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 10.371775544121167
+        },
+        {
+          "pid": 2506,
+          "name": "JapaneseIM-RomajiTyping",
+          "cpu_percent": 7.771446059645567
+        },
+        {
+          "pid": 1511,
+          "name": "ChatGPT",
+          "cpu_percent": 6.74644476212673
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 2.036645827580705,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.020737999999255408,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 239.42748817358702,
+      "maximum_process_percent": 113.25445386377346,
+      "top_processes": [
+        {
+          "pid": 7059,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 113.25445386377346
+        },
+        {
+          "pid": 1773,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 10.59150590880247
+        },
+        {
+          "pid": 1527,
+          "name": "Codex (Aperitif)",
+          "cpu_percent": 9.938236503150357
+        },
+        {
+          "pid": 2506,
+          "name": "JapaneseIM-RomajiTyping",
+          "cpu_percent": 9.425744281760629
+        },
+        {
+          "pid": 1511,
+          "name": "ChatGPT",
+          "cpu_percent": 6.874750979126247
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 2.880419266574109,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.03052554100031557,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 214.6068133078862,
+      "maximum_process_percent": 113.41222864964045,
+      "top_processes": [
+        {
+          "pid": 7059,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 113.41222864964045
+        },
+        {
+          "pid": 1773,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 8.543612468155395
+        },
+        {
+          "pid": 2506,
+          "name": "JapaneseIM-RomajiTyping",
+          "cpu_percent": 7.907107993810195
+        },
+        {
+          "pid": 1511,
+          "name": "ChatGPT",
+          "cpu_percent": 7.588954746456541
+        },
+        {
+          "pid": 757,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 5.595695944730657
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 2.9093352451872128,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.02915308299998287,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 286.2327734433172,
+      "maximum_process_percent": 174.36232162780058,
+      "top_processes": [
+        {
+          "pid": 7059,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 174.36232162780058
+        },
+        {
+          "pid": 757,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 11.24241296249585
+        },
+        {
+          "pid": 1773,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 9.337943119584011
+        },
+        {
+          "pid": 2506,
+          "name": "JapaneseIM-RomajiTyping",
+          "cpu_percent": 7.2995404016568965
+        },
+        {
+          "pid": 1511,
+          "name": "ChatGPT",
+          "cpu_percent": 5.361289269795125
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 2.8926936357091693,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.02975966699887067,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    }
+  ]
+}

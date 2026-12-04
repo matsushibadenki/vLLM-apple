@@ -1,0 +1,437 @@
+{
+  "passed": false,
+  "observations": [
+    {
+      "total_percent": 721.0903429202417,
+      "maximum_process_percent": 95.3162693144768,
+      "top_processes": [
+        {
+          "pid": 757,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 95.3162693144768
+        },
+        {
+          "pid": 5650,
+          "name": "node",
+          "cpu_percent": 80.97073796407753
+        },
+        {
+          "pid": 681,
+          "name": "corespotlightd",
+          "cpu_percent": 76.55358390931181
+        },
+        {
+          "pid": 29542,
+          "name": "SetStoreUpdateService",
+          "cpu_percent": 23.300667979935692
+        },
+        {
+          "pid": 608,
+          "name": "cfprefsd",
+          "cpu_percent": 12.60336142730664
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 1.687546106609485,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.01703933299995697,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 688.3538941932527,
+      "maximum_process_percent": 81.52478906313141,
+      "top_processes": [
+        {
+          "pid": 5650,
+          "name": "node",
+          "cpu_percent": 81.52478906313141
+        },
+        {
+          "pid": 757,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 80.64083847968442
+        },
+        {
+          "pid": 681,
+          "name": "corespotlightd",
+          "cpu_percent": 76.45961986808015
+        },
+        {
+          "pid": 29542,
+          "name": "SetStoreUpdateService",
+          "cpu_percent": 23.794774581239096
+        },
+        {
+          "pid": 608,
+          "name": "cfprefsd",
+          "cpu_percent": 7.785828918110666
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 1.5935811733743876,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.01602029199966637,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 699.1966093858799,
+      "maximum_process_percent": 80.81919989969506,
+      "top_processes": [
+        {
+          "pid": 5650,
+          "name": "node",
+          "cpu_percent": 80.81919989969506
+        },
+        {
+          "pid": 681,
+          "name": "corespotlightd",
+          "cpu_percent": 35.62919782367048
+        },
+        {
+          "pid": 7059,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 28.786700771264783
+        },
+        {
+          "pid": 757,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 25.774381592908643
+        },
+        {
+          "pid": 747,
+          "name": "Mail",
+          "cpu_percent": 9.914079900347346
+        }
+      ],
+      "new_or_exited_processes": 13,
+      "observer_cpu_percent": 1.7284751246603356,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.017996415999732562,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 711.3016292575423,
+      "maximum_process_percent": 81.11319905422917,
+      "top_processes": [
+        {
+          "pid": 5650,
+          "name": "node",
+          "cpu_percent": 81.11319905422917
+        },
+        {
+          "pid": 635,
+          "name": "cloudd",
+          "cpu_percent": 32.321870309058156
+        },
+        {
+          "pid": 636,
+          "name": "accountsd",
+          "cpu_percent": 26.781085516464685
+        },
+        {
+          "pid": 681,
+          "name": "corespotlightd",
+          "cpu_percent": 18.57809789001578
+        },
+        {
+          "pid": 757,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 14.233802727223082
+        }
+      ],
+      "new_or_exited_processes": 15,
+      "observer_cpu_percent": 2.0135401799642945,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.021044708999852446,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 704.7814289578201,
+      "maximum_process_percent": 82.36240403261952,
+      "top_processes": [
+        {
+          "pid": 5650,
+          "name": "node",
+          "cpu_percent": 82.36240403261952
+        },
+        {
+          "pid": 871,
+          "name": "duetexpertd",
+          "cpu_percent": 42.71982234392354
+        },
+        {
+          "pid": 757,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 37.281447315439706
+        },
+        {
+          "pid": 29647,
+          "name": "systemsettingsagent",
+          "cpu_percent": 32.1395275310441
+        },
+        {
+          "pid": 635,
+          "name": "cloudd",
+          "cpu_percent": 28.88761162391472
+        }
+      ],
+      "new_or_exited_processes": 14,
+      "observer_cpu_percent": 1.8436056690431228,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.020512667000275542,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 711.8992338990417,
+      "maximum_process_percent": 80.163427745777,
+      "top_processes": [
+        {
+          "pid": 5650,
+          "name": "node",
+          "cpu_percent": 80.163427745777
+        },
+        {
+          "pid": 757,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 40.821543090607925
+        },
+        {
+          "pid": 29637,
+          "name": "AssetMetrics",
+          "cpu_percent": 22.1526552198911
+        },
+        {
+          "pid": 7059,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 21.94103719109248
+        },
+        {
+          "pid": 871,
+          "name": "duetexpertd",
+          "cpu_percent": 19.6554790133089
+        }
+      ],
+      "new_or_exited_processes": 10,
+      "observer_cpu_percent": 1.901531098155651,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.019415792000017973,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 732.5816761797163,
+      "maximum_process_percent": 78.82891299825009,
+      "top_processes": [
+        {
+          "pid": 5650,
+          "name": "node",
+          "cpu_percent": 78.82891299825009
+        },
+        {
+          "pid": 7059,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 63.57711735032697
+        },
+        {
+          "pid": 681,
+          "name": "corespotlightd",
+          "cpu_percent": 25.765873416371274
+        },
+        {
+          "pid": 705,
+          "name": "deleted",
+          "cpu_percent": 23.891625530713288
+        },
+        {
+          "pid": 7010,
+          "name": "com.docker.backend",
+          "cpu_percent": 22.07498841433345
+        }
+      ],
+      "new_or_exited_processes": 10,
+      "observer_cpu_percent": 1.9234258692205761,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.020285208000132116,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 747.0298706709355,
+      "maximum_process_percent": 81.23118300414059,
+      "top_processes": [
+        {
+          "pid": 5650,
+          "name": "node",
+          "cpu_percent": 81.23118300414059
+        },
+        {
+          "pid": 757,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 71.89126924033899
+        },
+        {
+          "pid": 680,
+          "name": "Siri AI",
+          "cpu_percent": 52.27183596142068
+        },
+        {
+          "pid": 681,
+          "name": "corespotlightd",
+          "cpu_percent": 39.87389246788273
+        },
+        {
+          "pid": 29647,
+          "name": "systemsettingsagent",
+          "cpu_percent": 39.02565424624091
+        }
+      ],
+      "new_or_exited_processes": 3,
+      "observer_cpu_percent": 1.9809011641033698,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.01978033300019888,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 738.3077002644234,
+      "maximum_process_percent": 81.63568432331962,
+      "top_processes": [
+        {
+          "pid": 5650,
+          "name": "node",
+          "cpu_percent": 81.63568432331962
+        },
+        {
+          "pid": 757,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 74.10910380425663
+        },
+        {
+          "pid": 29647,
+          "name": "systemsettingsagent",
+          "cpu_percent": 54.238197140649376
+        },
+        {
+          "pid": 680,
+          "name": "Siri AI",
+          "cpu_percent": 44.89958627028815
+        },
+        {
+          "pid": 681,
+          "name": "corespotlightd",
+          "cpu_percent": 34.8905497071681
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 1.911395992522965,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.019791042000179004,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 748.1538193506117,
+      "maximum_process_percent": 81.21960988317088,
+      "top_processes": [
+        {
+          "pid": 5650,
+          "name": "node",
+          "cpu_percent": 81.21960988317088
+        },
+        {
+          "pid": 757,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 72.03269666596479
+        },
+        {
+          "pid": 29647,
+          "name": "systemsettingsagent",
+          "cpu_percent": 51.15600464859591
+        },
+        {
+          "pid": 681,
+          "name": "corespotlightd",
+          "cpu_percent": 38.25466828814077
+        },
+        {
+          "pid": 680,
+          "name": "Siri AI",
+          "cpu_percent": 36.23317932774595
+        }
+      ],
+      "new_or_exited_processes": 1,
+      "observer_cpu_percent": 1.8405459081119562,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.01859995799986791,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 735.9626276021014,
+      "maximum_process_percent": 81.35705863864341,
+      "top_processes": [
+        {
+          "pid": 5650,
+          "name": "node",
+          "cpu_percent": 81.35705863864341
+        },
+        {
+          "pid": 29647,
+          "name": "systemsettingsagent",
+          "cpu_percent": 67.25824590511297
+        },
+        {
+          "pid": 680,
+          "name": "Siri AI",
+          "cpu_percent": 61.26304847774778
+        },
+        {
+          "pid": 757,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 55.301477584625566
+        },
+        {
+          "pid": 681,
+          "name": "corespotlightd",
+          "cpu_percent": 53.348673760562505
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 1.8320306909157458,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.018444874999659078,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 798.5209936855665,
+      "maximum_process_percent": 82.31220552113093,
+      "top_processes": [
+        {
+          "pid": 5650,
+          "name": "node",
+          "cpu_percent": 82.31220552113093
+        },
+        {
+          "pid": 680,
+          "name": "Siri AI",
+          "cpu_percent": 72.0724211118794
+        },
+        {
+          "pid": 757,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 56.74116832678757
+        },
+        {
+          "pid": 681,
+          "name": "corespotlightd",
+          "cpu_percent": 56.41689647709085
+        },
+        {
+          "pid": 626,
+          "name": "BiomeAgent",
+          "cpu_percent": 40.607642965408225
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 1.7672854903662358,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.017895333000069513,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    }
+  ]
+}

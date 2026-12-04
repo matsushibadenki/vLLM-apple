@@ -1,0 +1,185 @@
+{
+  "passed": true,
+  "observations": [
+    {
+      "total_percent": 62.13154945690068,
+      "maximum_process_percent": 12.155362807027386,
+      "top_processes": [
+        {
+          "pid": 1136,
+          "name": "Brave Browser Helper (Aperitif)",
+          "cpu_percent": 12.155362807027386
+        },
+        {
+          "pid": 1271,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 6.853743838073636
+        },
+        {
+          "pid": 1426,
+          "name": "codex",
+          "cpu_percent": 3.803194111267361
+        },
+        {
+          "pid": 1728,
+          "name": "VTDecoderXPCService",
+          "cpu_percent": 3.074793648578432
+        },
+        {
+          "pid": 1093,
+          "name": "Brave Browser",
+          "cpu_percent": 1.062792844213415
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 3.9303339965079296,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.041111624999985,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 64.0597304399873,
+      "maximum_process_percent": 11.613537303020415,
+      "top_processes": [
+        {
+          "pid": 1136,
+          "name": "Brave Browser Helper (Aperitif)",
+          "cpu_percent": 11.613537303020415
+        },
+        {
+          "pid": 1271,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 5.818847830771641
+        },
+        {
+          "pid": 1013,
+          "name": "Creative Cloud UI Helper (Renderer)",
+          "cpu_percent": 2.4662942676940642
+        },
+        {
+          "pid": 1728,
+          "name": "VTDecoderXPCService",
+          "cpu_percent": 2.16445552635291
+        },
+        {
+          "pid": 1093,
+          "name": "Brave Browser",
+          "cpu_percent": 0.5934095683965451
+        }
+      ],
+      "new_or_exited_processes": 10,
+      "observer_cpu_percent": 3.896278022098536,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04032791700001326,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 58.287772823122104,
+      "maximum_process_percent": 11.37530261793337,
+      "top_processes": [
+        {
+          "pid": 1136,
+          "name": "Brave Browser Helper (Aperitif)",
+          "cpu_percent": 11.37530261793337
+        },
+        {
+          "pid": 1346,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 6.0543452299127845
+        },
+        {
+          "pid": 1271,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 5.904431371501318
+        },
+        {
+          "pid": 1728,
+          "name": "VTDecoderXPCService",
+          "cpu_percent": 2.101044499115961
+        },
+        {
+          "pid": 1119,
+          "name": "ChatGPT",
+          "cpu_percent": 1.536907532045931
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 3.9667294692255584,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.041109000000005835,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 69.02515113723408,
+      "maximum_process_percent": 12.096200636910192,
+      "top_processes": [
+        {
+          "pid": 1136,
+          "name": "Brave Browser Helper (Aperitif)",
+          "cpu_percent": 12.096200636910192
+        },
+        {
+          "pid": 949,
+          "name": "Adobe Crash Processor",
+          "cpu_percent": 7.104620756252979
+        },
+        {
+          "pid": 1271,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 6.622500016158789
+        },
+        {
+          "pid": 1426,
+          "name": "codex",
+          "cpu_percent": 4.162909932870955
+        },
+        {
+          "pid": 1728,
+          "name": "VTDecoderXPCService",
+          "cpu_percent": 2.6382701234137667
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 3.6492216903231514,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.03767637499998955,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 73.5344881161333,
+      "maximum_process_percent": 11.501921597513789,
+      "top_processes": [
+        {
+          "pid": 1136,
+          "name": "Brave Browser Helper (Aperitif)",
+          "cpu_percent": 11.501921597513789
+        },
+        {
+          "pid": 1271,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 6.293384798866991
+        },
+        {
+          "pid": 949,
+          "name": "Adobe Crash Processor",
+          "cpu_percent": 4.106196376192197
+        },
+        {
+          "pid": 1728,
+          "name": "VTDecoderXPCService",
+          "cpu_percent": 2.1750256273421797
+        },
+        {
+          "pid": 789,
+          "name": "Slack Helper (Renderer)",
+          "cpu_percent": 1.2163223170100999
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.020240098545928,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04166987499999664,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    }
+  ]
+}

@@ -1,0 +1,437 @@
+{
+  "passed": false,
+  "observations": [
+    {
+      "total_percent": 242.26265552370072,
+      "maximum_process_percent": 100.66923314304044,
+      "top_processes": [
+        {
+          "pid": 54991,
+          "name": "Adobe Photoshop 2027",
+          "cpu_percent": 100.66923314304044
+        },
+        {
+          "pid": 57354,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 41.151402924563605
+        },
+        {
+          "pid": 57124,
+          "name": "Codex (Aperitif)",
+          "cpu_percent": 8.617995102987184
+        },
+        {
+          "pid": 57088,
+          "name": "ChatGPT",
+          "cpu_percent": 5.489645415989794
+        },
+        {
+          "pid": 48330,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 4.264542160401742
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 2.8177813664718396,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.028992125000513624,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 252.19947356063574,
+      "maximum_process_percent": 100.21051838005187,
+      "top_processes": [
+        {
+          "pid": 54991,
+          "name": "Adobe Photoshop 2027",
+          "cpu_percent": 100.21051838005187
+        },
+        {
+          "pid": 57354,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 36.55398732043361
+        },
+        {
+          "pid": 61727,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 16.80377743561357
+        },
+        {
+          "pid": 57124,
+          "name": "Codex (Aperitif)",
+          "cpu_percent": 11.816366566883776
+        },
+        {
+          "pid": 57088,
+          "name": "ChatGPT",
+          "cpu_percent": 5.535632303232584
+        }
+      ],
+      "new_or_exited_processes": 1,
+      "observer_cpu_percent": 3.5974580605914257,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.03742233299999498,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 339.32369469408934,
+      "maximum_process_percent": 117.91191298081634,
+      "top_processes": [
+        {
+          "pid": 57354,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 117.91191298081634
+        },
+        {
+          "pid": 54991,
+          "name": "Adobe Photoshop 2027",
+          "cpu_percent": 88.268349162736
+        },
+        {
+          "pid": 1285,
+          "name": "trustd",
+          "cpu_percent": 9.485955406897306
+        },
+        {
+          "pid": 57088,
+          "name": "ChatGPT",
+          "cpu_percent": 9.280471952819376
+        },
+        {
+          "pid": 48330,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 8.595464667883771
+        }
+      ],
+      "new_or_exited_processes": 5,
+      "observer_cpu_percent": 4.497232349720828,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.08383512499858625,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 492.6169441177485,
+      "maximum_process_percent": 91.54928672235722,
+      "top_processes": [
+        {
+          "pid": 54991,
+          "name": "Adobe Photoshop 2027",
+          "cpu_percent": 91.54928672235722
+        },
+        {
+          "pid": 57354,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 56.29745438185793
+        },
+        {
+          "pid": 1285,
+          "name": "trustd",
+          "cpu_percent": 33.097182236303965
+        },
+        {
+          "pid": 4429,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 25.7513525478975
+        },
+        {
+          "pid": 57088,
+          "name": "ChatGPT",
+          "cpu_percent": 17.650247969944534
+        }
+      ],
+      "new_or_exited_processes": 6,
+      "observer_cpu_percent": 2.8212543301253206,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.028803417000744957,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 536.5816657629766,
+      "maximum_process_percent": 88.04241860679096,
+      "top_processes": [
+        {
+          "pid": 4429,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 88.04241860679096
+        },
+        {
+          "pid": 54991,
+          "name": "Adobe Photoshop 2027",
+          "cpu_percent": 84.1484471438635
+        },
+        {
+          "pid": 57354,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 52.88045466169959
+        },
+        {
+          "pid": 4392,
+          "name": "com.docker.backend",
+          "cpu_percent": 23.53259822583696
+        },
+        {
+          "pid": 57088,
+          "name": "ChatGPT",
+          "cpu_percent": 22.332033738173823
+        }
+      ],
+      "new_or_exited_processes": 12,
+      "observer_cpu_percent": 3.755493687910507,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.05257979100133525,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 479.9196842848237,
+      "maximum_process_percent": 94.732106006087,
+      "top_processes": [
+        {
+          "pid": 54991,
+          "name": "Adobe Photoshop 2027",
+          "cpu_percent": 94.732106006087
+        },
+        {
+          "pid": 859,
+          "name": "duetexpertd",
+          "cpu_percent": 88.70587479499073
+        },
+        {
+          "pid": 57354,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 41.467634457512446
+        },
+        {
+          "pid": 1285,
+          "name": "trustd",
+          "cpu_percent": 27.932700509928946
+        },
+        {
+          "pid": 57363,
+          "name": "codex",
+          "cpu_percent": 17.05191893690046
+        }
+      ],
+      "new_or_exited_processes": 5,
+      "observer_cpu_percent": 4.67838683144779,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04884029099775944,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 395.8302631704928,
+      "maximum_process_percent": 95.74418217760329,
+      "top_processes": [
+        {
+          "pid": 54991,
+          "name": "Adobe Photoshop 2027",
+          "cpu_percent": 95.74418217760329
+        },
+        {
+          "pid": 859,
+          "name": "duetexpertd",
+          "cpu_percent": 94.12126405928778
+        },
+        {
+          "pid": 4473,
+          "name": "Docker Desktop Helper (Renderer)",
+          "cpu_percent": 48.187370088389955
+        },
+        {
+          "pid": 57354,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 25.35370285737562
+        },
+        {
+          "pid": 4429,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 22.861421366999583
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 2.4765683937089067,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.024605832993984222,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 371.87263387029213,
+      "maximum_process_percent": 96.225648738431,
+      "top_processes": [
+        {
+          "pid": 54991,
+          "name": "Adobe Photoshop 2027",
+          "cpu_percent": 96.225648738431
+        },
+        {
+          "pid": 859,
+          "name": "duetexpertd",
+          "cpu_percent": 94.88795982199454
+        },
+        {
+          "pid": 4429,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 26.328404447659583
+        },
+        {
+          "pid": 57354,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 23.732184536302626
+        },
+        {
+          "pid": 85326,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 16.684427830798157
+        }
+      ],
+      "new_or_exited_processes": 1,
+      "observer_cpu_percent": 2.249614314894316,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.022646417004580144,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 327.4813402848532,
+      "maximum_process_percent": 98.16876435966994,
+      "top_processes": [
+        {
+          "pid": 54991,
+          "name": "Adobe Photoshop 2027",
+          "cpu_percent": 98.16876435966994
+        },
+        {
+          "pid": 859,
+          "name": "duetexpertd",
+          "cpu_percent": 97.4456979619332
+        },
+        {
+          "pid": 57354,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 25.525989992138996
+        },
+        {
+          "pid": 85326,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 25.138444310973362
+        },
+        {
+          "pid": 4429,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 8.686321247314797
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 2.627091741638383,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.02672358300333144,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 286.52519682459763,
+      "maximum_process_percent": 99.90569236100009,
+      "top_processes": [
+        {
+          "pid": 54991,
+          "name": "Adobe Photoshop 2027",
+          "cpu_percent": 99.90569236100009
+        },
+        {
+          "pid": 57354,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 39.43994243986469
+        },
+        {
+          "pid": 859,
+          "name": "duetexpertd",
+          "cpu_percent": 7.620517061853476
+        },
+        {
+          "pid": 1285,
+          "name": "trustd",
+          "cpu_percent": 7.492451140367842
+        },
+        {
+          "pid": 57088,
+          "name": "ChatGPT",
+          "cpu_percent": 6.467725524014113
+        }
+      ],
+      "new_or_exited_processes": 4,
+      "observer_cpu_percent": 2.676208064135442,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.027670207993651275,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 380.2307054635084,
+      "maximum_process_percent": 125.89251051673511,
+      "top_processes": [
+        {
+          "pid": 57354,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 125.89251051673511
+        },
+        {
+          "pid": 54991,
+          "name": "Adobe Photoshop 2027",
+          "cpu_percent": 100.5780301927217
+        },
+        {
+          "pid": 1285,
+          "name": "trustd",
+          "cpu_percent": 19.515641668275254
+        },
+        {
+          "pid": 57124,
+          "name": "Codex (Aperitif)",
+          "cpu_percent": 7.69858089022303
+        },
+        {
+          "pid": 57088,
+          "name": "ChatGPT",
+          "cpu_percent": 5.766820528216094
+        }
+      ],
+      "new_or_exited_processes": 4,
+      "observer_cpu_percent": 2.972910781858328,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.03079375000379514,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 283.8596570143048,
+      "maximum_process_percent": 99.57579974979359,
+      "top_processes": [
+        {
+          "pid": 54991,
+          "name": "Adobe Photoshop 2027",
+          "cpu_percent": 99.57579974979359
+        },
+        {
+          "pid": 57354,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 26.35351239019526
+        },
+        {
+          "pid": 57124,
+          "name": "Codex (Aperitif)",
+          "cpu_percent": 10.18670725115676
+        },
+        {
+          "pid": 57088,
+          "name": "ChatGPT",
+          "cpu_percent": 4.386244837728818
+        },
+        {
+          "pid": 4429,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 3.9810476671370516
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.907868371295988,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.05135166699619731,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    }
+  ]
+}

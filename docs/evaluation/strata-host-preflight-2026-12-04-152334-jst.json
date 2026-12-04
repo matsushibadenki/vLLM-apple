@@ -1,0 +1,437 @@
+{
+  "passed": false,
+  "observations": [
+    {
+      "total_percent": 493.7800344133564,
+      "maximum_process_percent": 94.83794311001928,
+      "top_processes": [
+        {
+          "pid": 35619,
+          "name": "Adobe Illustrator",
+          "cpu_percent": 94.83794311001928
+        },
+        {
+          "pid": 67074,
+          "name": "xcodebuild",
+          "cpu_percent": 94.09191603294536
+        },
+        {
+          "pid": 39619,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 93.51650810858682
+        },
+        {
+          "pid": 30048,
+          "name": "Brave Browser",
+          "cpu_percent": 49.67572352655993
+        },
+        {
+          "pid": 643,
+          "name": "MenuBarAgent",
+          "cpu_percent": 7.757085267262107
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 1.9186510235448546,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.019725208996533183,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 624.2756104236117,
+      "maximum_process_percent": 129.53730453262025,
+      "top_processes": [
+        {
+          "pid": 7059,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 129.53730453262025
+        },
+        {
+          "pid": 35619,
+          "name": "Adobe Illustrator",
+          "cpu_percent": 82.55053656237008
+        },
+        {
+          "pid": 39619,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 82.15251159621877
+        },
+        {
+          "pid": 30048,
+          "name": "Brave Browser",
+          "cpu_percent": 58.25119166468092
+        },
+        {
+          "pid": 67074,
+          "name": "xcodebuild",
+          "cpu_percent": 35.098231267469274
+        }
+      ],
+      "new_or_exited_processes": 5,
+      "observer_cpu_percent": 2.785692764449878,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.02994441600094433,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 677.7357912769902,
+      "maximum_process_percent": 110.28213867419392,
+      "top_processes": [
+        {
+          "pid": 30048,
+          "name": "Brave Browser",
+          "cpu_percent": 110.28213867419392
+        },
+        {
+          "pid": 35619,
+          "name": "Adobe Illustrator",
+          "cpu_percent": 80.91781668773119
+        },
+        {
+          "pid": 39619,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 80.56078931271811
+        },
+        {
+          "pid": 67089,
+          "name": "SWBBuildService",
+          "cpu_percent": 25.933432953816027
+        },
+        {
+          "pid": 757,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 23.60469975215744
+        }
+      ],
+      "new_or_exited_processes": 4,
+      "observer_cpu_percent": 3.48571152238995,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.03631600000153412,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 830.117665417808,
+      "maximum_process_percent": 138.7204467592003,
+      "top_processes": [
+        {
+          "pid": 30048,
+          "name": "Brave Browser",
+          "cpu_percent": 138.7204467592003
+        },
+        {
+          "pid": 50793,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 90.46423540734926
+        },
+        {
+          "pid": 39619,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 60.531354369086635
+        },
+        {
+          "pid": 35619,
+          "name": "Adobe Illustrator",
+          "cpu_percent": 56.94173831381769
+        },
+        {
+          "pid": 757,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 26.745373604023747
+        }
+      ],
+      "new_or_exited_processes": 32,
+      "observer_cpu_percent": 4.827640191931944,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.05898229200101923,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 963.0229021006387,
+      "maximum_process_percent": 125.23977626307546,
+      "top_processes": [
+        {
+          "pid": 30048,
+          "name": "Brave Browser",
+          "cpu_percent": 125.23977626307546
+        },
+        {
+          "pid": 67106,
+          "name": "SpringBoard",
+          "cpu_percent": 76.86449930010467
+        },
+        {
+          "pid": 7059,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 41.36909956426484
+        },
+        {
+          "pid": 67107,
+          "name": "logd",
+          "cpu_percent": 32.629904541141514
+        },
+        {
+          "pid": 67123,
+          "name": "syslogd",
+          "cpu_percent": 30.28534673095655
+        }
+      ],
+      "new_or_exited_processes": 18,
+      "observer_cpu_percent": 5.697378741705698,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.06781591600156389,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 989.2000445818799,
+      "maximum_process_percent": 134.6738304897388,
+      "top_processes": [
+        {
+          "pid": 30048,
+          "name": "Brave Browser",
+          "cpu_percent": 134.6738304897388
+        },
+        {
+          "pid": 67106,
+          "name": "SpringBoard",
+          "cpu_percent": 70.82354597344212
+        },
+        {
+          "pid": 67128,
+          "name": "sharingd",
+          "cpu_percent": 39.98010749079875
+        },
+        {
+          "pid": 39619,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 33.531263029757675
+        },
+        {
+          "pid": 67130,
+          "name": "locationd",
+          "cpu_percent": 32.51058231487466
+        }
+      ],
+      "new_or_exited_processes": 6,
+      "observer_cpu_percent": 5.960829290405717,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.08030525000140187,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 995.1280000589887,
+      "maximum_process_percent": 115.37046129908201,
+      "top_processes": [
+        {
+          "pid": 30048,
+          "name": "Brave Browser",
+          "cpu_percent": 115.37046129908201
+        },
+        {
+          "pid": 67106,
+          "name": "SpringBoard",
+          "cpu_percent": 38.57457755210407
+        },
+        {
+          "pid": 67151,
+          "name": "containermanagerd",
+          "cpu_percent": 30.925933494258278
+        },
+        {
+          "pid": 67127,
+          "name": "backboardd",
+          "cpu_percent": 27.64388468621148
+        },
+        {
+          "pid": 7059,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 26.675737587005724
+        }
+      ],
+      "new_or_exited_processes": 16,
+      "observer_cpu_percent": 6.1889007916984715,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.08744266599751427,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 1018.9130662079178,
+      "maximum_process_percent": 97.68063039394549,
+      "top_processes": [
+        {
+          "pid": 30048,
+          "name": "Brave Browser",
+          "cpu_percent": 97.68063039394549
+        },
+        {
+          "pid": 67165,
+          "name": "chronod",
+          "cpu_percent": 85.37141584857547
+        },
+        {
+          "pid": 67122,
+          "name": "identityservicesd",
+          "cpu_percent": 81.30309526261209
+        },
+        {
+          "pid": 50793,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 53.80225400844024
+        },
+        {
+          "pid": 67103,
+          "name": "launchd_sim",
+          "cpu_percent": 31.223783275524912
+        }
+      ],
+      "new_or_exited_processes": 6,
+      "observer_cpu_percent": 5.501943257331769,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.061974292002560105,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 971.2447143765461,
+      "maximum_process_percent": 102.70847718686055,
+      "top_processes": [
+        {
+          "pid": 30048,
+          "name": "Brave Browser",
+          "cpu_percent": 102.70847718686055
+        },
+        {
+          "pid": 67106,
+          "name": "SpringBoard",
+          "cpu_percent": 44.26995176759346
+        },
+        {
+          "pid": 67130,
+          "name": "locationd",
+          "cpu_percent": 42.68692100331475
+        },
+        {
+          "pid": 67120,
+          "name": "biomed",
+          "cpu_percent": 40.5916903540717
+        },
+        {
+          "pid": 7059,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 36.61295605850831
+        }
+      ],
+      "new_or_exited_processes": 10,
+      "observer_cpu_percent": 6.361301312116547,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.10237745799895492,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 996.5858542667704,
+      "maximum_process_percent": 93.56805135644892,
+      "top_processes": [
+        {
+          "pid": 30048,
+          "name": "Brave Browser",
+          "cpu_percent": 93.56805135644892
+        },
+        {
+          "pid": 67176,
+          "name": "callservicesd",
+          "cpu_percent": 59.46943030143722
+        },
+        {
+          "pid": 67106,
+          "name": "SpringBoard",
+          "cpu_percent": 58.65649039541017
+        },
+        {
+          "pid": 67163,
+          "name": "liveactivitiesd",
+          "cpu_percent": 52.03931412829743
+        },
+        {
+          "pid": 67178,
+          "name": "linkd",
+          "cpu_percent": 40.45272581986269
+        }
+      ],
+      "new_or_exited_processes": 6,
+      "observer_cpu_percent": 6.503936591029105,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.10453504200268071,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 1016.8279977053952,
+      "maximum_process_percent": 139.14741215658185,
+      "top_processes": [
+        {
+          "pid": 50793,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 139.14741215658185
+        },
+        {
+          "pid": 30048,
+          "name": "Brave Browser",
+          "cpu_percent": 83.12683104306568
+        },
+        {
+          "pid": 35619,
+          "name": "Adobe Illustrator",
+          "cpu_percent": 54.93787884249655
+        },
+        {
+          "pid": 67165,
+          "name": "chronod",
+          "cpu_percent": 54.301960129004726
+        },
+        {
+          "pid": 67163,
+          "name": "liveactivitiesd",
+          "cpu_percent": 31.68256726083344
+        }
+      ],
+      "new_or_exited_processes": 7,
+      "observer_cpu_percent": 6.896201765884487,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.08476879199952236,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 1001.8734434275561,
+      "maximum_process_percent": 132.416902581646,
+      "top_processes": [
+        {
+          "pid": 7059,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 132.416902581646
+        },
+        {
+          "pid": 30048,
+          "name": "Brave Browser",
+          "cpu_percent": 77.47373380689457
+        },
+        {
+          "pid": 67178,
+          "name": "linkd",
+          "cpu_percent": 66.35286853660973
+        },
+        {
+          "pid": 67106,
+          "name": "SpringBoard",
+          "cpu_percent": 63.85203020495418
+        },
+        {
+          "pid": 67148,
+          "name": "diagnosticd",
+          "cpu_percent": 26.535209687714566
+        }
+      ],
+      "new_or_exited_processes": 7,
+      "observer_cpu_percent": 6.2342195312455795,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.08131124999999884,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    }
+  ]
+}

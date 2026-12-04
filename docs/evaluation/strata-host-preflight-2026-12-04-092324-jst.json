@@ -1,0 +1,113 @@
+{
+  "passed": true,
+  "observations": [
+    {
+      "total_percent": 124.01540242466379,
+      "maximum_process_percent": 13.143673021375273,
+      "top_processes": [
+        {
+          "pid": 643,
+          "name": "MenuBarAgent",
+          "cpu_percent": 13.143673021375273
+        },
+        {
+          "pid": 5878,
+          "name": "CotEditor",
+          "cpu_percent": 7.229597285216501
+        },
+        {
+          "pid": 757,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 6.791795612041222
+        },
+        {
+          "pid": 88311,
+          "name": "Claude",
+          "cpu_percent": 6.39671830249865
+        },
+        {
+          "pid": 34701,
+          "name": "Antigravity IDE Helper (GPU)",
+          "cpu_percent": 4.885147052585371
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 3.410443562957887,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.035142124999765656,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 67.71515212286738,
+      "maximum_process_percent": 5.061061752162141,
+      "top_processes": [
+        {
+          "pid": 5878,
+          "name": "CotEditor",
+          "cpu_percent": 5.061061752162141
+        },
+        {
+          "pid": 34701,
+          "name": "Antigravity IDE Helper (GPU)",
+          "cpu_percent": 4.497744933310638
+        },
+        {
+          "pid": 7059,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 3.0626933840342736
+        },
+        {
+          "pid": 34890,
+          "name": "Antigravity IDE Helper (Renderer)",
+          "cpu_percent": 2.9487213438931574
+        },
+        {
+          "pid": 30048,
+          "name": "Brave Browser",
+          "cpu_percent": 2.423199880257662
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.093130685889872,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04307174999939889,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 99.40678523004476,
+      "maximum_process_percent": 30.1807074847805,
+      "top_processes": [
+        {
+          "pid": 7059,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 30.1807074847805
+        },
+        {
+          "pid": 34701,
+          "name": "Antigravity IDE Helper (GPU)",
+          "cpu_percent": 4.989205140000453
+        },
+        {
+          "pid": 5878,
+          "name": "CotEditor",
+          "cpu_percent": 3.3149379484208334
+        },
+        {
+          "pid": 34890,
+          "name": "Antigravity IDE Helper (Renderer)",
+          "cpu_percent": 3.1298272209696876
+        },
+        {
+          "pid": 29758,
+          "name": "AMPLibraryAgent",
+          "cpu_percent": 2.11752357625454
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.3108138572099985,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04533962499954214,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    }
+  ]
+}

@@ -1,0 +1,437 @@
+{
+  "passed": false,
+  "observations": [
+    {
+      "total_percent": 488.6273862443846,
+      "maximum_process_percent": 54.65668973811437,
+      "top_processes": [
+        {
+          "pid": 3113,
+          "name": "Preview",
+          "cpu_percent": 54.65668973811437
+        },
+        {
+          "pid": 690,
+          "name": "fontd",
+          "cpu_percent": 47.104024148378
+        },
+        {
+          "pid": 734,
+          "name": "mediaanalysisd",
+          "cpu_percent": 43.17203994858832
+        },
+        {
+          "pid": 795,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 27.36967784079388
+        },
+        {
+          "pid": 3122,
+          "name": "systemsettingsagent",
+          "cpu_percent": 25.005247273283278
+        }
+      ],
+      "new_or_exited_processes": 9,
+      "observer_cpu_percent": 4.444673560588841,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.05505091699978948,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 689.1557851005266,
+      "maximum_process_percent": 80.56671746468166,
+      "top_processes": [
+        {
+          "pid": 687,
+          "name": "Siri AI",
+          "cpu_percent": 80.56671746468166
+        },
+        {
+          "pid": 3122,
+          "name": "systemsettingsagent",
+          "cpu_percent": 78.37481908122022
+        },
+        {
+          "pid": 3145,
+          "name": "com.apple.appkit.xpc.openAndSavePanelService",
+          "cpu_percent": 73.11856983539754
+        },
+        {
+          "pid": 795,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 64.00865406183034
+        },
+        {
+          "pid": 691,
+          "name": "corespotlightd",
+          "cpu_percent": 57.892673234026006
+        }
+      ],
+      "new_or_exited_processes": 4,
+      "observer_cpu_percent": 3.7384904023417147,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.08248491700010163,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 493.13330155880215,
+      "maximum_process_percent": 103.8144074122414,
+      "top_processes": [
+        {
+          "pid": 687,
+          "name": "Siri AI",
+          "cpu_percent": 103.8144074122414
+        },
+        {
+          "pid": 3113,
+          "name": "Preview",
+          "cpu_percent": 55.969123290366625
+        },
+        {
+          "pid": 795,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 26.58473936585595
+        },
+        {
+          "pid": 690,
+          "name": "fontd",
+          "cpu_percent": 20.95029498491578
+        },
+        {
+          "pid": 3122,
+          "name": "systemsettingsagent",
+          "cpu_percent": 18.58288500185872
+        }
+      ],
+      "new_or_exited_processes": 4,
+      "observer_cpu_percent": 4.224104463165231,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.0449826659998962,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 478.9157497940862,
+      "maximum_process_percent": 93.14778149305567,
+      "top_processes": [
+        {
+          "pid": 687,
+          "name": "Siri AI",
+          "cpu_percent": 93.14778149305567
+        },
+        {
+          "pid": 795,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 67.0109863757597
+        },
+        {
+          "pid": 3122,
+          "name": "systemsettingsagent",
+          "cpu_percent": 32.429631001295746
+        },
+        {
+          "pid": 786,
+          "name": "duetexpertd",
+          "cpu_percent": 26.472930118218095
+        },
+        {
+          "pid": 691,
+          "name": "corespotlightd",
+          "cpu_percent": 24.755133821711652
+        }
+      ],
+      "new_or_exited_processes": 5,
+      "observer_cpu_percent": 4.465643827485146,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04667674999996052,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 326.1033014605172,
+      "maximum_process_percent": 47.2359206411584,
+      "top_processes": [
+        {
+          "pid": 795,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 47.2359206411584
+        },
+        {
+          "pid": 687,
+          "name": "Siri AI",
+          "cpu_percent": 37.51390453760553
+        },
+        {
+          "pid": 3122,
+          "name": "systemsettingsagent",
+          "cpu_percent": 31.638243506069152
+        },
+        {
+          "pid": 691,
+          "name": "corespotlightd",
+          "cpu_percent": 14.802456791743131
+        },
+        {
+          "pid": 669,
+          "name": "linkd",
+          "cpu_percent": 11.799976675650106
+        }
+      ],
+      "new_or_exited_processes": 5,
+      "observer_cpu_percent": 4.50782907573749,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04937208399996962,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 244.59331008747793,
+      "maximum_process_percent": 81.29907247267543,
+      "top_processes": [
+        {
+          "pid": 3168,
+          "name": "MouseIntentsExtension",
+          "cpu_percent": 81.29907247267543
+        },
+        {
+          "pid": 795,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 14.755324222947682
+        },
+        {
+          "pid": 3113,
+          "name": "Preview",
+          "cpu_percent": 14.101195295149624
+        },
+        {
+          "pid": 651,
+          "name": "MenuBarAgent",
+          "cpu_percent": 13.108672569742302
+        },
+        {
+          "pid": 1741,
+          "name": "Codex (Aperitif)",
+          "cpu_percent": 8.267148810523347
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 4.389596789832356,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.0451894169998468,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 474.6502675673362,
+      "maximum_process_percent": 58.487747094410814,
+      "top_processes": [
+        {
+          "pid": 795,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 58.487747094410814
+        },
+        {
+          "pid": 3079,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 41.853955448808534
+        },
+        {
+          "pid": 1256,
+          "name": "Brave Browser",
+          "cpu_percent": 37.42053208962226
+        },
+        {
+          "pid": 687,
+          "name": "Siri AI",
+          "cpu_percent": 31.564568564122414
+        },
+        {
+          "pid": 3122,
+          "name": "systemsettingsagent",
+          "cpu_percent": 25.14558716816127
+        }
+      ],
+      "new_or_exited_processes": 11,
+      "observer_cpu_percent": 7.912755760281768,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.1509917079999923,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 668.9647639247962,
+      "maximum_process_percent": 64.78746644008048,
+      "top_processes": [
+        {
+          "pid": 795,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 64.78746644008048
+        },
+        {
+          "pid": 1256,
+          "name": "Brave Browser",
+          "cpu_percent": 50.33325342126034
+        },
+        {
+          "pid": 1264,
+          "name": "Brave Browser Helper (Aperitif)",
+          "cpu_percent": 37.100317722522554
+        },
+        {
+          "pid": 687,
+          "name": "Siri AI",
+          "cpu_percent": 28.502585889484855
+        },
+        {
+          "pid": 690,
+          "name": "fontd",
+          "cpu_percent": 23.879945601345252
+        }
+      ],
+      "new_or_exited_processes": 11,
+      "observer_cpu_percent": 4.117584470201647,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.041878291999864814,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 671.0014708497077,
+      "maximum_process_percent": 134.34603713242302,
+      "top_processes": [
+        {
+          "pid": 3180,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 134.34603713242302
+        },
+        {
+          "pid": 795,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 67.26670552318835
+        },
+        {
+          "pid": 1256,
+          "name": "Brave Browser",
+          "cpu_percent": 60.571120953849736
+        },
+        {
+          "pid": 3181,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 50.44828020952523
+        },
+        {
+          "pid": 687,
+          "name": "Siri AI",
+          "cpu_percent": 50.144756662475025
+        }
+      ],
+      "new_or_exited_processes": 3,
+      "observer_cpu_percent": 6.5654001828967194,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.1032838339999671,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 618.6723821105589,
+      "maximum_process_percent": 100.0823026723331,
+      "top_processes": [
+        {
+          "pid": 687,
+          "name": "Siri AI",
+          "cpu_percent": 100.0823026723331
+        },
+        {
+          "pid": 795,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 95.62872071531584
+        },
+        {
+          "pid": 3180,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 54.108821420904675
+        },
+        {
+          "pid": 3122,
+          "name": "systemsettingsagent",
+          "cpu_percent": 38.257116909253014
+        },
+        {
+          "pid": 1256,
+          "name": "Brave Browser",
+          "cpu_percent": 28.651181785124923
+        }
+      ],
+      "new_or_exited_processes": 3,
+      "observer_cpu_percent": 5.401100396610544,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.05921200000011595,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 476.417736426061,
+      "maximum_process_percent": 79.9510477460682,
+      "top_processes": [
+        {
+          "pid": 795,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 79.9510477460682
+        },
+        {
+          "pid": 687,
+          "name": "Siri AI",
+          "cpu_percent": 48.79642686697001
+        },
+        {
+          "pid": 3122,
+          "name": "systemsettingsagent",
+          "cpu_percent": 31.019837281554306
+        },
+        {
+          "pid": 1256,
+          "name": "Brave Browser",
+          "cpu_percent": 21.47197575668057
+        },
+        {
+          "pid": 1309,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 20.20302773889901
+        }
+      ],
+      "new_or_exited_processes": 5,
+      "observer_cpu_percent": 4.56883510535649,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.05020454099985727,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 317.15856586840874,
+      "maximum_process_percent": 47.238804877540815,
+      "top_processes": [
+        {
+          "pid": 3168,
+          "name": "MouseIntentsExtension",
+          "cpu_percent": 47.238804877540815
+        },
+        {
+          "pid": 795,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 37.422966112905655
+        },
+        {
+          "pid": 3180,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 33.51912935662284
+        },
+        {
+          "pid": 3122,
+          "name": "systemsettingsagent",
+          "cpu_percent": 23.56992761886085
+        },
+        {
+          "pid": 687,
+          "name": "Siri AI",
+          "cpu_percent": 13.511428631659115
+        }
+      ],
+      "new_or_exited_processes": 1,
+      "observer_cpu_percent": 3.9905469500082815,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04130862499982868,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    }
+  ]
+}

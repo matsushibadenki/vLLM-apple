@@ -1,0 +1,437 @@
+{
+  "passed": false,
+  "observations": [
+    {
+      "total_percent": 408.8170293801663,
+      "maximum_process_percent": 89.54150622506575,
+      "top_processes": [
+        {
+          "pid": 30463,
+          "name": "XProtectRemediatorPirrit",
+          "cpu_percent": 89.54150622506575
+        },
+        {
+          "pid": 7059,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 72.98987771358337
+        },
+        {
+          "pid": 7010,
+          "name": "com.docker.backend",
+          "cpu_percent": 28.490443350459103
+        },
+        {
+          "pid": 1781,
+          "name": "codex",
+          "cpu_percent": 4.491964273190661
+        },
+        {
+          "pid": 30117,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 2.415408255217977
+        }
+      ],
+      "new_or_exited_processes": 4,
+      "observer_cpu_percent": 2.6145966392545237,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.026998916997399647,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 388.5629016511413,
+      "maximum_process_percent": 96.5640066401293,
+      "top_processes": [
+        {
+          "pid": 30463,
+          "name": "XProtectRemediatorPirrit",
+          "cpu_percent": 96.5640066401293
+        },
+        {
+          "pid": 7059,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 25.446134162012218
+        },
+        {
+          "pid": 30117,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 2.5183995914635893
+        },
+        {
+          "pid": 7010,
+          "name": "com.docker.backend",
+          "cpu_percent": 1.2217514746645004
+        },
+        {
+          "pid": 9687,
+          "name": "Adobe Photoshop 2027",
+          "cpu_percent": 1.1628483863330255
+        }
+      ],
+      "new_or_exited_processes": 1,
+      "observer_cpu_percent": 3.776996733752688,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.039664291998633416,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 364.243248393506,
+      "maximum_process_percent": 90.24953605937026,
+      "top_processes": [
+        {
+          "pid": 30463,
+          "name": "XProtectRemediatorPirrit",
+          "cpu_percent": 90.24953605937026
+        },
+        {
+          "pid": 7123,
+          "name": "Docker Desktop Helper (Renderer)",
+          "cpu_percent": 49.604289701265905
+        },
+        {
+          "pid": 7059,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 9.19938986877912
+        },
+        {
+          "pid": 7010,
+          "name": "com.docker.backend",
+          "cpu_percent": 3.9546157667770507
+        },
+        {
+          "pid": 30117,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 2.8452042514205544
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 3.944054804816534,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.041092708001087885,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 291.1357144082225,
+      "maximum_process_percent": 92.27393098642516,
+      "top_processes": [
+        {
+          "pid": 30463,
+          "name": "XProtectRemediatorPirrit",
+          "cpu_percent": 92.27393098642516
+        },
+        {
+          "pid": 30117,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 2.414601217973995
+        },
+        {
+          "pid": 7059,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 2.39433665001063
+        },
+        {
+          "pid": 647,
+          "name": "Finder",
+          "cpu_percent": 1.331615939608429
+        },
+        {
+          "pid": 9687,
+          "name": "Adobe Photoshop 2027",
+          "cpu_percent": 0.7677153646521507
+        }
+      ],
+      "new_or_exited_processes": 1,
+      "observer_cpu_percent": 3.8821231147644455,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.040655374999914784,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 287.72848823595933,
+      "maximum_process_percent": 64.26026052186852,
+      "top_processes": [
+        {
+          "pid": 634,
+          "name": "tccd",
+          "cpu_percent": 64.26026052186852
+        },
+        {
+          "pid": 30463,
+          "name": "XProtectRemediatorPirrit",
+          "cpu_percent": 23.642454723390294
+        },
+        {
+          "pid": 7059,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 22.161204600820753
+        },
+        {
+          "pid": 1110,
+          "name": "trustd",
+          "cpu_percent": 2.944368923738817
+        },
+        {
+          "pid": 30117,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 2.3208091329322973
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 2.854794714989432,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.028805416000977857,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 360.67334840270996,
+      "maximum_process_percent": 82.91501640088131,
+      "top_processes": [
+        {
+          "pid": 634,
+          "name": "tccd",
+          "cpu_percent": 82.91501640088131
+        },
+        {
+          "pid": 24301,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 55.6386287264992
+        },
+        {
+          "pid": 30463,
+          "name": "XProtectRemediatorPirrit",
+          "cpu_percent": 7.7462678728893515
+        },
+        {
+          "pid": 1110,
+          "name": "trustd",
+          "cpu_percent": 4.971864603050587
+        },
+        {
+          "pid": 622,
+          "name": "CoreServicesUIAgent",
+          "cpu_percent": 3.147241408935692
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 2.856549077515471,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.029482833000656683,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 259.73979123489323,
+      "maximum_process_percent": 82.33467246041198,
+      "top_processes": [
+        {
+          "pid": 634,
+          "name": "tccd",
+          "cpu_percent": 82.33467246041198
+        },
+        {
+          "pid": 30463,
+          "name": "XProtectRemediatorPirrit",
+          "cpu_percent": 8.177799967902825
+        },
+        {
+          "pid": 1110,
+          "name": "trustd",
+          "cpu_percent": 5.59174902884028
+        },
+        {
+          "pid": 853,
+          "name": "Creative Cloud Content Manager.node",
+          "cpu_percent": 3.1085904486745553
+        },
+        {
+          "pid": 622,
+          "name": "CoreServicesUIAgent",
+          "cpu_percent": 2.642422554556215
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 2.8407236879719493,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.02926612500232295,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 334.03237581744463,
+      "maximum_process_percent": 81.80110418774917,
+      "top_processes": [
+        {
+          "pid": 634,
+          "name": "tccd",
+          "cpu_percent": 81.80110418774917
+        },
+        {
+          "pid": 30463,
+          "name": "XProtectRemediatorPirrit",
+          "cpu_percent": 7.7119762309541215
+        },
+        {
+          "pid": 7059,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 6.296070170055426
+        },
+        {
+          "pid": 1110,
+          "name": "trustd",
+          "cpu_percent": 5.513497194718126
+        },
+        {
+          "pid": 622,
+          "name": "CoreServicesUIAgent",
+          "cpu_percent": 3.07526338845568
+        }
+      ],
+      "new_or_exited_processes": 1,
+      "observer_cpu_percent": 2.7606645734532735,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.02857529199900455,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 340.8820164315817,
+      "maximum_process_percent": 74.63236376248263,
+      "top_processes": [
+        {
+          "pid": 634,
+          "name": "tccd",
+          "cpu_percent": 74.63236376248263
+        },
+        {
+          "pid": 622,
+          "name": "CoreServicesUIAgent",
+          "cpu_percent": 11.428820309480379
+        },
+        {
+          "pid": 30463,
+          "name": "XProtectRemediatorPirrit",
+          "cpu_percent": 7.258154380589281
+        },
+        {
+          "pid": 1110,
+          "name": "trustd",
+          "cpu_percent": 4.669580464046334
+        },
+        {
+          "pid": 30117,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 2.572251525368318
+        }
+      ],
+      "new_or_exited_processes": 1,
+      "observer_cpu_percent": 2.9438955031420164,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.031162125000264496,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 411.7943481703977,
+      "maximum_process_percent": 88.5538329945371,
+      "top_processes": [
+        {
+          "pid": 7059,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 88.5538329945371
+        },
+        {
+          "pid": 634,
+          "name": "tccd",
+          "cpu_percent": 83.21734770266406
+        },
+        {
+          "pid": 7010,
+          "name": "com.docker.backend",
+          "cpu_percent": 18.752428035176592
+        },
+        {
+          "pid": 30618,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 7.6784293124291585
+        },
+        {
+          "pid": 30463,
+          "name": "XProtectRemediatorPirrit",
+          "cpu_percent": 5.964567886522468
+        }
+      ],
+      "new_or_exited_processes": 3,
+      "observer_cpu_percent": 2.8253379563924286,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.029066457998851547,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 338.16380379201735,
+      "maximum_process_percent": 49.76856857689782,
+      "top_processes": [
+        {
+          "pid": 30463,
+          "name": "XProtectRemediatorPirrit",
+          "cpu_percent": 49.76856857689782
+        },
+        {
+          "pid": 634,
+          "name": "tccd",
+          "cpu_percent": 35.270439140410716
+        },
+        {
+          "pid": 7059,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 17.119447577123474
+        },
+        {
+          "pid": 622,
+          "name": "CoreServicesUIAgent",
+          "cpu_percent": 3.9999321772640823
+        },
+        {
+          "pid": 1110,
+          "name": "trustd",
+          "cpu_percent": 3.4414953109469892
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 4.009917508459275,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04246775000137859,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 364.23643180239566,
+      "maximum_process_percent": 74.61280556472981,
+      "top_processes": [
+        {
+          "pid": 30463,
+          "name": "XProtectRemediatorPirrit",
+          "cpu_percent": 74.61280556472981
+        },
+        {
+          "pid": 7059,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 16.86564035257715
+        },
+        {
+          "pid": 634,
+          "name": "tccd",
+          "cpu_percent": 13.532661129466792
+        },
+        {
+          "pid": 7123,
+          "name": "Docker Desktop Helper (Renderer)",
+          "cpu_percent": 10.622650795389799
+        },
+        {
+          "pid": 7052,
+          "name": "Docker Desktop",
+          "cpu_percent": 6.404580857051283
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 3.691589250834861,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.03836249999949359,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    }
+  ]
+}

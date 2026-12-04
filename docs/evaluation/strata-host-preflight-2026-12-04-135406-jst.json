@@ -1,0 +1,437 @@
+{
+  "passed": false,
+  "observations": [
+    {
+      "total_percent": 389.82347873215224,
+      "maximum_process_percent": 98.25354607211314,
+      "top_processes": [
+        {
+          "pid": 795,
+          "name": "Creative Cloud",
+          "cpu_percent": 98.25354607211314
+        },
+        {
+          "pid": 36367,
+          "name": "zoom.us",
+          "cpu_percent": 54.65963330125066
+        },
+        {
+          "pid": 37400,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 21.152112307223415
+        },
+        {
+          "pid": 35187,
+          "name": "Google Chrome Helper (Aperitif)",
+          "cpu_percent": 17.08487156704017
+        },
+        {
+          "pid": 36441,
+          "name": "aomhost",
+          "cpu_percent": 16.824716819524525
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 3.6082234019482624,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.037436875001731096,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 529.3904613611006,
+      "maximum_process_percent": 149.59794314953027,
+      "top_processes": [
+        {
+          "pid": 7059,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 149.59794314953027
+        },
+        {
+          "pid": 795,
+          "name": "Creative Cloud",
+          "cpu_percent": 68.11343943464493
+        },
+        {
+          "pid": 36367,
+          "name": "zoom.us",
+          "cpu_percent": 59.100028168229706
+        },
+        {
+          "pid": 7010,
+          "name": "com.docker.backend",
+          "cpu_percent": 55.75821147790343
+        },
+        {
+          "pid": 36441,
+          "name": "aomhost",
+          "cpu_percent": 18.39537174854186
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 6.410384090135988,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.07762016600099741,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 530.7539775283587,
+      "maximum_process_percent": 131.8588107621491,
+      "top_processes": [
+        {
+          "pid": 962,
+          "name": "Creative Cloud UI Helper (Renderer)",
+          "cpu_percent": 131.8588107621491
+        },
+        {
+          "pid": 36367,
+          "name": "zoom.us",
+          "cpu_percent": 71.00963991932497
+        },
+        {
+          "pid": 795,
+          "name": "Creative Cloud",
+          "cpu_percent": 59.98817761446496
+        },
+        {
+          "pid": 7059,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 24.102625133722203
+        },
+        {
+          "pid": 36441,
+          "name": "aomhost",
+          "cpu_percent": 22.02141538282779
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 5.361954998621615,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.06011966599908192,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 338.90374267236484,
+      "maximum_process_percent": 57.045066687992936,
+      "top_processes": [
+        {
+          "pid": 36367,
+          "name": "zoom.us",
+          "cpu_percent": 57.045066687992936
+        },
+        {
+          "pid": 7123,
+          "name": "Docker Desktop Helper (Renderer)",
+          "cpu_percent": 24.05541230239854
+        },
+        {
+          "pid": 36441,
+          "name": "aomhost",
+          "cpu_percent": 18.11870604240258
+        },
+        {
+          "pid": 962,
+          "name": "Creative Cloud UI Helper (Renderer)",
+          "cpu_percent": 17.422511488549624
+        },
+        {
+          "pid": 7059,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 17.042692821269647
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 3.6763631007001405,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.035888833001081366,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 259.04135271231445,
+      "maximum_process_percent": 48.63619827072817,
+      "top_processes": [
+        {
+          "pid": 36367,
+          "name": "zoom.us",
+          "cpu_percent": 48.63619827072817
+        },
+        {
+          "pid": 7123,
+          "name": "Docker Desktop Helper (Renderer)",
+          "cpu_percent": 17.10778785041654
+        },
+        {
+          "pid": 36441,
+          "name": "aomhost",
+          "cpu_percent": 15.546496879456813
+        },
+        {
+          "pid": 7059,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 15.373194760626772
+        },
+        {
+          "pid": 37610,
+          "name": "Google Chrome Helper (Aperitif Renderer)",
+          "cpu_percent": 10.903444278587786
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 3.954094706238814,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04123862499909592,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 267.4294957254266,
+      "maximum_process_percent": 57.12052939551296,
+      "top_processes": [
+        {
+          "pid": 36367,
+          "name": "zoom.us",
+          "cpu_percent": 57.12052939551296
+        },
+        {
+          "pid": 7059,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 27.432679189448862
+        },
+        {
+          "pid": 36441,
+          "name": "aomhost",
+          "cpu_percent": 16.48681561805845
+        },
+        {
+          "pid": 37610,
+          "name": "Google Chrome Helper (Aperitif Renderer)",
+          "cpu_percent": 13.621597088499396
+        },
+        {
+          "pid": 37400,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 8.067443418370203
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 3.590384567696416,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.037713499998062616,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 275.3702425583142,
+      "maximum_process_percent": 58.4032812687372,
+      "top_processes": [
+        {
+          "pid": 36367,
+          "name": "zoom.us",
+          "cpu_percent": 58.4032812687372
+        },
+        {
+          "pid": 36441,
+          "name": "aomhost",
+          "cpu_percent": 16.0726138165397
+        },
+        {
+          "pid": 7059,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 13.928000431853981
+        },
+        {
+          "pid": 37610,
+          "name": "Google Chrome Helper (Aperitif Renderer)",
+          "cpu_percent": 12.697387512693002
+        },
+        {
+          "pid": 35178,
+          "name": "Google Chrome",
+          "cpu_percent": 8.69163819268939
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 3.6929041618134417,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.039215999997395556,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 302.79017311800106,
+      "maximum_process_percent": 59.22954772160382,
+      "top_processes": [
+        {
+          "pid": 36367,
+          "name": "zoom.us",
+          "cpu_percent": 59.22954772160382
+        },
+        {
+          "pid": 757,
+          "name": "spotlightknowledged.updater",
+          "cpu_percent": 19.149756761768174
+        },
+        {
+          "pid": 36441,
+          "name": "aomhost",
+          "cpu_percent": 16.813927581415772
+        },
+        {
+          "pid": 7059,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 13.16840135408832
+        },
+        {
+          "pid": 37610,
+          "name": "Google Chrome Helper (Aperitif Renderer)",
+          "cpu_percent": 12.852947652763946
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 3.668791244384519,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.03805587500028196,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 276.82867370424646,
+      "maximum_process_percent": 60.48617858602665,
+      "top_processes": [
+        {
+          "pid": 36367,
+          "name": "zoom.us",
+          "cpu_percent": 60.48617858602665
+        },
+        {
+          "pid": 36441,
+          "name": "aomhost",
+          "cpu_percent": 15.808156388062566
+        },
+        {
+          "pid": 37610,
+          "name": "Google Chrome Helper (Aperitif Renderer)",
+          "cpu_percent": 12.224656143328822
+        },
+        {
+          "pid": 7059,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 10.671908211601812
+        },
+        {
+          "pid": 35178,
+          "name": "Google Chrome",
+          "cpu_percent": 9.182941606378085
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 3.8585464866173758,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.04064141699927859,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 316.75247373170805,
+      "maximum_process_percent": 65.1343099390205,
+      "top_processes": [
+        {
+          "pid": 36367,
+          "name": "zoom.us",
+          "cpu_percent": 65.1343099390205
+        },
+        {
+          "pid": 35187,
+          "name": "Google Chrome Helper (Aperitif)",
+          "cpu_percent": 21.072657467153345
+        },
+        {
+          "pid": 37610,
+          "name": "Google Chrome Helper (Aperitif Renderer)",
+          "cpu_percent": 18.989243047736668
+        },
+        {
+          "pid": 36441,
+          "name": "aomhost",
+          "cpu_percent": 17.01636394957195
+        },
+        {
+          "pid": 35178,
+          "name": "Google Chrome",
+          "cpu_percent": 12.92714501714561
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 3.7866447204776104,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.039430249998986255,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 273.54347488775005,
+      "maximum_process_percent": 60.70157987004862,
+      "top_processes": [
+        {
+          "pid": 36367,
+          "name": "zoom.us",
+          "cpu_percent": 60.70157987004862
+        },
+        {
+          "pid": 37400,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 22.301797949316565
+        },
+        {
+          "pid": 36441,
+          "name": "aomhost",
+          "cpu_percent": 16.142113348517036
+        },
+        {
+          "pid": 37610,
+          "name": "Google Chrome Helper (Aperitif Renderer)",
+          "cpu_percent": 12.87211667768012
+        },
+        {
+          "pid": 7059,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 10.33472663683183
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 3.7523392394157167,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.03882445899944287,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 460.01574704914714,
+      "maximum_process_percent": 139.9727573501188,
+      "top_processes": [
+        {
+          "pid": 7059,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 139.9727573501188
+        },
+        {
+          "pid": 36367,
+          "name": "zoom.us",
+          "cpu_percent": 65.65109213819383
+        },
+        {
+          "pid": 7010,
+          "name": "com.docker.backend",
+          "cpu_percent": 33.93645343049619
+        },
+        {
+          "pid": 36441,
+          "name": "aomhost",
+          "cpu_percent": 16.824554597134593
+        },
+        {
+          "pid": 37610,
+          "name": "Google Chrome Helper (Aperitif Renderer)",
+          "cpu_percent": 13.944561610527927
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 3.8514051728754617,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.040633374999742955,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    }
+  ]
+}
