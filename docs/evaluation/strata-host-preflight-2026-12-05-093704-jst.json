@@ -1,0 +1,437 @@
+{
+  "passed": false,
+  "observations": [
+    {
+      "total_percent": 239.32265112592071,
+      "maximum_process_percent": 98.23798773182966,
+      "top_processes": [
+        {
+          "pid": 52193,
+          "name": "spotlightknowledged",
+          "cpu_percent": 98.23798773182966
+        },
+        {
+          "pid": 2075,
+          "name": "Codex (Aperitif Renderer)",
+          "cpu_percent": 38.394119595790855
+        },
+        {
+          "pid": 3521,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 15.001523119772225
+        },
+        {
+          "pid": 2085,
+          "name": "codex",
+          "cpu_percent": 9.769595852932577
+        },
+        {
+          "pid": 1811,
+          "name": "ChatGPT",
+          "cpu_percent": 4.819062469991381
+        }
+      ],
+      "new_or_exited_processes": 1,
+      "observer_cpu_percent": 5.200289375431341,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.05537033299879113,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 242.72413324502062,
+      "maximum_process_percent": 95.09984171391554,
+      "top_processes": [
+        {
+          "pid": 52193,
+          "name": "spotlightknowledged",
+          "cpu_percent": 95.09984171391554
+        },
+        {
+          "pid": 3521,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 78.95237640053887
+        },
+        {
+          "pid": 3415,
+          "name": "com.docker.backend",
+          "cpu_percent": 25.33631199892734
+        },
+        {
+          "pid": 901,
+          "name": "Creative Cloud Content Manager.node",
+          "cpu_percent": 5.246026118618024
+        },
+        {
+          "pid": 2085,
+          "name": "codex",
+          "cpu_percent": 3.1645439082365265
+        }
+      ],
+      "new_or_exited_processes": 6,
+      "observer_cpu_percent": 5.840749352191557,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.062062250000963104,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 144.03268054384688,
+      "maximum_process_percent": 99.77336672825233,
+      "top_processes": [
+        {
+          "pid": 52193,
+          "name": "spotlightknowledged",
+          "cpu_percent": 99.77336672825233
+        },
+        {
+          "pid": 3521,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 6.5094571095524625
+        },
+        {
+          "pid": 2085,
+          "name": "codex",
+          "cpu_percent": 4.800111675080556
+        },
+        {
+          "pid": 756,
+          "name": "Mail",
+          "cpu_percent": 3.3876606179373807
+        },
+        {
+          "pid": 1018,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 1.3262559153375453
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 5.53815308750928,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.05876754100063408,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 197.22628048132268,
+      "maximum_process_percent": 96.04060697096145,
+      "top_processes": [
+        {
+          "pid": 52193,
+          "name": "spotlightknowledged",
+          "cpu_percent": 96.04060697096145
+        },
+        {
+          "pid": 3553,
+          "name": "Docker Desktop Helper (Renderer)",
+          "cpu_percent": 41.12290302749346
+        },
+        {
+          "pid": 3521,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 20.875775130336766
+        },
+        {
+          "pid": 3415,
+          "name": "com.docker.backend",
+          "cpu_percent": 6.159390135931101
+        },
+        {
+          "pid": 2085,
+          "name": "codex",
+          "cpu_percent": 4.499509943394503
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 6.038744215280488,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.06448933300089266,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 164.6446025837489,
+      "maximum_process_percent": 98.37171278557258,
+      "top_processes": [
+        {
+          "pid": 52193,
+          "name": "spotlightknowledged",
+          "cpu_percent": 98.37171278557258
+        },
+        {
+          "pid": 3521,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 23.543250950609025
+        },
+        {
+          "pid": 3415,
+          "name": "com.docker.backend",
+          "cpu_percent": 8.394369901359882
+        },
+        {
+          "pid": 2085,
+          "name": "codex",
+          "cpu_percent": 4.0752623667803025
+        },
+        {
+          "pid": 1811,
+          "name": "ChatGPT",
+          "cpu_percent": 1.6459548826199994
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 6.045832408246134,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.06460524999965855,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 146.8598426584406,
+      "maximum_process_percent": 99.85757829890807,
+      "top_processes": [
+        {
+          "pid": 52193,
+          "name": "spotlightknowledged",
+          "cpu_percent": 99.85757829890807
+        },
+        {
+          "pid": 2085,
+          "name": "codex",
+          "cpu_percent": 2.7944862658092973
+        },
+        {
+          "pid": 3521,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 2.777734577081444
+        },
+        {
+          "pid": 1811,
+          "name": "ChatGPT",
+          "cpu_percent": 1.3736384805236945
+        },
+        {
+          "pid": 1018,
+          "name": "Brave Browser Helper (Aperitif Renderer)",
+          "cpu_percent": 1.3035859637785134
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 6.109299556735214,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.06542450000051758,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 177.65707282877878,
+      "maximum_process_percent": 99.52955969949214,
+      "top_processes": [
+        {
+          "pid": 52193,
+          "name": "spotlightknowledged",
+          "cpu_percent": 99.52955969949214
+        },
+        {
+          "pid": 778,
+          "name": "duetexpertd",
+          "cpu_percent": 20.359894926315274
+        },
+        {
+          "pid": 3521,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 9.28386825525904
+        },
+        {
+          "pid": 775,
+          "name": "StocksWidget",
+          "cpu_percent": 5.833610893055842
+        },
+        {
+          "pid": 727,
+          "name": "chronod",
+          "cpu_percent": 1.4404606611066837
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 6.053215870247671,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.06469545800064225,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 349.9625423431962,
+      "maximum_process_percent": 157.44289108254335,
+      "top_processes": [
+        {
+          "pid": 778,
+          "name": "duetexpertd",
+          "cpu_percent": 157.44289108254335
+        },
+        {
+          "pid": 52193,
+          "name": "spotlightknowledged",
+          "cpu_percent": 98.01716542937613
+        },
+        {
+          "pid": 3521,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 15.345141131712358
+        },
+        {
+          "pid": 793,
+          "name": "siriactionsd",
+          "cpu_percent": 5.123711432085829
+        },
+        {
+          "pid": 37647,
+          "name": "Antigravity IDE Helper (Renderer)",
+          "cpu_percent": 2.304695400770427
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 5.9948990393055706,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.06384041700039234,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 269.0139000807683,
+      "maximum_process_percent": 111.16927366959632,
+      "top_processes": [
+        {
+          "pid": 778,
+          "name": "duetexpertd",
+          "cpu_percent": 111.16927366959632
+        },
+        {
+          "pid": 52193,
+          "name": "spotlightknowledged",
+          "cpu_percent": 97.62976567511734
+        },
+        {
+          "pid": 2085,
+          "name": "codex",
+          "cpu_percent": 5.26488833902962
+        },
+        {
+          "pid": 3521,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 3.158465774820656
+        },
+        {
+          "pid": 793,
+          "name": "siriactionsd",
+          "cpu_percent": 2.7119703818544467
+        }
+      ],
+      "new_or_exited_processes": 1,
+      "observer_cpu_percent": 4.906134443736444,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.05146987499938405,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 226.61990574209076,
+      "maximum_process_percent": 97.96152311264949,
+      "top_processes": [
+        {
+          "pid": 52193,
+          "name": "spotlightknowledged",
+          "cpu_percent": 97.96152311264949
+        },
+        {
+          "pid": 778,
+          "name": "duetexpertd",
+          "cpu_percent": 60.52016988303103
+        },
+        {
+          "pid": 3521,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 29.995690097965472
+        },
+        {
+          "pid": 738,
+          "name": "routined",
+          "cpu_percent": 3.570019905808412
+        },
+        {
+          "pid": 629,
+          "name": "BiomeAgent",
+          "cpu_percent": 1.710387361515675
+        }
+      ],
+      "new_or_exited_processes": 1,
+      "observer_cpu_percent": 6.193382336901575,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.06629462499950023,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 236.54638544663794,
+      "maximum_process_percent": 95.05918161000362,
+      "top_processes": [
+        {
+          "pid": 52193,
+          "name": "spotlightknowledged",
+          "cpu_percent": 95.05918161000362
+        },
+        {
+          "pid": 3521,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 68.13079473284338
+        },
+        {
+          "pid": 3415,
+          "name": "com.docker.backend",
+          "cpu_percent": 17.354646136586812
+        },
+        {
+          "pid": 37647,
+          "name": "Antigravity IDE Helper (Renderer)",
+          "cpu_percent": 2.0499355622043143
+        },
+        {
+          "pid": 40781,
+          "name": "Antigravity IDE Helper (Plugin)",
+          "cpu_percent": 1.3947877527344656
+        }
+      ],
+      "new_or_exited_processes": 2,
+      "observer_cpu_percent": 5.930261839796327,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.06335412500084203,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    },
+    {
+      "total_percent": 159.87331062958012,
+      "maximum_process_percent": 98.21237592286155,
+      "top_processes": [
+        {
+          "pid": 52193,
+          "name": "spotlightknowledged",
+          "cpu_percent": 98.21237592286155
+        },
+        {
+          "pid": 3521,
+          "name": "com.apple.Virtualization.VirtualMachine",
+          "cpu_percent": 16.120579016280637
+        },
+        {
+          "pid": 37647,
+          "name": "Antigravity IDE Helper (Renderer)",
+          "cpu_percent": 2.0489632750613627
+        },
+        {
+          "pid": 40781,
+          "name": "Antigravity IDE Helper (Plugin)",
+          "cpu_percent": 1.988648965029326
+        },
+        {
+          "pid": 2085,
+          "name": "codex",
+          "cpu_percent": 1.7316908568993201
+        }
+      ],
+      "new_or_exited_processes": 0,
+      "observer_cpu_percent": 5.564584481287739,
+      "worker_tree_cpu_percent": 0,
+      "collection_seconds": 0.059163582998735365,
+      "attribution_scope": "matched_accessible_pids_only; diagnostic_not_subtracted"
+    }
+  ]
+}
