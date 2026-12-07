@@ -18,6 +18,7 @@ def original(instance, tokenizer, trim_space=True):
     instance._sep = b'\xe2\x96\x81'
     instance.tokenmap = list(tokenizer.table)
     instance.reset()
+    instance.extra_state = {'pieces': []}
 
 
 class SPMTokenmapReuseTests(unittest.TestCase):
@@ -30,6 +31,7 @@ class SPMTokenmapReuseTests(unittest.TestCase):
         first.tokens.append(0)
         first.text = 'one'
         first._unflushed = b'\xe4'
+        first.extra_state['pieces'].append(b'one')
         reuse.initialize(second, tokenizer, trim_space=False)
         constructor.assert_called_once()
         self.assertIs(first.tokenmap, second.tokenmap)
@@ -37,6 +39,7 @@ class SPMTokenmapReuseTests(unittest.TestCase):
         self.assertEqual(second.tokens, [])
         self.assertEqual(second.text, '')
         self.assertEqual(second._unflushed, b'')
+        self.assertEqual(second.extra_state, {'pieces': []})
         self.assertFalse(second.trim_space)
         self.assertTrue(first.trim_space)
         with self.assertRaises(TypeError):

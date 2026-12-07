@@ -1,17 +1,14 @@
-"""Share immutable SPM vocabulary data, never a request's streaming state.
-
-SPM field initialization follows MLX-LM (MIT), copyright Apple Inc.
-Only used with the source-pinned P1 worker and an immutable tokenizer.
-"""
+"""Reuse the upstream constructor's vocabulary and clone its pristine state per request."""
 from __future__ import annotations
 
 import hashlib
 import threading
+from copy import deepcopy
 from functools import wraps
 from pathlib import Path
 
 TOKENIZER_SOURCE_SHA256 = 'c9eea380fd7e1a624f8873a2d2298fd75283285750f74a9348b655659017ee09'
-_TABLE_ATTRIBUTE = '_vllm_apple_immutable_spm_tokenmap'
+_TEMPLATE_ATTRIBUTE = '_vllm_apple_spm_initializer_template'
 
 
 class SPMTokenmapReuse:
@@ -23,23 +20,22 @@ class SPMTokenmapReuse:
         self._entries = 0
 
     def initialize(self, instance, tokenizer, trim_space=True):
-        table = vars(tokenizer).get(_TABLE_ATTRIBUTE)
-        if table is None:
+        template = vars(tokenizer).get(_TEMPLATE_ATTRIBUTE)
+        if template is None:
             with self._lock:
-                table = vars(tokenizer).get(_TABLE_ATTRIBUTE)
-                if table is None:
-                    self._original(instance, tokenizer, trim_space=trim_space)
-                    table = tuple(instance.tokenmap)
-                    setattr(tokenizer, _TABLE_ATTRIBUTE, table)
+                template = vars(tokenizer).get(_TEMPLATE_ATTRIBUTE)
+                if template is None:
+                    prototype = object.__new__(type(instance))
+                    self._original(prototype, tokenizer, trim_space=trim_space)
+                    prototype.tokenmap = tuple(prototype.tokenmap)
+                    template = vars(prototype)
+                    setattr(tokenizer, _TEMPLATE_ATTRIBUTE, template)
                     self._builds += 1
-                    self._entries += len(table)
-                    instance.tokenmap = table
-                    self._instances += 1
-                    return
+                    self._entries += len(prototype.tokenmap)
+        table = template['tokenmap']
+        # Preserve the vocabulary by identity without sharing any mutable request state.
+        vars(instance).update(deepcopy(template, {id(table): table}))
         instance.trim_space = trim_space
-        instance._sep = b'\xe2\x96\x81'
-        instance.tokenmap = table
-        instance.reset()
         self._instances += 1
 
     def snapshot(self):
